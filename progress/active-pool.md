@@ -7,10 +7,12 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
+| ever (Do you ever...? 偶尔／有时) | 🟡 | 2026-05-13 | 2026-11-12 | 原已归档；用户提出 ever 用法疑问后重新激活。11-12 两个提示场景输出正确；尚无新的无提示复用证据，维持 🟡。 |
+| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-01 | 11-12/13 正确用于泛指及特指语境，零冠词与 the 区分正确；12-01 Quick Fire 经提示修复 `do ... interaction` 为 `have in-person interaction ... remotely`。 |
 | step in | 🟢 | 2026-04-25 | 2026-08-21 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆 |
 | run into (issues/problems) | 🟢 | 2026-04-27 | 2026-09-21 | 09-21 在第三条件句中正确使用 `would not have run into`，过去分词与介词均稳定，维持 🟢 |
 | entail | 🟡 | 2026-04-28 | 2026-10-21 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡 |
-| rely on sb to do sth | 🟢 | 2026-04-28 | 2026-11-04 | 既有 🟢 保持；11-04 `We cannot rely on them to provide the update yet.` 正确复用，on/to 完整；旧说明页面题仍未答 |
+| rely on sb to do sth | 🟢 | 2026-04-28 | 2026-11-13 | 既有 🟢 保持；11-13 正确复用 `rely on emails`，但本句没有复现 `sb to do` 完整框架；旧说明页面题仍未答。 |
 | material（话题素材义） | 🟢 | 2026-04-30 | — | 不可数；🏆 |
 | a paper + noun | 🟢 | 2026-04-30 | — | 纸质 vs 电子对比 |
 | personally | 🟢 | 2026-04-30 | — | 句首/主语后位置 |
@@ -25,10 +27,10 @@
 | run the campaigns | 🟡 | 2026-05-01 | — | run 过去分词 run（非 ran） |
 | in place | 🟢 | 2026-05-02 | 2026-08-21 | 08-21 在 process / backup plan / security measures 等语境中多次正确复用，维持 🟢 🏆 |
 | either（否定句搭配） | 🟡 | 2026-05-02 | — | 否定句中不遗漏 either |
-| be so used to | 🟡 | 2026-05-02 | 2026-05-31 | `to + doing` 使用正确（`be so used to getting off work` ✅），从 🔴 升级 🟡 |
+| be so used to | 🟡 | 2026-05-02 | 2026-11-13 | 11-13 `You are used to the in-person interaction` 与 `already very used to in-person interaction` 在提示后结构正确；前者特指、后者泛指。12-01 `used to communicate` 是过去习惯，不计作本点复用；维持 🟡。 |
 | all hands on deck | 🟢 | 2026-05-02 | 2026-07-02 | 07-02 boost R2: `it's not all hands on deck` ✅ 隔约 2 个月成功唤醒，否定句用法正确 🏆 |
 
-| be worth doing | 🟢 | 2026-06-15 | 2026-09-21 | 09-21 两次正确使用 `worth practising/trying`；目标结构零回退，维持 🟢 🏆 |
+| be worth doing | 🟢 | 2026-06-15 | 2026-11-12 | 11-12 `It isn't worth talking about yesterday's interaction anymore.` 结构及语义正确；维持 🟢。 |
 | sit around | 🟢 | 2026-06-15 | 2026-09-08 | 08-26 Flash Correct 主动使用；09-08 在多种复合句中多次正确复现，保持 🟢 🏆 |
 | I'm assuming | 🟡 | 2026-06-15 | 2026-07-04 | 07-04 LP4 R1: `I'm assuming` ✅ 隔17天唤醒，句首使用自然 |
 | check with + 人 + on + 事 | 🟢 | 2026-06-15 | 2026-07-02 | 22BEC 提取；07-02 in the field R1: `checking with the team on the concrete timeline` ✅ 隔 16 天唤醒，升级 🟢 🏆 |
@@ -170,7 +172,7 @@
 | get down vs go down（短语语义辨析） | 🟡 | 2026-06-23 | 2026-06-23 | 44BEC 提取；2 轮对比辨析；对比句同时使用两个短语，语义方向区分确认 |
 | make it into（赶进/进入某版本/状态） | 🟢 | 2026-06-23 | 2026-07-02 | 07-02 flashing light R1: `make it into next week's release` ✅ 隔 8 天成功复用，升级 🟢 🏆 |
 | close off（关掉/完结工单） | 🟢 | 2026-06-23 | 2026-07-02 | 44BEC 原文提取；07-02 flashing light R4: `has been closed off` ✅ 完成时被动用法正确，隔 8 天后升级 🟢 🏆 |
-| be in charge of + doing（负责做某事） | 🟡 | 2026-06-23 | 2026-06-23 | LP 3 R3 自然使用；`Who exactly should be in charge of going down...` 结构满分 🏆 |
+| be in charge of + doing（负责做某事） | 🟡 | 2026-06-23 | 2026-11-11 | 11-10/11 在招聘场景多次正确使用 `be in charge of updating...`；11-10 偏好表达 `I would like to...` 经语境提示后改为确定承担职责的 `I will...`。维持 🟡，提示后改写不算独立首答。 |
 | back in + 时间（早在……那会儿） | 🟡 | 2026-06-27 | 2026-06-27 | 45BEC 提取；5/6+QF；时态反射（完成时→过去时）经过 3 轮加练后建立；`back in` + 时间段（非时间点）搭配需注意 |
 | communicate 职场义（同步/告知） | 🟡 | 2026-06-27 | 2026-06-27 | 45BEC 提取；6/6+QF；`communicate sth to sb` 全句式稳固；QF 场景理解偏差 1 次；漏 `to sb` 1 次 |
 | not really like（不算是/算不上） | 🟡 | 2026-06-27 | 2026-06-27 | 47BEC 提取；4/6+QF（虚拟跳过）；核心语义内化；特殊疑问句 `as` + `like` 结构冲突 1 次 |
@@ -218,16 +220,16 @@
 | core + noun（核心目标／任务／要求） | 🟡 | 2026-09-08 | 2026-09-21 | 09-21 正确输出 `the core issue of data security`；搭配自然，维持 🟡 等待再次无提示复用 |
 | fit in / fit in with / fit sth in（融入／相符／安排进日程） | 🟡 | 2026-09-08 | 2026-09-08 | 59BEC 提取；三种结构可区分，复杂句中的时态与宾语指代待巩固 |
 | advancement(s) in / the advancement of（某领域的进展／某事物的发展） | 🟡 | 2026-09-08 | 2026-09-08 | 59BEC 提取；已理解 `in` 标领域、`of` 标发展主体；可数性和自然搭配待复测 |
-| almost + adjective（几乎达到某状态） | 🔴 | 2026-09-08 | 2026-09-08 | 59BEC 提取；多轮漏译 `almost`，需纳入修饰词完整性 Flash Correct |
+| almost + adjective（几乎达到某状态） | 🔴 | 2026-09-08 | 2026-11-13 | 11-13 首答 `Has ... almost done?` 混合 Has 与 be almost done；提示后改为 `Is ... almost done?` 正确。状态与完成过程选择仍需观察，维持 🔴。 |
 | effortless / make it effortless for sb to do（毫不费力／让某人做某事不费力） | 🟡 | 2026-09-08 | 2026-09-21 | 09-21 正确输出 `make it effortless for the team to...`，语义主语修复；由 🔴 升为 🟡 继续观察 |
-| in batches（分批／按批次） | 🟡 | 2026-09-11 | 2026-10-21 | 10-21 多轮正确复用；短语本身稳定，但两次漏掉相邻宾语 `updates`，继续与信息忠实度联动观察 |
-| support + doing（支持做某事） | 🟡 | 2026-09-20 | 2026-10-21 | 10-21 形式多次正确；Quick Fire 一次把支持者从团队错绑为改动，且两次漏 `updates`，维持 🟡 |
+
+| support + doing（支持做某事） | 🟡 | 2026-09-20 | 2026-11-11 | 11-11 首答 `support to post` 后改为 `support posting`；动名词形式在提示后修复，维持 🟡。 |
 | the issue of / issues with + noun（议题／具体问题） | 🟡 | 2026-09-21 | 2026-10-21 | 10-21 多次正确区分“议题”与“具体问题”，含 Tag 与 Micro Role-play；维持 🟡 等待下一次无提示复用 |
 | call + object + noun complement（称某物为……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；5 类句式+3QF+Micro RP 完成；Tag 极性、类别名词冠词及自由命名词汇均经修正后通过 |
 | deserve + noun（值得／理应配有……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；6/6+2QF+Micro RP 完成；选择问句倒装错误 1 次，QF 语义关系与信息忠实度多轮修正 |
 | hear from + person/organization（收到消息／听取意见） | 🟡 | 2026-10-26 | 2026-11-04 | 11-04 `We need to hear from two teams now.` 来源框架正确，🔴→🟡观察；意见内容依语境，仍待新场景复测。历史： 65BEC 补训；6/6+2QF 完成；两次混成 `hear from + views`，两次未使用目标结构；早期 QF 多次改变决策主体或内容；10-30 在 `part of` 快练中两次按提示正确复用，仍需无提示复测 |
 | if I may（正式请求许可／礼貌插话；谓语可按语境省略） | 🟡 | 2026-10-27 | 2026-10-27 | 65BEC 补训；5 轮核心+2QF 完成；主动识别 `if I may [do so/ask/speak]` 的省略机制，并指出孤立题缺少语用场景、`ask` 并非必需；委婉反对中两次漏 `yet`，礼貌提问首次误用一般现在时，QF2 首轮未按要求置于句尾且写成 `submit the conflict of interest`，修正为 `I'd like to declare a conflict of interest now, if I may` 后通过，需隔场复测句尾用法与信息忠实度 |
-| part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-10-30 | 65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from` |
+| part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-11-11 | 65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
 
 **当前数量**：210 条（⚠️ 远超 80 上限；本轮已扫描归档候选，但未逐项满足“最近 3 次主动复用全对”的可核验证据，暂不贸然归档。下次 session 优先做证据核验与批量归档）
 

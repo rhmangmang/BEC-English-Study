@@ -1,11 +1,18 @@
 # BEC English Study Progress Tracker
 
-## 当前续练入口（2026-11-09补录后）
+## 当前续练入口（2026-12-01更新）
+
+- 11-10 至 12-01 的《阅读 GEMINI.md 并继续练习》记录已按日期补入 `sessions/`，覆盖 66BEC listing、basically、ever、interaction、细节待确认表达和跳过项；逐日状态见 `next-steps.md`。
+- 当前英语练习断点：68BEC interaction 的 Quick Fire 2 已完成；最终句为 `Well, because we don't have in-person interaction when working remotely.` 本轮先前的首答与提示后改写保留在 12-01 记录中。
+- SRS：`job listing(s)` 与 `in batches` 已归档；`ever` 因用户提出疑问重新激活为 🟡；`interaction`、`be so used to`、`be in charge of + doing` 等按证据保留观察状态。明确跳过的 `corporate events` 和原因 `as` 不标掌握。
+- 下一步：下次训练先从 Archived 随机抽查 2–3 项；约 3–4 个语言点后，按类别轮换 Flash Correct 2 题。话题构建训练尚未开始。
+- 此次仓库基线为远程 `main` 的 `275985ef9ccf263e7086c9745f0ca94d485a458f`；执行环境启动失败，使用 GitHub 接口读取和更新。提交后需核对远程 main。
+
+## 2026-11-09 补录时的续练入口（历史状态保留）
 
 - 65BEC跨日详细训练已补录：[141条逐句作答及不足](../sessions/2026-11-09/session-notes.md)，结构化索引在同目录65BEC-answer-ledger.json。
 - 当前英语训练断点：66BEC招聘语境a listing含义，已出题未答；本次先按学生要求保存65BEC并提交GitHub。
 - 下方历史表及11-04断点保留供回溯，当前优先级以next-steps最新节为准。
-
 本文件是进度追踪的**总索引**，各区块内容已拆分到独立文件。每次会话开始时先读此索引定位所需信息，然后打开对应的子文件。
 
 ---

@@ -1,5 +1,17 @@
 # 下一步计划 (Next Steps)
 
+## 2026-12-01｜68BEC interaction 收尾后的当前断点
+
+> 本节优先于下方历史断点。逐日记录见 [11-10](../sessions/2026-11-10/session-notes.md)、[11-11](../sessions/2026-11-11/session-notes.md)、[11-12](../sessions/2026-11-12/session-notes.md)、[11-13](../sessions/2026-11-13/session-notes.md)、[11-16](../sessions/2026-11-16/session-notes.md)、[12-01](../sessions/2026-12-01/session-notes.md)。
+
+- [x] **会话历史补录**：已按 GEMINI.md 逐条记录 11-10 至 12-01 的练习原句、提示后修复、理解检查和跳过项，并更新本文件、SRS 与 session overview。
+- [x] **66BEC招聘语境**：job listing(s)、in batches、职责表达与 basically 已完成核心练习、Quick Fire / Micro Role-play；listing(s) 与 in batches 按 SRS 条件归档。
+- [x] **68BEC interaction**：核心句式与 QF1 已于 11-13 完成；QF2 于 12-01 完成，最终输出 `we don't have in-person interaction when working remotely`。此前提示后修正单独记载，不当作无提示首答。
+- [x] **细节表达理解检查**：11-16 确认 `one detail left to confirm` 和 `one detail left to be confirmed` 在当前语境均可，语态不决定由谁确认。
+- **主动跳过保留**：`corporate events` 与原因从句 `as` 按用户要求跳过；不重开，也不登记为本轮已训练/掌握。
+- [ ] **下次训练开场抽查**：按 `knowledge-gaps.md` Archived 区随机抽 2–3 项；完成约 3–4 个语言点后，从一个知识缺口类别轮换做 2 道 Flash Correct。当前练习对话没有记录这些抽查已完成。
+- [ ] **话题构建训练**：尚未开始；之后仍按用户意愿决定。
+
 ## 2026-11-09｜65BEC完整补录后的当前断点
 
 > 本节优先于下方旧日期断点；证据见[65BEC详细笔记](../sessions/2026-11-09/session-notes.md)及同目录65BEC-answer-ledger.json。旧日期内容保留，不能再拿旧“plan submission R3未答”作为当前进度。

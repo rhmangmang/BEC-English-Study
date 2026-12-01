@@ -40,6 +40,12 @@
 
 完整原句与不足见 `sessions/2026-11-02/wx-acp-codex-o9cq808V/训练详细记录.md`。
 
+## 2026-12-01｜interaction Quick Fire 后续证据
+
+- 68BEC interaction 的 QF2 首答省略了 interaction，后续又出现不自然搭配 `do in-person interaction with online working`；经两次提示，最终改为 `we don't have in-person interaction when working remotely`。这是提示后修复；不新增 🔴 缺口，interaction 仍在 active-pool 🟡 观察。
+- 12-01 的 `used to communicate offline` 表达过去习惯，语法成立；问题是没有命中当轮要求的 interaction 目标词，不能当作 interaction 成功复用。
+- 11-13 的状态/完成过程选择证据已并入 Monitoring 对应条目。
+
 ### 🔴 当前待修复 (Active)
 > Flash Correct 选题来源。控制在 20 条以内，超出时将最早发现且近期无复发的条目移入"持续观察"。
 
@@ -125,7 +131,7 @@
 - [ ] **`marketing material` 可数性与一致性**: 集合概念用不可数单数 `material has / it`；多份海报、手册、文案用复数 `materials have / they`。2026-08-21 暴露单复数选择和 Tag 代词/助动词不一致，需成组对比抽查。
 - [ ] **固定结构小词遗漏（58–59BEC）**: `a little bit time` ❌ → `a little bit of time`；`person charge` ❌ → `person in charge`。`person in charge` 在 2026-09-08 又漏 `in` 两次，后续多数输出正确，继续低频抽查。
 - [ ] **`give` 的施事者与接受者反转**: 原意“给负责人更多时间”时，应为 `we/the team should give the person in charge more time`；本轮一次写成 `the person in charge give more time`，改变了谁给谁时间。长句先标记 giver / receiver 再翻译。
-- [ ] **状态、完成过程与现在完成时被动的选择**: `the testing has been almost finished` 语法可成立但在项目状态汇报中生硬；优先 `testing is almost complete`（状态）或 `we have almost finished testing`（完成过程）。2026-09-08 暴露。
+- [ ] **状态、完成过程与现在完成时被动的选择**: `the testing has been almost finished` 语法可成立但在项目状态汇报中生硬；优先 `testing is almost complete`（状态）或 `we have almost finished testing`（完成过程）。2026-09-08 暴露；11-13 `Has the preparation ... almost done?` 混合了 Has 与 be almost done，提示后改为 `Is the preparation ... almost done?`，状态句选择正确。继续观察，不将提示后修正记为无提示掌握。
 - [ ] **形容词／名词词形选择（`willing` vs `willingness`）**: 2026-09-21 `his willing` ❌ → `his willingness` ✅。`willing` 是形容词；`my/his/their + ___` 后若表示“意愿”需名词，并成块记忆 `show one's willingness to do`。
 - [ ] **自行添加限定词改变信息焦点**: 2026-09-21 `Why did just the person in charge...?` 无依据加入 `just`，把普通原因问句变成“为什么只有负责人”。原题没有“只有／仅仅”时，不主动加入 `just/only`。
 - [ ] **句首大写与原因从句标点**: 2026-09-21 `this plan...` 句首未大写；**2026-10-21 又出现 `. does`、`. it`、`. this` 三次句首小写**，并多次在必要原因从句前写逗号、出现双空格。提交前做句首、标点与空格三秒扫描。
