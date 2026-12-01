@@ -4,8 +4,8 @@
 | :--- | :--- | :---: | :--- |
 | 2026-12-01 | **68BEC interaction Quick Fire 2 收尾**：远程办公场景练习 interaction 与 remotely | ✅QF2完成 / 🟡观察 | 首答先未命中 interaction，随后将 `do ... interaction` 改为 `have in-person interaction ... remotely`；最终句正确。执行环境启动失败，通过 GitHub API 续写归档。见[详细笔记](../sessions/2026-12-01/session-notes.md)。 |
 | 2026-11-16 | **68BEC 细节待确认表达理解检查**：`one detail left to confirm` / `to be confirmed` | ✅理解确认 | 两种不定式形式在此语境均可；用户确认被动形式不指定由他人执行。无英文造句；QF2 尚未作答。见[详细笔记](../sessions/2026-11-16/session-notes.md)。 |
-| 2026-11-13 | **68BEC interaction 核心句式与 QF1** | ✅核心+QF1 / ⏳QF2 | 比较 Has been done 与 Is almost done，首答混合结构后修正；泛指零冠词、特指 the 使用恰当。客户场景汇报通过，保留 `to confirm` / `to be confirmed` 均可的说明。见[详细笔记](../sessions/2026-11-13/session-notes.md)。 |
-| 2026-11-12 | **ever 复查、主动跳过与 interaction 起训** | ✅部分 / ⏭跳过 | 两个提示句正确复用 ever；business end 语义正确。corporate events 与已掌握的原因 as 按用户要求跳过，不记训练完成；开始 interaction 冠词语境。见[详细笔记](../sessions/2026-11-12/session-notes.md)。 |
+| 2026-11-13 | **68BEC interaction 核心句式与 QF1** | ✅核心+QF1 / ⏳QF2 | Has almost done 首答混合主干，经概念追问后改为 Is almost done；be used to 首答泛指加 the，提示后修复。客户汇报通过，to confirm / to be confirmed 均可；详细记录校准 almost 遗漏与目标结构。见[详细笔记](../sessions/2026-11-13/session-notes.md)。 |
+| 2026-11-12 | **ever 复查、主动跳过与 interaction 起训** | ✅部分 / ⏭跳过 | ever 两个提示句正确；business end 正确；corporate events 与原因 as 按用户要求跳过。interaction 泛指留空、前文特指选 the 均正确；习惯义初答用 familiar with，未准确表达 be used to；preparation 初答漏 almost。见[详细笔记](../sessions/2026-11-12/session-notes.md)。 |
 | 2026-11-11 | **66BEC basically 训练与 Micro Role-play** | ✅核心训练 / ✅Micro | 区分 basically 与 just；`support to post` 经提示改为 `support posting`。招聘岗位分批发布的整合回应正确；提示后的修改保留为修复证据。见[详细笔记](../sessions/2026-11-11/session-notes.md)。 |
 | 2026-11-10 | **66BEC job listings：listing 含义、in batches、职责表达** | ✅核心训练 / ✅QF / ✅Micro | 辨析招聘广告与清单条目，练习 listing(s)、in batches、be in charge of；`need to be filled` 与 `I will be in charge...` 在提示后修复。见[详细笔记](../sessions/2026-11-10/session-notes.md)。 |
 | 2026-11-09 | **65BEC跨日完整详细补录** | ✅记录 / 🟡复测 | 本聊天141条英文作答、156个句子/词组片段逐项保留，另附11-04前置6条；按03-14结构详记不足、自改、重复、加练和导师责任。20个原课问题逐项核对，最后补完enter录入义；believe两个点主动跳过，不标掌握。下一断点66BEC listing诊断未答。见[详细笔记](../sessions/2026-11-09/session-notes.md)及JSON索引。 |

@@ -8,7 +8,7 @@
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
 | ever (Do you ever...? 偶尔／有时) | 🟡 | 2026-05-13 | 2026-11-12 | 原已归档；用户提出 ever 用法疑问后重新激活。11-12 两个提示场景输出正确；尚无新的无提示复用证据，维持 🟡。 |
-| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-01 | 11-12/13 正确用于泛指及特指语境，零冠词与 the 区分正确；12-01 Quick Fire 经提示修复 `do ... interaction` 为 `have in-person interaction ... remotely`。 |
+| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-01 | 11-12 对泛指句留空、对前文已明确的 yesterday interaction 选 the 均正确；但 11-13 泛指句首答用了 the，经提示才改为零冠词，尚不稳定。11-13/12-01 最终改写中的泛指 interaction 均正确；12-01 QF2 的 have interaction 及 remotely 经提示修复。维持 🟡。 |
 | step in | 🟢 | 2026-04-25 | 2026-08-21 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆 |
 | run into (issues/problems) | 🟢 | 2026-04-27 | 2026-09-21 | 09-21 在第三条件句中正确使用 `would not have run into`，过去分词与介词均稳定，维持 🟢 |
 | entail | 🟡 | 2026-04-28 | 2026-10-21 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡 |
@@ -27,7 +27,7 @@
 | run the campaigns | 🟡 | 2026-05-01 | — | run 过去分词 run（非 ran） |
 | in place | 🟢 | 2026-05-02 | 2026-08-21 | 08-21 在 process / backup plan / security measures 等语境中多次正确复用，维持 🟢 🏆 |
 | either（否定句搭配） | 🟡 | 2026-05-02 | — | 否定句中不遗漏 either |
-| be so used to | 🟡 | 2026-05-02 | 2026-11-13 | 11-13 `You are used to the in-person interaction` 与 `already very used to in-person interaction` 在提示后结构正确；前者特指、后者泛指。12-01 `used to communicate` 是过去习惯，不计作本点复用；维持 🟡。 |
+| be so used to | 🟡 | 2026-05-02 | 2026-11-13 | 11-12 用 familiar with 回答“习惯于”时语义偏成“熟悉／了解”；11-13 be used to + 名词、Tag 在提示后修正正确，泛指已去掉 the 并补上 already very。12-01 used to communicate 是过去习惯，不计作 be used to 本点复用；维持 🟡。 |
 | all hands on deck | 🟢 | 2026-05-02 | 2026-07-02 | 07-02 boost R2: `it's not all hands on deck` ✅ 隔约 2 个月成功唤醒，否定句用法正确 🏆 |
 
 | be worth doing | 🟢 | 2026-06-15 | 2026-11-12 | 11-12 `It isn't worth talking about yesterday's interaction anymore.` 结构及语义正确；维持 🟢。 |
@@ -220,7 +220,7 @@
 | core + noun（核心目标／任务／要求） | 🟡 | 2026-09-08 | 2026-09-21 | 09-21 正确输出 `the core issue of data security`；搭配自然，维持 🟡 等待再次无提示复用 |
 | fit in / fit in with / fit sth in（融入／相符／安排进日程） | 🟡 | 2026-09-08 | 2026-09-08 | 59BEC 提取；三种结构可区分，复杂句中的时态与宾语指代待巩固 |
 | advancement(s) in / the advancement of（某领域的进展／某事物的发展） | 🟡 | 2026-09-08 | 2026-09-08 | 59BEC 提取；已理解 `in` 标领域、`of` 标发展主体；可数性和自然搭配待复测 |
-| almost + adjective（几乎达到某状态） | 🔴 | 2026-09-08 | 2026-11-13 | 11-13 首答 `Has ... almost done?` 混合 Has 与 be almost done；提示后改为 `Is ... almost done?` 正确。状态与完成过程选择仍需观察，维持 🔴。 |
+| almost + adjective（几乎达到某状态） | 🔴 | 2026-09-08 | 2026-11-13 | 11-12 初答 Has ... been done? 漏掉 almost；11-13 补上 almost 后写成 Has ... almost done?，混合 Has 与 be almost done，提示后改为 Is ... almost done?。状态与完成过程选择仍需观察，维持 🔴。 |
 | effortless / make it effortless for sb to do（毫不费力／让某人做某事不费力） | 🟡 | 2026-09-08 | 2026-09-21 | 09-21 正确输出 `make it effortless for the team to...`，语义主语修复；由 🔴 升为 🟡 继续观察 |
 
 | support + doing（支持做某事） | 🟡 | 2026-09-20 | 2026-11-11 | 11-11 首答 `support to post` 后改为 `support posting`；动名词形式在提示后修复，维持 🟡。 |

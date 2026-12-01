@@ -89,7 +89,7 @@
 - [ ] **🔴 `cause` 用词错误**: `how serious this bug can cause` ❌。`cause` = 导致（后接结果），不能接程度/形容词。应改用 `how serious this bug is`。2026-06-06 新发现。
 - [ ] **🔴 `not in time for` 后接类型错误（今日 3 次）**: `not in time for us to change` ❌（不能接 `for sb to do`）+ `not in time for notes` ×2 ❌（`notes` 非事件名词）。`in time for` 后只能接**事件名词**（`the deadline`/`the meeting`）；接动作用 `in time to do`。2026-06-16 新发现。
 - [ ] **🔴 Mixed vs Type 3 虚拟结果句选择偏差**: `had had → would go` ❌（过去→现在歧义）→ `would have gone` ✅（过去→过去）。中文语境判断"行为归属时间"有偏差。2026-06-16 LP 2 R6 暴露 → **2026-06-21 下午再次触发 2 次**：`would not have been treated`（应 `would not be`，现在果）+ `would not have interrupted risks`（应 `would not be at risk`，现在果）。中文"现在/如今"→ `would + 原形`，"当初/当时"→ `would have + pp`。**2026-07-04 第 3 次触发**：`would have been dealing` ❌（中文"现在就已经在…"）→ `would be dealing` ✅。
-- [ ] **🔴 `familiar with` vs `used to` 词义混淆**: `Are you familiar with taking notes` ❌ 中文"习惯" → `Do you usually` / `Are you used to` ✅。`familiar with` = 了解/知道，不表"习惯"。2026-06-16 LP 5 R5 暴露。
+- [ ] **🔴 `familiar with` vs `used to` 词义混淆**: `Are you familiar with taking notes` ❌ 中文“习惯” → `Do you usually` / `Are you used to` ✅。`familiar with` = 了解/知道，不表“习惯”。2026-06-16 LP 5 R5 暴露；2026-11-12 又用 `We are familiar with in-person interaction.` 翻译“我们很习惯面对面交流”，句子语法正确但语义转成“熟悉／了解”；11-13 解释后 be used to 用对，仍需隔场无提示复测。
 - [ ] **🔴 `discuss` 及物性（自由产出干扰型）**: `discuss about this` ❌ → `discuss this` ✅。`discuss` 是及物动词，直接接宾语，不加 `about`。自由产出时仍被 `talk about` 思维干扰。2026-05-30 新发现 → 2026-06-14 Flash Correct 加练后修复，移入 Monitoring。
 
 - [ ] **🔴 Comma Splice 逗号拼接（2026-10-21 再次复发）**: 06-21 触发 10+ 次 → 06-23/06-27 再现 → 06-30 全场零回退 → 08-21 再次出现；**10-21 Micro Role-play 又写出** `4 document pages have different names for it, 3 of them...`。下一轮已能用冒号修复，但长期复发，继续最高优先级拦截。
@@ -121,17 +121,18 @@
 - [ ] **🔴 `see/watch/hear + 宾语 + 原形` 感官动词结构（新缺口）**: `saw the server crashed` ❌ → `saw the server **crash**` ✅。感官动词 + 宾 + 动词原形表示目睹完整事件。2026-07-09 `a moment of panic` R1 暴露。
 - [ ] **🔴 `altogether`（一个词=完全地）≠ `all together`（两个词=全员聚在一起）**: `we could have been altogether in person` ❌ → `we could have been **all together** in person` ✅。54BEC 原文为两词短语。同一拼写错误导致的语义混淆。2026-07-09 LP 7 R6 暴露。
 - [ ] **🔴 `go + 过去分词` 结构不存在**: `went crashed` ❌ → `crashed` / `went **down**` ✅。`go` 作系动词时后接形容词（`go remote`），不接过去分词。2026-07-09 `frantically` R1 暴露。
-- [ ] **🔴 题目信息／修饰词完整性（64BEC 再次复发）**: 57BEC 漏 `on time`，59BEC 多次漏 `almost/every time/still`；2026-09-21 又漏 `several/updates/in batches` 并替换时间和问题类型；**2026-10-21 两次漏 `updates`，并把“团队支持分批发布”改成“改动能够支持分批发布”，另自行加入 `we should roll it out`**。问题已扩展到施事者和逻辑关系偏移；提交前按“人物—动作—对象—数量—方式—逻辑关系”六项扫描。
+- [ ] **🔴 题目信息／修饰词完整性（64BEC 再次复发）**: 57BEC 漏 `on time`，59BEC 多次漏 `almost/every time/still`；2026-09-21 又漏 `several/updates/in batches` 并替换时间和问题类型；**2026-10-21 两次漏 `updates`，并把“团队支持分批发布”改成“改动能够支持分批发布”，另自行加入 `we should roll it out`**。11-10 特殊疑问句两次修正时先把 this 改成 these、再漏 posting；第三条件句初答漏 in batches。11-11 Quick Fire 概述漏“9 项完成、1 项剩余”，Micro 首答又漏 basically；提示后补齐目标词。问题扩展到修饰词、数量、动作及任务目标遗漏；提交前按“人物—动作—对象—数量—方式—逻辑关系—指定目标词”核对。
 - [ ] **🔴 `entail` 主被动语义角色映射（新缺口）**: 2026-10-21 无提示时先写 `will be involved in this rollout plan`，讲解后又写 `will be entailed in this rollout plan`；连续两轮让 `UI changes` 充当被动主语。应固化主动底层句 `The rollout plan entails UI changes`，再做 Wh 宾语前置。
 - [ ] **🔴 形容词的语义主语错绑（`effortless`）**: `make the person in charge effortless` ❌、`the person in charge would be effortless to confirm` ❌。`effortless` 描述事情/过程“不费力”，不能直接描述人。应使用 `It is effortless for sb to do`、`make the process effortless` 或 `sb does sth effortlessly`。2026-09-08 连续两次暴露。
 ### 🟡 持续观察 (Monitoring)
+- [ ] **interaction 泛指/特指冠词选择（持续观察）**: 11-12 对泛指 `I prefer ___ in-person interaction` 留空、对前文已确定的交流填 the，理解检查均正确；11-13 泛指句首答用 the，提示后改为零冠词并补 already very。12-01 Quick Fire 最终泛指 interaction 零冠词正确，但经过搭配提示；继续以新语境确认该区别能否无提示迁移。
 > 已发现但非近期高频复发的缺口。Flash Correct 低频抽查，Role-play 中留意。
 > 注意：`discuss` 及物性从 Active 移入，持续抽查。
 
 - [ ] **`marketing material` 可数性与一致性**: 集合概念用不可数单数 `material has / it`；多份海报、手册、文案用复数 `materials have / they`。2026-08-21 暴露单复数选择和 Tag 代词/助动词不一致，需成组对比抽查。
 - [ ] **固定结构小词遗漏（58–59BEC）**: `a little bit time` ❌ → `a little bit of time`；`person charge` ❌ → `person in charge`。`person in charge` 在 2026-09-08 又漏 `in` 两次，后续多数输出正确，继续低频抽查。
 - [ ] **`give` 的施事者与接受者反转**: 原意“给负责人更多时间”时，应为 `we/the team should give the person in charge more time`；本轮一次写成 `the person in charge give more time`，改变了谁给谁时间。长句先标记 giver / receiver 再翻译。
-- [ ] **状态、完成过程与现在完成时被动的选择**: `the testing has been almost finished` 语法可成立但在项目状态汇报中生硬；优先 `testing is almost complete`（状态）或 `we have almost finished testing`（完成过程）。2026-09-08 暴露；11-13 `Has the preparation ... almost done?` 混合了 Has 与 be almost done，提示后改为 `Is the preparation ... almost done?`，状态句选择正确。继续观察，不将提示后修正记为无提示掌握。
+- [ ] **状态、完成过程与现在完成时被动的选择**: `the testing has been almost finished` 语法可成立但在项目状态汇报中生硬；优先 `testing is almost complete`（状态）或 `we have almost finished testing`（完成过程）。2026-09-08 暴露；11-12 首答 `Has the preparation work ... been done?` 问“已完成”而漏“快”；11-13 `Has the preparation ... almost done?` 补上 almost 后又混合 Has 与 be almost done，提示后改为 `Is the preparation ... almost done?`，状态句选择正确。继续观察，不将提示后修正记为无提示掌握。
 - [ ] **形容词／名词词形选择（`willing` vs `willingness`）**: 2026-09-21 `his willing` ❌ → `his willingness` ✅。`willing` 是形容词；`my/his/their + ___` 后若表示“意愿”需名词，并成块记忆 `show one's willingness to do`。
 - [ ] **自行添加限定词改变信息焦点**: 2026-09-21 `Why did just the person in charge...?` 无依据加入 `just`，把普通原因问句变成“为什么只有负责人”。原题没有“只有／仅仅”时，不主动加入 `just/only`。
 - [ ] **句首大写与原因从句标点**: 2026-09-21 `this plan...` 句首未大写；**2026-10-21 又出现 `. does`、`. it`、`. this` 三次句首小写**，并多次在必要原因从句前写逗号、出现双空格。提交前做句首、标点与空格三秒扫描。
