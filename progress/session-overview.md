@@ -2,7 +2,7 @@
 
 | 日期 | 主要内容 | 状态 | 备注 |
 | :--- | :--- | :---: | :--- |
-| 2026-12-17 | **历史纠偏、entail 六类句型、QF 2 轮、项目接手 Micro RP 5 轮** | ✅记录 / 🟡间隔复测 | 34 条当前原始英文回答、6 条前序摘要恢复；15 类不足。重点过去分词、时间锚点、逻辑主语、固定搭配、原因从句及所有格。68BEC 未推进。见[详细笔记](../sessions/2026-12-17/session-notes.md)。 |
+| 2026-12-17 | **历史纠偏、entail 六类句型、QF 2 轮、项目接手 Micro RP 5 轮** | ✅记录 / 🟡间隔复测 | 44 条已记录回答（含第一阶段及加练4条、前序摘要6条）；15 类不足。重点过去分词、时间锚点、逻辑主语、固定搭配、原因从句及所有格。68BEC 未推进。见[详细笔记](../sessions/2026-12-17/session-notes.md)。 |
 | 2026-12-01 | **68BEC interaction Quick Fire 2 收尾**：远程办公场景练习 interaction 与 remotely | ✅QF2完成 / 🟡观察 | 首答先未命中 interaction，随后将 `do ... interaction` 改为 `have in-person interaction ... remotely`；最终句正确。执行环境启动失败，通过 GitHub API 续写归档。见[详细笔记](../sessions/2026-12-01/session-notes.md)。 |
 | 2026-11-16 | **68BEC 细节待确认表达理解检查**：`one detail left to confirm` / `to be confirmed` | ✅理解确认 | 两种不定式形式在此语境均可；用户确认被动形式不指定由他人执行。无英文造句；QF2 尚未作答。见[详细笔记](../sessions/2026-11-16/session-notes.md)。 |
 | 2026-11-13 | **68BEC interaction 核心句式与 QF1** | ✅核心+QF1 / ⏳QF2 | Has almost done 首答混合主干，经概念追问后改为 Is almost done；be used to 首答泛指加 the，提示后修复。客户汇报通过，to confirm / to be confirmed 均可；详细记录校准 almost 遗漏与目标结构。见[详细笔记](../sessions/2026-11-13/session-notes.md)。 |
