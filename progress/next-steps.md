@@ -1,5 +1,18 @@
 # 下一步计划 (Next Steps)
 
+## 2026-12-17｜最新续练入口（优先于旧断点）
+
+- [x] 逐句笔记已保存：34 条当前英文回答、6 条摘要恢复；entail 六类句型、QF 2/2、Micro RP 5 轮。
+- [ ] 开场先答未完成题：有经理的支持，我们应该能顺利接手项目。核对所有格、should、take over。
+- [ ] Flash Correct 按类别轮换：put effort into doing / worry about；compensate sb for overtime / alternative of/to doing；原因从句连接。每轮一题，不先给目标词。
+- [ ] 不规则 PP 与过去时间锚点混合复测；require doing / require sb to do、entail 独立否定句；信息完整性。
+- [ ] 隔场抽查 ever、be used to、be in charge of、coordinate with、compromise quality、have no problem doing；新候选 get sb up to speed、share the workload、estimate、time off in lieu。
+- [ ] 68BEC 正文下一语言点：先读原文；interaction QF2 已于12-01完成，本次不冒充新课通关。保留 corporate events / 原因 as 跳过项及旧 rely on 说明页面未答题。
+- [ ] 下次每日首次会话随机归档抽查 2–3 项；每 3–4 LP 轮换 2 道 FC；话题构建按用户意愿。
+- [ ] 全库 SRS 上限80、Active缺口上限20尚未治理；需逐项核验历史证据，不强行归档。此次无可确认新增归档，mastered-points 保留。
+
+
+
 ## 2026-12-01｜68BEC interaction 收尾后的当前断点
 
 > 本节优先于下方历史断点。逐日记录见 [11-10](../sessions/2026-11-10/session-notes.md)、[11-11](../sessions/2026-11-11/session-notes.md)、[11-12](../sessions/2026-11-12/session-notes.md)、[11-13](../sessions/2026-11-13/session-notes.md)、[11-16](../sessions/2026-11-16/session-notes.md)、[12-01](../sessions/2026-12-01/session-notes.md)。
