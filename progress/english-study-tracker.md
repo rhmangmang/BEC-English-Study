@@ -1,6 +1,13 @@
 # BEC English Study Progress Tracker
 
-## 当前续练入口（2026-12-01更新）
+## 当前续练入口（2026-12-17更新）
+
+- [详细会话笔记](../sessions/2026-12-17/session-notes.md)：34 条当前英文回答、6 条前序摘要恢复、15 类不足；历史纠偏、entail 六类句型、QF 2轮及 Micro RP 5轮。
+- 下一题：有经理的支持，我们应该能顺利接手项目。随后优先修复固定搭配、过去分词、时间锚点、逻辑主语及原因从句；详见 next-steps。
+- 68BEC interaction QF2 已完成，本次未推进新正文。entail 暂绿，其他状态见 active-pool；无新增可核验归档。
+- 旧候选池及缺口列表超限问题仍待全库证据治理，不虚报完成。
+
+## 历史续练入口（2026-12-01更新）
 
 - 11-10 至 12-01 的《阅读 GEMINI.md 并继续练习》记录已按日期补入 `sessions/`，覆盖 66BEC listing、basically、ever、interaction、细节待确认表达和跳过项；逐日状态见 `next-steps.md`。
 - 当前英语练习断点：68BEC interaction 的 Quick Fire 2 已完成；最终句为 `Well, because we don't have in-person interaction when working remotely.` 本轮先前的首答与提示后改写保留在 12-01 记录中。
