@@ -2,7 +2,7 @@
 
 ## 2026-12-17｜最新续练入口（优先于旧断点）
 
-- [x] 逐句笔记已保存：34 条当前英文回答、6 条摘要恢复；entail 六类句型、QF 2/2、Micro RP 5 轮。
+- [x] 逐句笔记已保存：44 条已记录回答（含第一阶段及加练4条、前序摘要6条）；entail 六类句型、QF 2/2、Micro RP 5 轮。
 - [ ] 开场先答未完成题：有经理的支持，我们应该能顺利接手项目。核对所有格、should、take over。
 - [ ] Flash Correct 按类别轮换：put effort into doing / worry about；compensate sb for overtime / alternative of/to doing；原因从句连接。每轮一题，不先给目标词。
 - [ ] 不规则 PP 与过去时间锚点混合复测；require doing / require sb to do、entail 独立否定句；信息完整性。
