@@ -1,5 +1,17 @@
 # 待解决的知识缺口 (Knowledge Gaps)
 
+## 2026-12-17｜当前优先纠偏证据
+
+- 🔴 不规则过去分词复发：had already took → had taken；后续 taken/sent/run 正确，仍须隔场复测。
+- 🔴 完成时时间锚点：has called / has already taken 用于过去参照点；改 had，后续修复。
+- 🔴 非谓语逻辑主语：Dealing with this issue needs to coordinate → requires coordinating / we need to coordinate；means 从句修复，require doing 未独立验证。
+- 🔴 搭配：find out about（修复）、coordinate with（修复）、worry about（未复测）、put effort into doing（未复测）、compensate sb for overtime（未复测）、alternative of/to doing（未复测）。
+- 🔴 句子边界：because/since 独立断句反复出现；书面标点与口语停顿分开评价。
+- 🟡 信息完整性：我→we、遗漏负责；being in charge of 已修复。
+- 🟡 have no problem doing：即时加练正确；所有格 testing team's support 未答后续题；should/will 语气待测。
+- 🟡 estimate/estimation、entail 主被动映射：前者搭配偏好，后者主动问句修复；不永久关闭。
+- 证据：[逐句记录](../sessions/2026-12-17/session-notes.md)。旧 Active 已严重超限；本节作为优先索引，不删除旧证据或无依据降级。全库 20 条上限治理仍待核验。
+
 ## 2026-11-09｜65BEC逐句补录的缺口证据
 
 > 本节联动既有Active类别，不扩增本已超限的红色清单；修正后通过不代表长期关闭。[逐句证据](../sessions/2026-11-09/session-notes.md)。
