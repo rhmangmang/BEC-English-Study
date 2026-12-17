@@ -1,10 +1,36 @@
 # 会话笔记 - 2026-12-17
 
 ## 会话概览
-- 日期：2026-12-15 至 2026-12-17（跨日聊天，按结束日归档）
+- 日期：2026-12-01 至 2026-12-17（跨日聊天，按结束日归档）
 - 时长：无法可靠测量；不虚构口语速度或发音评价。
 - 主题：历史错题、find/find out/discover、entail 六种句型、QF 2 轮、RP 5 轮及加练。
 - 记录依据：当前聊天逐字原文；较早六题来自可见会话摘要，单独标记，无法保证更早记录完整。
+
+## 第一阶段：历史语言点抽查（2026-12-01 起，历史对话检索补录）
+
+### 历史语言点 1：be supposed to
+- 原题：你本该察觉到这个风险。
+- 学生原文：`You were supposed to pick up on this risk.`
+- 评价：正确。were supposed to 表过去应当履行的义务；pick up on 表察觉。无明确错误，不虚构不足。
+
+### 历史语言点 2：check with
+- 题意（重建）：回复客户前需要和经理确认。
+- 学生原文：`I need to check with my manager before replying to the customer.`
+- 评价：正确。check with + 人；before + doing 的执行者与主句一致。无明确错误。
+
+### 历史语言点 3：rely on
+- 题意（重建）：不能完全依赖自动化测试发现所有问题。
+- 学生原文：`We cannot fully rely on the automation test to discover all the issues.`
+- 推荐：`We cannot fully rely on automated tests to discover all the issues.`
+- 不足：automation test 在此泛指测试时不如 automated tests / automated testing 自然；若指特定测试，单数加 the 可以成立。rely on ... to do 框架正确。
+
+### 第一阶段后加练：主谓一致与外部 API 依赖
+- 题意（重建）：功能依赖外部 API；若 API 不可用则无法继续。
+- 学生原文：`This feature relies on the external API. If the API is not available, we cannot proceed further .`
+- 推荐：`This feature relies on the external API. If the API is not available, we cannot proceed further.`
+- 评价：relies 主谓一致、on 介词及条件句均正确；句号前空格是书写格式，不算口语错误。
+
+> 来源边界：四条英文原句由历史对话检索恢复；仅第一题中文原题得到逐字确认，其余题意重建，不冒充原题。后续六条前序答案仍为摘要恢复，未获得整个聊天逐字导出。
 
 ## 前序闪电纠偏及概念辨析（摘要恢复）
 ### 前序 1
@@ -291,5 +317,9 @@
 5. 回到 68BEC 正文，先读取文本及进度，不把本次历史复习当作新课通关。用户明确结束，话题构建不再追问。
 
 ## 备注
-- 本文件含当前可见聊天 34 条逐字英文回答（含 QF/RP），另有摘要恢复的 6 条前序答案及两条概念判断。未答题不计入。
+- 本文件含原先记录的 34 条英文回答（含 QF/RP）、6 条摘要恢复答案、此次历史检索恢复的 4 条原始英文回答，共 44 条已记录回答，另有两条概念判断。不能保证整个聊天无遗漏。未答题不计入。
 - 训练中存在未严格执行 GEMINI 的地方：历史复用轮次偏长、未及时回到 68BEC、部分题目超字数；即时正确不能证明长期自动化。未重新验证此前聊天中的网页引用，不将其当作本次独立检索证据。
+
+## 会话结束断点（已出未答）
+- 原题：有经理的支持，我们应该能顺利接手项目。
+- 学生未回答，明确要求结束训练；不计作正确或错误。
