@@ -304,3 +304,6 @@
 - [x] `in the long run` — 全通关 2026-04-19 🏆
 - [x] `have/get sth. done` — 全通关 2026-04-19 🏆
 - [x] `protection from` — 全通关 2026-04-19 🏆
+
+## 2026-12-17 第一阶段补录证据
+- be supposed to / check with / rely on 框架正确；automation test 泛指时建议 automated tests / automated testing；relies on 加练正确。无新核心语法缺口，不虚构错误。
