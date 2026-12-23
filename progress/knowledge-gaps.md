@@ -1,5 +1,16 @@
 # 待解决的知识缺口 (Knowledge Gaps)
 
+## 2026-12-23｜当前复测重点
+
+证据编号见[逐句笔记](../sessions/2026-12-23/session-notes.md)。按本轮状态选择，旧条目保留作历史。
+
+- 🔴 先核对对象与时间范围。U017 after / by，U073–075 员工与客户、当初与早就，U010、029 过去参照和现在常态。
+- 🔴 U034 require + 宾语与 U042 need to do。U058 so can 漏主语。U060、070 指代和主格，反问极性本轮正确。
+- 🔴 U002、050 effort 总量，U049 code，U067 some of the employees。U082–085、091 about / with，U083 多余 in。
+- 🔴 临场输出先核对目标和子问题。U057、090–091 漏目标，U093–094 建议不具体。U095 已一次整合两点。
+- 🟡 U009、013、052、056 不规则分词正确。U012 run、U016 entail、U030 常态、U071 they 仍需无提示复测。
+- 🟡 补偿加班、worry about、without compromising quality 首答正确。alternative to doing 仅提示后通过。
+
 ## 2026-12-17｜当前优先纠偏证据
 
 - 🔴 不规则过去分词复发：had already took → had taken；后续 taken/sent/run 正确，仍须隔场复测。

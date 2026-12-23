@@ -7,23 +7,29 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
+| phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
+| get more involved / get sb to participate | 🟡 | 2026-12-23 | 2026-12-23 | U062 错用 participated，U063 修复前一结构。 |
+| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-23 | U065 提示后用对，待独立复测。 |
+| the more …, the more … | 🟡 | 2026-12-23 | 2026-12-23 | U078 自主尝试，U080–081 修复 efficiently。 |
+| take … fully into account | 🟡 | 2026-12-23 | 2026-12-23 | U073–075 补程度和时间。 |
+| ask about / dissatisfaction with | 🟡 | 2026-12-23 | 2026-12-23 | U085、091 搭配待测，U092 提示后成功。 |
 | find out about / find out why | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 about 后修复；定位对象用 find。 |
-| coordinate with | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 with 后 QF/RP 正确；隔场复测。 |
-| worry about / my concern is that | 🔴 | 2026-12-17 | 2026-12-17 | what I worry is 遗漏 about。 |
-| put effort into doing | 🔴 | 2026-12-17 | 2026-12-17 | put effort to tell 混用。 |
-| compensate sb for overtime / compensation | 🔴 | 2026-12-17 | 2026-12-17 | make a compensation for the working overtime。 |
-| alternative of doing / alternative to doing | 🔴 | 2026-12-17 | 2026-12-17 | alternative to take。 |
-| give sb an estimate | 🟡 | 2026-12-17 | 2026-12-17 | estimation 搭配优化，未独立复测。 |
-| get sb up to speed | 🟡 | 2026-12-17 | 2026-12-17 | 已讲解，未独立输出。 |
-| share the workload | 🟡 | 2026-12-17 | 2026-12-17 | 已讲解，未独立输出。 |
+| coordinate with | 🟡 | 2026-12-17 | 2026-12-23 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 |
+| worry about / my concern is that | 🟡 | 2026-12-17 | 2026-12-23 | what I worry is 遗漏 about。 12-23 U004 worry about 首答正确，其他结构未测。 |
+| put effort into doing | 🔴 | 2026-12-17 | 2026-12-23 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 |
+| compensate sb for overtime / compensation | 🟡 | 2026-12-17 | 2026-12-23 | make a compensation for the working overtime。 12-23 U003 无提示正确，观察保留。 |
+| alternative of doing / alternative to doing | 🟡 | 2026-12-17 | 2026-12-23 | alternative to take。 12-23 U007 指定搭配后正确，U072 自主使用 alternatives。 |
+| give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。 |
+| get sb up to speed | 🟡 | 2026-12-17 | 2026-12-23 | 已讲解，未独立输出。 12-23 U031 自主复用，单独表达尽快需加速度信息。 |
+| share the workload | 🟡 | 2026-12-17 | 2026-12-23 | 已讲解，未独立输出。 12-23 U034 主动正确，U035 保留。 |
 | time off in lieu / compensatory time off | 🟡 | 2026-12-17 | 2026-12-17 | 已讲解，未独立输出。 |
-| without compromising quality | 🟢 | 2026-12-17 | 2026-12-17 | 翻译及 RP 连续正确；未满足归档日期。 |
-| have no problem doing | 🟡 | 2026-12-17 | 2026-12-17 | RP 错搭配，FC 修复。 |
-| ever (Do you ever...? 偶尔／有时) | 🟡 | 2026-05-13 | 2026-12-17 | 原已归档；用户提出 ever 用法疑问后重新激活。11-12 两个提示场景输出正确；尚无新的无提示复用证据，维持 🟡。；12-17：Do you ever run into... 正确一次，继续间隔复测。 |
-| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-01 | 11-12 对泛指句留空、对前文已明确的 yesterday interaction 选 the 均正确；但 11-13 泛指句首答用了 the，经提示才改为零冠词，尚不稳定。11-13/12-01 最终改写中的泛指 interaction 均正确；12-01 QF2 的 have interaction 及 remotely 经提示修复。维持 🟡。 |
-| step in | 🟢 | 2026-04-25 | 2026-12-17 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆；12-17：多次主动正确，Type1/3 均通过。 |
+| without compromising quality | 🟢 | 2026-12-17 | 2026-12-23 | 翻译及 RP 连续正确；未满足归档日期。 12-23 U027 独立正确，未达时间门槛。 |
+| have no problem doing | 🟡 | 2026-12-17 | 2026-12-23 | RP 错搭配，FC 修复。 12-23 U029 结构正确但时间未换，U030 修复。 |
+| ever (Do you ever...? 偶尔／有时) | 🟡 | 2026-05-13 | 2026-12-23 | 原已归档；用户提出 ever 用法疑问后重新激活。11-12 两个提示场景输出正确；尚无新的无提示复用证据，维持 🟡。；12-17：Do you ever run into... 正确一次，继续间隔复测。 12-23 U019 现在与经历混淆，U020、022、023 修复。 |
+| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-23 | 11-12 对泛指句留空、对前文已明确的 yesterday interaction 选 the 均正确；但 11-13 泛指句首答用了 the，经提示才改为零冠词，尚不稳定。11-13/12-01 最终改写中的泛指 interaction 均正确；12-01 QF2 的 have interaction 及 remotely 经提示修复。维持 🟡。 12-23 U054、055 泛指用法正确，继续观察。 |
+| step in | 🟡 | 2026-04-25 | 2026-12-23 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆；12-17：多次主动正确，Type1/3 均通过。 12-23 U038 首答误用 interact，U039 提示修正，U041 主动复用。 |
 | run into (issues/problems) | 🟢 | 2026-04-27 | 2026-12-17 | 09-21 在第三条件句中正确使用 `would not have run into`，过去分词与介词均稳定，维持 🟢；12-17：Do you ever run into any communication issues... 正确。 |
-| entail | 🟢 | 2026-04-28 | 2026-12-17 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡；12-17：主动 Wh、Tag、选择、条件及 QF1 连续正确；独立否定仍待测，不归档。 |
+| entail | 🟡 | 2026-04-28 | 2026-12-23 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡；12-17：主动 Wh、Tag、选择、条件及 QF1 连续正确；独立否定仍待测，不归档。 12-23 U015 漏用，U016 重提目标后使用独立否定句。 |
 | rely on sb to do sth | 🟢 | 2026-04-28 | 2026-12-17 | 既有 🟢 保持；11-13 正确复用 `rely on emails`，但本句没有复现 `sb to do` 完整框架；旧说明页面题仍未答。；12-17：This feature relies on external APIs to fetch data 正确；sb 旧题仍未答。 |
 | material（话题素材义） | 🟢 | 2026-04-30 | — | 不可数；🏆 |
 | a paper + noun | 🟢 | 2026-04-30 | — | 纸质 vs 电子对比 |
@@ -39,8 +45,8 @@
 | run the campaigns | 🟡 | 2026-05-01 | — | run 过去分词 run（非 ran） |
 | in place | 🟢 | 2026-05-02 | 2026-08-21 | 08-21 在 process / backup plan / security measures 等语境中多次正确复用，维持 🟢 🏆 |
 | either（否定句搭配） | 🟡 | 2026-05-02 | — | 否定句中不遗漏 either |
-| be so used to | 🟡 | 2026-05-02 | 2026-12-17 | 11-12 用 familiar with 回答“习惯于”时语义偏成“熟悉／了解”；11-13 be used to + 名词、Tag 在提示后修正正确，泛指已去掉 the 并补上 already very。12-01 used to communicate 是过去习惯，不计作 be used to 本点复用；维持 🟡。；12-17：状态首答正确；has not been used to 语境偏差后修复，继续观察。 |
-| all hands on deck | 🟢 | 2026-05-02 | 2026-07-02 | 07-02 boost R2: `it's not all hands on deck` ✅ 隔约 2 个月成功唤醒，否定句用法正确 🏆 |
+| be so used to | 🟡 | 2026-05-02 | 2026-12-23 | 11-12 用 familiar with 回答“习惯于”时语义偏成“熟悉／了解”；11-13 be used to + 名词、Tag 在提示后修正正确，泛指已去掉 the 并补上 already very。12-01 used to communicate 是过去习惯，不计作 be used to 本点复用；维持 🟡。；12-17：状态首答正确；has not been used to 语境偏差后修复，继续观察。 12-23 U024–026 从名词改到动名词，未测强调 so。 |
+| all hands on deck | 🟡 | 2026-05-02 | 2026-12-23 | 07-02 boost R2: `it's not all hands on deck` ✅ 隔约 2 个月成功唤醒，否定句用法正确 🏆 12-23 U031–040 完成，U034 require 搭配错误，U041 自主复用。 |
 
 | be worth doing | 🟢 | 2026-06-15 | 2026-11-12 | 11-12 `It isn't worth talking about yesterday's interaction anymore.` 结构及语义正确；维持 🟢。 |
 | sit around | 🟢 | 2026-06-15 | 2026-09-08 | 08-26 Flash Correct 主动使用；09-08 在多种复合句中多次正确复现，保持 🟢 🏆 |
@@ -52,9 +58,9 @@
 | not...until 省略 | 🟡 | 2026-06-15 | 2026-06-15 | 22BEC 提取；偏书面/口语省略；概念讲解完成 |
 | What's my budget? | 🟡 | 2026-06-15 | 2026-06-15 | 22BEC 提取；2/6；简洁问句掌握良好 |
 | as + adj 作状语 | 🟡 | 2026-06-15 | 2026-06-15 | 22BEC 提取；2/6+QF；自我纠正成功（`as a separate one`→`as separate`）🏆 |
-| drive engagement | 🟡 | 2026-05-02 | — | drive 过去分词 driven |
-| get onboard with | 🟢 | 2026-05-02 | 2026-07-02 | 06-16 修复成功→07-02 boost R4: `got onboard with it very quickly` ✅ 隔 15 天成功复用，升级 🟢 🏆 |
-| pick up on | 🟢 | 2026-05-02 | 2026-12-17 | 06-27 3 次成功复用 ✅；07-02 boost R1: `picked up on the difference` ✅ `on + 名词短语` 跨 session 持续稳定，可归档 🏆；12-17：前序摘要记录 The team has picked up on this issue 正确；保守不归档。 |
+| drive engagement | 🟡 | 2026-05-02 | 2026-12-23 | drive 过去分词 driven 12-23 U052、056 正确 driven，U057 漏用，U058 补入但缺主语，U059 成功。 |
+| get on board with | 🟡 | 2026-05-02 | 2026-12-23 | 06-16 修复成功→07-02 boost R4: `got onboard with it very quickly` ✅ 隔 15 天成功复用，升级 🟢 🏆 12-23 U073 on boards，U074 修复，U084、095 双词复用。 |
+| pick up on | 🟡 | 2026-05-02 | 2026-12-23 | 06-27 3 次成功复用 ✅；07-02 boost R1: `picked up on the difference` ✅ `on + 名词短语` 跨 session 持续稳定，可归档 🏆；12-17：前序摘要记录 The team has picked up on this issue 正确；保守不归档。 12-23 U090–091 两次遗漏，U092 提示后完成，U093、095 成功。 |
 | intangible pieces of | 🟡 | 2026-05-02 | — | 选择疑问句平行结构、If not for |
 | leading question | 🟡 | 2026-05-02 | — | indifferent vs neutral 词义 |
 | most likely | 🟢 | 2026-05-02 | 2026-05-08 | 否定语序已固化；隔夜抽查通过 🏆 |
@@ -184,7 +190,7 @@
 | get down vs go down（短语语义辨析） | 🟡 | 2026-06-23 | 2026-06-23 | 44BEC 提取；2 轮对比辨析；对比句同时使用两个短语，语义方向区分确认 |
 | make it into（赶进/进入某版本/状态） | 🟢 | 2026-06-23 | 2026-07-02 | 07-02 flashing light R1: `make it into next week's release` ✅ 隔 8 天成功复用，升级 🟢 🏆 |
 | close off（关掉/完结工单） | 🟢 | 2026-06-23 | 2026-07-02 | 44BEC 原文提取；07-02 flashing light R4: `has been closed off` ✅ 完成时被动用法正确，隔 8 天后升级 🟢 🏆 |
-| be in charge of + doing（负责做某事） | 🟡 | 2026-06-23 | 2026-12-17 | 11-10/11 在招聘场景多次正确使用 `be in charge of updating...`；11-10 偏好表达 `I would like to...` 经语境提示后改为确定承担职责的 `I will...`。维持 🟡，提示后改写不算独立首答。；12-17：先遗漏负责，随后两次正确，继续观察。 |
+| be in charge of + doing（负责做某事） | 🟡 | 2026-06-23 | 2026-12-23 | 11-10/11 在招聘场景多次正确使用 `be in charge of updating...`；11-10 偏好表达 `I would like to...` 经语境提示后改为确定承担职责的 `I will...`。维持 🟡，提示后改写不算独立首答。；12-17：先遗漏负责，随后两次正确，继续观察。 12-23 U019 职责结构正确，经历时间范围修复见 U022–023。 |
 | back in + 时间（早在……那会儿） | 🟡 | 2026-06-27 | 2026-06-27 | 45BEC 提取；5/6+QF；时态反射（完成时→过去时）经过 3 轮加练后建立；`back in` + 时间段（非时间点）搭配需注意 |
 | communicate 职场义（同步/告知） | 🟡 | 2026-06-27 | 2026-06-27 | 45BEC 提取；6/6+QF；`communicate sth to sb` 全句式稳固；QF 场景理解偏差 1 次；漏 `to sb` 1 次 |
 | not really like（不算是/算不上） | 🟡 | 2026-06-27 | 2026-06-27 | 47BEC 提取；4/6+QF（虚拟跳过）；核心语义内化；特殊疑问句 `as` + `like` 结构冲突 1 次 |
@@ -384,3 +390,7 @@
 - 逐句证据见 [会话笔记](../sessions/2026-12-17/session-notes.md)。新增项未输出者仅为学习候选，不视为掌握。既有超限未解决：缺乏全库逐项最近三次正确主动复用证据，不按日期强行归档。
 
 - 第一阶段补录：be supposed to / pick up on、check with、rely on ... to do 均正确；relies on 外部 API 加练正确。自动化测试名词搭配待观察；不据此强行归档。
+
+## 2026-12-23 维护说明
+
+编号见[逐句笔记](../sessions/2026-12-23/session-notes.md)。新增行日期按本次纳入记录。旧池已超 80，本轮涉及的绿色候选或未满 14 天，或不足以核实最近三次独立复用。未按同题重答强行归档，存量仍待核查。
