@@ -1,6 +1,17 @@
 # 待解决的知识缺口 (Knowledge Gaps)
 
-## 2026-12-23｜当前复测重点
+## 2026-12-26｜当前复测重点
+
+见[错题复习索引](../sessions/2026-12-26/session-notes.md#review)。下列 4 组为本次新增或复发，旧记录按各自日期保留。
+
+- 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。换场景检验能否先问出目标问题。
+- 🔴 **主干** · U016 you hasn't，U022 I'd curious，U024 do 后缺 we、tasks 误作资源分配者，U045 重复 it。U046 依示范修正。
+- 🔴 **句型小词** · U038 a lot 后漏 of，U053 漏 if，U056 My suggestion is 后漏 to。U039、054 已补，U057 只验证了 I'd suggest doing。
+- 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。复测具体方案、工作模式和真实反馈。
+- 🟡 **同场修复** · wait for、lack of、lead sb to do、go fully remote、ask sb sth。U023、025 只接 into it，另测 into doing。U028 require + 名词不代表 require doing 已掌握。
+- 🟢 **有隔场证据** · U017、033 的 coordinate with。泛指 in-person interaction 已归档，继续观察特指。
+
+## 2026-12-23｜历史复测重点
 
 证据编号见[逐句笔记](../sessions/2026-12-23/session-notes.md)。按本轮状态选择，旧条目保留作历史。
 
@@ -148,7 +159,7 @@
 - [ ] **🔴 `entail` 主被动语义角色映射（新缺口）**: 2026-10-21 无提示时先写 `will be involved in this rollout plan`，讲解后又写 `will be entailed in this rollout plan`；连续两轮让 `UI changes` 充当被动主语。应固化主动底层句 `The rollout plan entails UI changes`，再做 Wh 宾语前置。
 - [ ] **🔴 形容词的语义主语错绑（`effortless`）**: `make the person in charge effortless` ❌、`the person in charge would be effortless to confirm` ❌。`effortless` 描述事情/过程“不费力”，不能直接描述人。应使用 `It is effortless for sb to do`、`make the process effortless` 或 `sb does sth effortlessly`。2026-09-08 连续两次暴露。
 ### 🟡 持续观察 (Monitoring)
-- [ ] **interaction 泛指/特指冠词选择（持续观察）**: 11-12 对泛指 `I prefer ___ in-person interaction` 留空、对前文已确定的交流填 the，理解检查均正确；11-13 泛指句首答用 the，提示后改为零冠词并补 already very。12-01 Quick Fire 最终泛指 interaction 零冠词正确，但经过搭配提示；继续以新语境确认该区别能否无提示迁移。
+- [ ] **interaction 特指及搭配（12-26 泛指已归档）**: 11-12 对泛指 `I prefer ___ in-person interaction` 留空、对前文已确定的交流填 the，理解检查均正确；11-13 泛指句首答用 the，提示后改为零冠词并补 already very。12-01 Quick Fire 最终泛指 interaction 零冠词正确，但经过搭配提示；继续以新语境确认该区别能否无提示迁移。
 > 已发现但非近期高频复发的缺口。Flash Correct 低频抽查，Role-play 中留意。
 > 注意：`discuss` 及物性从 Active 移入，持续抽查。
 

@@ -413,3 +413,18 @@
 - **in batches** — 09-11 首次学习，11-10/11 多次在不同句式与场景中正确主动使用，最近三次主动复用正确，满足超过 14 天且状态为绿色的归档条件。
 - **ever** — 保留 2026-05-13 的历史归档记录；11-12 用户提出用法疑问后重新激活至 active-pool 🟡。本轮两次正确输出均为提示后的练习，不覆盖此前记录，也不按新一轮无提示掌握处理。
 - 本次不批量归档其他候选项；`interaction` 继续在 active-pool 观察。
+
+## 2026-12-26｜interaction / in-person interaction 泛指用法
+
+- 11-12 首学，12-23 U054–055 已有正确记录。12-26 在不同场景连续正确，升为 🟢 后归档。见[假设转型 U043](../sessions/2026-12-26/session-notes.md#u043)、[租金讨论 U044](../sessions/2026-12-26/session-notes.md#u044) 和 [HR 问卷 U057](../sessions/2026-12-26/session-notes.md#u057)。U046 为照示范重说，不依赖该句作判据。
+- 范围仅含泛指时不加 the。特指、have an interaction 和 remotely 的独立搭配按原记录继续观察。
+- 原候选库备注保存如下。
+
+> 11-12 对泛指句留空、对前文已明确的 yesterday interaction 选 the 均正确；但 11-13 泛指句首答用了 the，经提示才改为零冠词，尚不稳定。11-13/12-01 最终改写中的泛指 interaction 均正确；12-01 QF2 的 have interaction 及 remotely 经提示修复。维持 🟡。 12-23 U054、055 泛指用法正确，继续观察。
+
+## 2026-12-26｜pick up on 再归档
+
+- 05-02 初学。复核[12-23 的 U093、U095](../sessions/2026-12-23/session-notes.md) 以及 [12-26 的 U045](../sessions/2026-12-26/session-notes.md#u045)，三次均正确表达“察觉”。U093 漏建议、U045 前句重复主语仍单独保留为缺口。U045 有指定词，下次归档抽查可不提示。
+- 原候选库备注保存如下。
+
+> 06-27 3 次成功复用 ✅；07-02 boost R1: `picked up on the difference` ✅ `on + 名词短语` 跨 session 持续稳定，可归档 🏆；12-17：前序摘要记录 The team has picked up on this issue 正确；保守不归档。 12-23 U090–091 两次遗漏，U092 提示后完成，U093、095 成功。

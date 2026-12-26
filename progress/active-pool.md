@@ -7,26 +7,35 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
+| hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。 |
+| I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
+| intangible benefits of | 🟡 | 2026-12-26 | 2026-12-26 | U027–046、057。搭配稳定，另查部分否定与单一主语。 |
+| a lack of / lead sb to do | 🟡 | 2026-12-26 | 2026-12-26 | U030–032 连续修复介词和因果结构，换新主语复测。 |
+| wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，需与 now 一起检查。 |
+| go fully remote / hybrid working | 🟡 | 2026-12-26 | 2026-12-26 | U041 mixed working 待修复，U042–043 两种结构混用后修复。 |
+| My suggestion is to do | 🔴 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，未复测名词句型。 |
+| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。 |
+| ask sb a question / raise a question | 🟡 | 2026-12-26 | 2026-12-26 | U048–050 向人提问与提出议题。 |
+| 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
 | get more involved / get sb to participate | 🟡 | 2026-12-23 | 2026-12-23 | U062 错用 participated，U063 修复前一结构。 |
 | track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-23 | U065 提示后用对，待独立复测。 |
 | the more …, the more … | 🟡 | 2026-12-23 | 2026-12-23 | U078 自主尝试，U080–081 修复 efficiently。 |
-| take … fully into account | 🟡 | 2026-12-23 | 2026-12-23 | U073–075 补程度和时间。 |
+| take … fully into account | 🟡 | 2026-12-23 | 2026-12-26 | U073–075 补程度和时间。 12-26 U024 用出 take into account，未单独测试 fully。 |
 | ask about / dissatisfaction with | 🟡 | 2026-12-23 | 2026-12-23 | U085、091 搭配待测，U092 提示后成功。 |
 | find out about / find out why | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 about 后修复；定位对象用 find。 |
-| coordinate with | 🟡 | 2026-12-17 | 2026-12-23 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 |
+| coordinate with | 🟢 | 2026-12-17 | 2026-12-26 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 12-26 U017、033 均主动保留 with，首次学习未满 14 天。 |
 | worry about / my concern is that | 🟡 | 2026-12-17 | 2026-12-23 | what I worry is 遗漏 about。 12-23 U004 worry about 首答正确，其他结构未测。 |
-| put effort into doing | 🔴 | 2026-12-17 | 2026-12-23 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 |
+| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，直接接 doing 仍需独立验证。 |
 | compensate sb for overtime / compensation | 🟡 | 2026-12-17 | 2026-12-23 | make a compensation for the working overtime。 12-23 U003 无提示正确，观察保留。 |
 | alternative of doing / alternative to doing | 🟡 | 2026-12-17 | 2026-12-23 | alternative to take。 12-23 U007 指定搭配后正确，U072 自主使用 alternatives。 |
 | give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。 |
-| get sb up to speed | 🟡 | 2026-12-17 | 2026-12-23 | 已讲解，未独立输出。 12-23 U031 自主复用，单独表达尽快需加速度信息。 |
+| get sb up to speed | 🟢 | 2026-12-17 | 2026-12-26 | 已讲解，未独立输出。 12-23 U031 自主复用，单独表达尽快需加速度信息。 12-26 U008、014 在两个场景中正确输出。首次学习未满 14 天。 |
 | share the workload | 🟡 | 2026-12-17 | 2026-12-23 | 已讲解，未独立输出。 12-23 U034 主动正确，U035 保留。 |
 | time off in lieu / compensatory time off | 🟡 | 2026-12-17 | 2026-12-17 | 已讲解，未独立输出。 |
 | without compromising quality | 🟢 | 2026-12-17 | 2026-12-23 | 翻译及 RP 连续正确；未满足归档日期。 12-23 U027 独立正确，未达时间门槛。 |
 | have no problem doing | 🟡 | 2026-12-17 | 2026-12-23 | RP 错搭配，FC 修复。 12-23 U029 结构正确但时间未换，U030 修复。 |
 | ever (Do you ever...? 偶尔／有时) | 🟡 | 2026-05-13 | 2026-12-23 | 原已归档；用户提出 ever 用法疑问后重新激活。11-12 两个提示场景输出正确；尚无新的无提示复用证据，维持 🟡。；12-17：Do you ever run into... 正确一次，继续间隔复测。 12-23 U019 现在与经历混淆，U020、022、023 修复。 |
-| interaction / in-person interaction | 🟡 | 2026-11-12 | 2026-12-23 | 11-12 对泛指句留空、对前文已明确的 yesterday interaction 选 the 均正确；但 11-13 泛指句首答用了 the，经提示才改为零冠词，尚不稳定。11-13/12-01 最终改写中的泛指 interaction 均正确；12-01 QF2 的 have interaction 及 remotely 经提示修复。维持 🟡。 12-23 U054、055 泛指用法正确，继续观察。 |
 | step in | 🟡 | 2026-04-25 | 2026-12-23 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆；12-17：多次主动正确，Type1/3 均通过。 12-23 U038 首答误用 interact，U039 提示修正，U041 主动复用。 |
 | run into (issues/problems) | 🟢 | 2026-04-27 | 2026-12-17 | 09-21 在第三条件句中正确使用 `would not have run into`，过去分词与介词均稳定，维持 🟢；12-17：Do you ever run into any communication issues... 正确。 |
 | entail | 🟡 | 2026-04-28 | 2026-12-23 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡；12-17：主动 Wh、Tag、选择、条件及 QF1 连续正确；独立否定仍待测，不归档。 12-23 U015 漏用，U016 重提目标后使用独立否定句。 |
@@ -60,9 +69,8 @@
 | as + adj 作状语 | 🟡 | 2026-06-15 | 2026-06-15 | 22BEC 提取；2/6+QF；自我纠正成功（`as a separate one`→`as separate`）🏆 |
 | drive engagement | 🟡 | 2026-05-02 | 2026-12-23 | drive 过去分词 driven 12-23 U052、056 正确 driven，U057 漏用，U058 补入但缺主语，U059 成功。 |
 | get on board with | 🟡 | 2026-05-02 | 2026-12-23 | 06-16 修复成功→07-02 boost R4: `got onboard with it very quickly` ✅ 隔 15 天成功复用，升级 🟢 🏆 12-23 U073 on boards，U074 修复，U084、095 双词复用。 |
-| pick up on | 🟡 | 2026-05-02 | 2026-12-23 | 06-27 3 次成功复用 ✅；07-02 boost R1: `picked up on the difference` ✅ `on + 名词短语` 跨 session 持续稳定，可归档 🏆；12-17：前序摘要记录 The team has picked up on this issue 正确；保守不归档。 12-23 U090–091 两次遗漏，U092 提示后完成，U093、095 成功。 |
 | intangible pieces of | 🟡 | 2026-05-02 | — | 选择疑问句平行结构、If not for |
-| leading question | 🟡 | 2026-05-02 | — | indifferent vs neutral 词义 |
+| leading question | 🟡 | 2026-05-02 | 2026-12-26 | indifferent vs neutral 词义 12-26 U047–057 六类句式与问卷模拟。U048 raise → U049、050 ask sb sth，同场提示后正确，保留观察。 |
 | most likely | 🟢 | 2026-05-02 | 2026-05-08 | 否定语序已固化；隔夜抽查通过 🏆 |
 | hop on a meeting | 🟢 | 2026-05-02 | — | 5 句式全通关 🏆 |
 | I'd be curious from your perspective | 🔴 | 2026-05-02 | — | 主动使用意识需加强 |
@@ -229,7 +237,7 @@
 | tricky（棘手的/需要仔细处理的） | 🟢 | 2026-08-21 | 2026-08-21 | 57BEC 提取；语义稳定；比较级/最高级 `trickier / trickiest` 待隔场抽查 |
 | there may not be any way to do（可能没有办法做） | 🟡 | 2026-08-21 | 2026-08-21 | 57BEC 提取；最终通关，但曾多次改用 `there may be no way` / `may not be able to` 回避目标结构 |
 | marketing material / materials（营销材料/物料） | 🟡 | 2026-08-21 | 2026-08-21 | 57BEC 提取；集合概念单数 vs 多份具体物料复数已讲清；数、助动词、代词一致性待复测 |
-| I would suggest + doing（委婉建议做某事） | 🟢 | 2026-08-26 | 2026-09-21 | 58BEC 完整训练后，09-21 隔场正确输出 `I suggest releasing...`；动名词形式稳定，升级 🟢 |
+| I would suggest + doing（委婉建议做某事） | 🟢 | 2026-08-26 | 2026-12-26 | 58BEC 完整训练后，09-21 隔场正确输出 `I suggest releasing...`；动名词形式稳定，升级 🟢 12-26 U057 正确使用 I'd suggest adjusting。与 U056 的名词句型分开。 |
 | I suppose + clause / Do you suppose...?（推测/征询判断） | 🟡 | 2026-08-26 | 2026-08-26 | 58BEC 提取；5 类句式完成，Tag 稳定；搭配 `make an impression on`、`person in charge` 待巩固 |
 | a tangled mess of + noun（一团相互纠缠的……） | 🟢 | 2026-08-26 | 2026-09-21 | 09-21 两次完整正确使用 `a tangled mess of dependencies`，与 `sort out`/`keep doing` 组合自然，升级 🟢 |
 | give sb time to do sth（给某人时间做某事） | 🟡 | 2026-08-26 | 2026-09-08 | 59BEC 多次正确复用；一次出现 giver/receiver 反转，维持 🟡 |
@@ -249,7 +257,7 @@
 | if I may（正式请求许可／礼貌插话；谓语可按语境省略） | 🟡 | 2026-10-27 | 2026-10-27 | 65BEC 补训；5 轮核心+2QF 完成；主动识别 `if I may [do so/ask/speak]` 的省略机制，并指出孤立题缺少语用场景、`ask` 并非必需；委婉反对中两次漏 `yet`，礼貌提问首次误用一般现在时，QF2 首轮未按要求置于句尾且写成 `submit the conflict of interest`，修正为 `I'd like to declare a conflict of interest now, if I may` 后通过，需隔场复测句尾用法与信息忠实度 |
 | part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-11-11 | 65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
 
-**当前数量**：210 条（⚠️ 远超 80 上限；本轮已扫描归档候选，但未逐项满足“最近 3 次主动复用全对”的可核验证据，暂不贸然归档。下次 session 优先做证据核验与批量归档）
+**历史快照**：210 条（⚠️ 远超 80 上限；本轮已扫描归档候选，但未逐项满足“最近 3 次主动复用全对”的可核验证据，暂不贸然归档。下次 session 优先做证据核验与批量归档）
 
 ## 2026-11-02｜wx-acp-codex-o9cq808V 全会话补录证据
 
@@ -394,3 +402,7 @@
 ## 2026-12-23 维护说明
 
 编号见[逐句笔记](../sessions/2026-12-23/session-notes.md)。新增行日期按本次纳入记录。旧池已超 80，本轮涉及的绿色候选或未满 14 天，或不足以核实最近三次独立复用。未按同题重答强行归档，存量仍待核查。
+
+## 2026-12-26 维护说明
+
+[U001–057](../sessions/2026-12-26/session-notes.md) 的新搭配按本次入池日期记。原有 hop on a meeting、I'd be curious from your perspective 和 intangible pieces of 记录保留，未把相近题当作原结构复测。most likely 仅出题。interaction 的泛指用法与 pick up on 已移入归档。主表按行计 237 项，仍超 80，历史条目不凭时间或同题重说批量关闭。

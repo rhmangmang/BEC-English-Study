@@ -1,6 +1,11 @@
 # BEC English Study Progress Tracker
 
-## 当前续练入口（2026-12-23）
+## 当前续练入口（2026-12-26）
+
+- [逐句笔记](../sessions/2026-12-26/session-notes.md) · 57 条英文作答，4 个语言点、无灵主语和两次微场景。[纠错与复测](knowledge-gaps.md)。
+- [下一题](next-steps.md)为 68BEC most likely 肯定句第 1 轮，已出未答。保留两个主动跳过项。
+
+## 历史续练入口（2026-12-23）
 
 - [逐句笔记](../sessions/2026-12-23/session-notes.md) · 95 条英文作答，15 道开场纠偏，68BEC 四个语言点及对话。复测重点和证据见 [knowledge-gaps](knowledge-gaps.md)。
 - 已完成 get on board with 与 pick up on 综合回应。下一题为 [hop on 第 1 轮](next-steps.md)，不要重复上次角色对话。

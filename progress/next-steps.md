@@ -1,11 +1,19 @@
 # 下一步计划 (Next Steps)
 
-## 2026-12-23｜最新续练入口
+## 2026-12-26｜最新续练入口
+
+- [x] 上次未答题见[U001](../sessions/2026-12-26/session-notes.md#u001)。hop on a call、I'd be curious to、intangible、leading question 均覆盖六类句式、快速回应和加练。两次短场景 U026、057 已反馈，另完成无灵主语专项。
+- [x] 已核对学生提问。按学生要求跳过 from your perspective 和名词 + of + doing，不统计为通关。
+- [ ] **先接 68BEC [most likely](../texts/68BEC-43s.md#L431) 肯定句第 1 轮**。“我们很可能需要重新评估项目成本。”已出未答，勿预填学生答案。
+- [ ] 轮换少量[纠偏](../sessions/2026-12-26/session-notes.md#review)。优先测时间/程度、My suggestion is ...、主语和 put effort into doing，再查过去假设、资源分配和提问目的。
+- [ ] 保留上次未专项复测的 they / them、had run、need / require doing 和旧说明页断点。下一次按计划抽查归档 2–3 项。候选库、缺口区原有超限仍待核验。
+
+## 2026-12-23｜历史续练入口
 
 - [x] 12-17 开场题已答。15 道纠偏与穿插题见[逐句笔记](../sessions/2026-12-23/session-notes.md) U001–030，提示后修复不视为独立掌握。
 - [x] all hands on deck、drive engagement、get on board with、pick up on 已走完六类句式和 Quick Fire。U095 已整合后两点，不续追问。
-- [ ] **先接 hop on 肯定句第 1 轮**：我们需要快速通个电话，讨论客户对项目进度的顾虑。已出未答，不能记为已完成。
-- [ ] 之后依 68BEC 学生实际提问选点，核对 from your perspective。每 2–3 个点一次短场景，回答 2–3 句至少用两个点，反馈后结束。
+- [x] 12-26 U001 已答。**原 hop on 肯定句第 1 轮**：我们需要快速通个电话，讨论客户对项目进度的顾虑。U004 补出 quick call。
+- [x] 之后依 68BEC 学生实际提问选点，核对 from your perspective。每 2–3 个点一次短场景，回答 2–3 句至少用两个点，反馈后结束。
 - [ ] 间隔复测 they / them、need / require、effort、had run、双时间信息。轮换少量纠偏，不延长连续复习。每日首次会话按计划做归档抽查。
 - [ ] 保留以往跳过项与旧说明页断点。全库 SRS 与缺口超限问题仍待核查。
 
