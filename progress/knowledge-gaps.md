@@ -4,7 +4,7 @@
 
 见[错题复习索引](../sessions/2026-12-26/session-notes.md#review)。下列 4 组为本次新增或复发，旧记录按各自日期保留。
 
-- 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。U077 漏 on time，影响原意。U082 保留 on time today，但漏了只收齐一半反馈。U083 追问后补出约 50% 和还需一天，未明确 it 所指。U084 时间和数量齐全，回复来源误用 of。U085 正确表达“昨天才”和数量，但 hear from 后误接客户的回复。U086 已修复来源，今早误说成 today’s morning，待复测 this morning。换场景检验能否先问出目标问题。
+- 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。U077 漏 on time，影响原意。U082 保留 on time today，但漏了只收齐一半反馈。U083 追问后补出约 50% 和还需一天，未明确 it 所指。U084 时间和数量齐全，回复来源误用 of。U085 正确表达“昨天才”和数量，但 hear from 后误接客户的回复。U086 已修复来源，今早误说成 today’s morning，U087 已改用 this morning，范围与数量均正确。换场景检验能否先问出目标问题。
 - 🔴 **主干** · U016 you hasn't，U022 I'd curious，U024 do 后缺 we、tasks 误作资源分配者，U045 重复 it。U046 依示范修正。
 - 🔴 **句型小词** · U038 a lot 后漏 of，U053 漏 if，U056 My suggestion is 后漏 to。U039、054 已补，U057 只验证了 I'd suggest doing。
 - 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。U079 把问卷说成 investigation，U080 已改用 questionnaire，但 ended up 后误接 send 原形，漏 first 和“直接”。U081 补出 first 并改用 ended up allocating。复测具体方案、工作模式和真实反馈。
