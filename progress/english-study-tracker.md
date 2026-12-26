@@ -2,8 +2,9 @@
 
 ## 当前续练入口（2026-12-26）
 
-- [逐句笔记](../sessions/2026-12-26/session-notes.md) · 88 条英文作答，5 个语言点、无灵主语和三次微场景。[纠错与复测](knowledge-gaps.md)。
-- [下一题](next-steps.md)为主格和宾格复测 1/3。两项归档抽查已加练。most likely 和建议句型纠偏已完成。保留两个主动跳过项。
+- **本日两场共 88 条英文作答**　[首场 U001–057](../sessions/2026-12-26/session-notes.md#first-session) · [第二场 U058–088](../sessions/2026-12-26/session-notes.md#second-session)。第二场有 31 条英文作答（36 句），另有[截止时间](../sessions/2026-12-26/session-notes.md#question-eod)和[回复来源](../sessions/2026-12-26/session-notes.md#question-hear)两次追问。
+- **复习重点**　[逐题不足与改法](../sessions/2026-12-26/session-notes.md#review-2) · [跨题复测记录](knowledge-gaps.md)。优先检查是否回答了经理关心的交期、是否保留数量和时间、`from` 后接的消息来源是否正确。
+- **下一题已出未答**　[主格和宾格 1/3](../sessions/2026-12-26/session-notes.md#next)。接续[下一步计划](next-steps.md)，保留两项主动跳过的练习。
 
 ## 历史续练入口（2026-12-23）
 

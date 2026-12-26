@@ -16,7 +16,7 @@
 | wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，U075 正确使用 wait for + 名词，待复测接人和动作。 |
 | go fully remote / hybrid working | 🟡 | 2026-12-26 | 2026-12-26 | U041 mixed working 待修复，U042–043 两种结构混用后修复。 |
 | My suggestion is to do | 🟡 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，U073–075 连续三题保留不定式 to，待隔场复测。 |
-| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066 正确用 resources，未直接复测 assign。 |
+| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066、073、081 使用 resources。U073 正确保留接收方前的 to，尚未直接复测 assign。 |
 | ask sb a question / raise a question | 🟡 | 2026-12-26 | 2026-12-26 | U048–050 向人提问与提出议题。 |
 | 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
@@ -28,10 +28,10 @@
 | find out about / find out why | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 about 后修复；定位对象用 find。 |
 | coordinate with | 🟢 | 2026-12-17 | 2026-12-26 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 12-26 U017、033 均主动保留 with，首次学习未满 14 天。 |
 | worry about / my concern is that | 🟡 | 2026-12-17 | 2026-12-23 | what I worry is 遗漏 about。 12-23 U004 worry about 首答正确，其他结构未测。 |
-| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，U061 误用 to，U062 改为 into improving，U074 再次用对 into collecting。 |
+| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，U061 误用 to，U062 改为 into improving，U074 再次用对 into collecting。动名词搭配本场修复。 |
 | compensate sb for overtime / compensation | 🟡 | 2026-12-17 | 2026-12-23 | make a compensation for the working overtime。 12-23 U003 无提示正确，观察保留。 |
 | alternative of doing / alternative to doing | 🟡 | 2026-12-17 | 2026-12-23 | alternative to take。 12-23 U007 指定搭配后正确，U072 自主使用 alternatives。 |
-| give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。 |
+| give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。12-26 U070 的 a new ETA 自然，但仅验证对时间的预估。 |
 | get sb up to speed | 🟢 | 2026-12-17 | 2026-12-26 | 已讲解，未独立输出。 12-23 U031 自主复用，单独表达尽快需加速度信息。 12-26 U008、014 在两个场景中正确输出。首次学习未满 14 天。 |
 | share the workload | 🟡 | 2026-12-17 | 2026-12-23 | 已讲解，未独立输出。 12-23 U034 主动正确，U035 保留。 |
 | time off in lieu / compensatory time off | 🟡 | 2026-12-17 | 2026-12-17 | 已讲解，未独立输出。 |
@@ -124,7 +124,6 @@
 | office space | 🟢 | 2026-05-13 | — | 🏆 |
 | have + 时间 + off | 🟢 | 2026-05-13 | — | 🏆 |
 | invite sb over | 🟢 | 2026-05-13 | — | 🏆 |
-| have/get sth done | 🟢 | 2026-04-19 | 2026-05-16 | 🔴 -> 🟢 跨越式修复 🏆 |
 | start school | 🟡 | 2026-05-16 | 2026-05-16 | 新学 |
 | take part in | 🟡 | 2026-05-16 | 2026-05-16 | 新学，注意 `taken` 过去分词 |
 | with + doing | 🟡 | 2026-05-16 | 2026-05-16 | 新学 |
@@ -255,7 +254,7 @@
 | the issue of / issues with + noun（议题／具体问题） | 🟡 | 2026-09-21 | 2026-10-21 | 10-21 多次正确区分“议题”与“具体问题”，含 Tag 与 Micro Role-play；维持 🟡 等待下一次无提示复用 |
 | call + object + noun complement（称某物为……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；5 类句式+3QF+Micro RP 完成；Tag 极性、类别名词冠词及自由命名词汇均经修正后通过 |
 | deserve + noun（值得／理应配有……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；6/6+2QF+Micro RP 完成；选择问句倒装错误 1 次，QF 语义关系与信息忠实度多轮修正 |
-| hear from + person/organization（收到消息／听取意见） | 🟡 | 2026-10-26 | 2026-12-26 | U084 未用出 hear from，误用 replies of 表示来源。U085 把 hear from 和 customers’ replies 混用，U086 正确使用 hear from the two teams。U087 正确用 replied to us，U088 按要求换主语用对 we only heard from two，待无提示复测。 12-26 U076 换用 receive … replies，未更新成功复用日期。11-04 `We need to hear from two teams now.` 来源框架正确，🔴→🟡观察；意见内容依语境，仍待新场景复测。历史： 65BEC 补训；6/6+2QF 完成；两次混成 `hear from + views`，两次未使用目标结构；早期 QF 多次改变决策主体或内容；10-30 在 `part of` 快练中两次按提示正确复用，仍需无提示复测 |
+| hear from + person/organization（收到消息／听取意见） | 🟡 | 2026-10-26 | 2026-12-26 | U084 未用出 hear from，误用 replies of 表示来源。U085 把 hear from 和 customers’ replies 混用，U086 正确使用 hear from the two teams。U087 正确用 replied to us，U088 按要求换主语用对 we only heard from two，待无提示复测。 U076 使用 receive … replies。11-04 `We need to hear from two teams now.` 来源框架正确，🔴→🟡观察；意见内容依语境，仍待新场景复测。历史： 65BEC 补训；6/6+2QF 完成；两次混成 `hear from + views`，两次未使用目标结构；早期 QF 多次改变决策主体或内容；10-30 在 `part of` 快练中两次按提示正确复用，仍需无提示复测 |
 | if I may（正式请求许可／礼貌插话；谓语可按语境省略） | 🟡 | 2026-10-27 | 2026-10-27 | 65BEC 补训；5 轮核心+2QF 完成；主动识别 `if I may [do so/ask/speak]` 的省略机制，并指出孤立题缺少语用场景、`ask` 并非必需；委婉反对中两次漏 `yet`，礼貌提问首次误用一般现在时，QF2 首轮未按要求置于句尾且写成 `submit the conflict of interest`，修正为 `I'd like to declare a conflict of interest now, if I may` 后通过，需隔场复测句尾用法与信息忠实度 |
 | part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-11-11 | 65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
 
@@ -407,4 +406,6 @@
 
 ## 2026-12-26 维护说明
 
-[U001–057](../sessions/2026-12-26/session-notes.md) 的新搭配按本次入池日期记。原有 hop on a meeting、I'd be curious from your perspective 和 intangible pieces of 记录保留，未把相近题当作原结构复测。most likely 在 U058–072 续练完成。interaction 的泛指用法与 pick up on 已移入归档。主表按行计 237 项，仍超 80，历史条目不凭时间或同题重说批量关闭。
+[U001–057](../sessions/2026-12-26/session-notes.md) 的新搭配按本次入池日期记。原有 hop on a meeting、I'd be curious from your perspective 和 intangible pieces of 记录保留，未把相近题当作原结构复测。interaction 的泛指用法与 pick up on 已移入归档。
+
+[第二场 U058–088](../sessions/2026-12-26/session-notes.md#second-session) 已复测 most likely、建议句型和回复来源。归档抽查后，depend on 和 end up doing 回到观察。have/get sth done 的三次用例见[归档记录](mastered-points.md#dec26-causative)。主表共 238 项，仍超 80 项。其余历史条目按原证据保留。

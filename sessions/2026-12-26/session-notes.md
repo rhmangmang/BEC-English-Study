@@ -1,6 +1,10 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 88 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
+**68BEC · 两场共 88 条英文作答**　[首场 U001–057](#first-session) · [第二场 U058–088](#second-session) · [第二场错题复习表](#review-2) · [下一题](#next)
+
+> **本次续练的复习重点**　先看 [U071](#u071) 和 [U072](#u072)，比较两次给 PM 的回答。再用 [U085](#u085) 和 [U088](#u088) 检查收到回复时，`from` 后面应该接谁。
+
+<a id="first-session"></a>
 
 ## 首场会话概览
 
@@ -8,7 +12,7 @@
 - **主要主题**：[68BEC 远程入职](../../texts/68BEC-43s.md)，技术评审、重构成本、交付协调、远程办公、用户访谈和问卷设计。
 - **主要语言点**：hop on a call、I'd be curious to、intangible、leading question。每个点覆盖六类句式和快速回应，另练无灵主语。场景模拟紧随相应语言点，分别见 [U026](#u026) 和 [U057](#u057)。
 - **记录口径**：57 条英文作答，按消息编号，多句保留在同一条内。包括首次尝试、加练、跟读式重说与自由回应。保留原拼写、大小写、句内空格和标点。题目与场景有节录，修正和参考表达供复习，不算作学生的答案。✅ 目标达成，🟡 语义、搭配或任务有偏差，🔴 有明确错误。可选优化不扣作语法错误。
-- **优先复习**：长句中漏主语、重复主语、漏 be 或 if，遗漏 now / also，回应从投入转成收益或优先级。先看[错题复习索引](#review)，下次从[未答题](#next)继续。
+- **优先复习**：长句中漏主语、重复主语、漏 be 或 if，遗漏 now / also，回应从投入转成收益或优先级。先看[首场错题复习索引](#review)，再看[第二场如何复测](#second-session)。
 
 | 范围 | 内容 | 作答数 |
 |---|---|---:|
@@ -617,9 +621,11 @@
 - U018、021、025、026 正确保持间接问句语序。U026 和 U057 各完成一次跨语言点整合，后者能从识别偏差过渡到建议修改问卷。
 - U027、035、037、040、043、044、057 中 in-person interaction 泛指时均未多加 the。这个小项有连续证据，不能据此判定全部冠词问题已解决。
 
-<a id="next"></a>
+<a id="first-next"></a>
 
-## 下次会话的行动项
+## 首场结束时的行动项
+
+> 第 1 项已在 [U058](#u058) 接续，原建议句型已[三次复测](#suggestion)，归档抽查见 [U076–081](#archive-check)。最新进度见[第二场结束时的行动项](#next)。
 
 1. **先接 [most likely](../../texts/68BEC-43s.md#L431) 肯定句第 1 轮**。已讲副词用法，已出未答。“我们很可能需要重新评估项目成本。” 不提前提示答案。
 2. 每次只出一题。分散复测 My suggestion is ...、put effort into doing、时间信息和条件句。换一个技术评审场景，要求先回答可行性，再问投入。短场景完成后换点。
@@ -629,138 +635,514 @@
 
 本次按 [03-14 会话笔记](../2026-03-14/session-notes.md) 组织。原答和订正分栏，保留课堂讨论后的修订。参考 [Cambridge 条件句](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if)、[反意疑问句](https://dictionary.cambridge.org/grammar/british-grammar/tags)、[delay](https://dictionary.cambridge.org/dictionary/english/delay)、[would](https://dictionary.cambridge.org/grammar/british-grammar/would) 与 [British Council 名词修饰语](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/noun-modifiers)。
 
+---
+
+<a id="second-session"></a>
+
+## 【第二场】68BEC · 交付预测、原计划与实际结果、客户回复
+
+### 会话概览
+
+- **日期**　2026-12-26。承接首场留下的 [most likely 首题](#u058)。时长和逐题反应速度没有可靠记录。
+- **本场记录**　31 条英文作答（U058–U088），按书面断句计 36 句，含口语省略句，另有 2 次中文追问。U063、U069、U071、U072、U082 各含两句，逐句点评。U069 末尾原本没有句号。多句保留在同一条学生原答中，导师示例单列。
+- **主要主题**　用 `most likely` 判断项目能否按期交付，说明原计划为何改变，区分谁发来消息、谁收到消息。
+- **最值得先复习**　[U069–072](#u069) 从“如果……就……”进到明确预测，[U079–082](#u079) 追踪 `end up doing` 的一次回退，[U084–088](#u084) 对照发信人和收信人的说法。
+- **阅读标记**　✅ 表示该项表达准确。🟡 标出信息遗漏、任务偏差或需要看语境的选择。🔴 标出本句明确需要改的结构。可选润色不计作错误。
+
+| 训练内容 | 作答条数 | 复习时先看什么 |
+|---|---:|---|
+| [U058–066 · 六类造句](#u058) | 9 | 6 道首题，3 道加练。疑问句、选择问句和过去假设各追加一次 |
+| [U067–072 · Quick Fire 与理解检查](#u067) | 6 | 两轮快速回应，含追问和换题共 5 条，另有 1 条截止时间翻译 |
+| [U073–075 · 建议句型](#suggestion) | 3 | 三次都保留了 `to`，再辨认后面跟的动作、对象与数量 |
+| [U076–081 · 归档抽查和综合加练](#archive-check) | 6 | `depend on`、`end up doing` 各有首答与加练，另有 2 道综合题 |
+| [U082–083 · Micro Role-play](#u082) | 2 | 第一轮漏了进度数字，追问后补出约一半和还需一天 |
+| [U084–088 · 时间与数量纠偏](#u084) | 5 | 3 道题、1 次纠错加练、1 次换主语重说 |
+
+[重点纠错与不足](#review-2) · [知识差距与掌握情况](#gaps-2) · [下次从这里继续](#next)
+
 <a id="most-likely"></a>
 
-## 同日续练 · 68BEC most likely（U058–072）
+### 造句训练记录
 
-接上方未答题。新增 15 条英文作答，另有一次中文追问。下表左列标明训练任务，原答与点评分列。文本消息没有可靠的反应时长。
+#### 语言点 5 · most likely（很可能）
 
-### 六类句式
+[68BEC 开头的原话](../../texts/68BEC-43s.md#L1) 是 `we most likely have to do it again in April`。[课文问答](../../texts/68BEC-43s.md#L431) 讨论副词用法。这里练的是用副词表示一件事发生的可能性。后面 [U071](#u071) 的 `the most likely outcome` 也成立，那里 `likely` 是修饰名词的形容词。
 
-| 题号与任务 | 原答 | 点评 |
-|---|---|---|
-| U058 肯定，重新评估成本 | We most likely need to estimate the project's costs again. | 副词位置正确。重新估算金额可用 estimate again，重新审视可用 reassess。 |
-| U059 否定，今天不分配资源 | We most likely won't allocate any resource to this task today. | most likely won't、to 和 today 正确。项目资源泛指用 resources 更自然。 |
-| U060 特殊疑问，哪项任务 | Which task will we allocate the more resources to? | 漏 most likely，去掉 the。句尾 to 正确。 |
-| U061 加练，投入更多精力 | Which task will we most likely put more effort to? | 语序修复，末尾用 into。 |
-| U062 反意疑问，改进测试 | We will most likely put more effort into improving tests, won't we? | 尾问和 into doing 正确。tests 指具体测试，testing 可指测试工作。 |
-| U063 选择，先通话还是等回复 | Which one should we most likely do? Have a call or wait for a reply? | 预测用 will 更清楚，漏 first。have a call 可用，未用 hop on。 |
-| U064 加练，分配资源或收集反馈 | What will they most likely do first: allocate resources or collect feedback? | will、first、并列和 collect feedback 正确。 |
-| U065 过去假设，当时通话就很可能不会延期 | If we had hopped on a call at that time, we might have not delayed. | had hopped 正确。漏目标表达，might 通常较弱。更自然的否定是 might not have，进度落后用 fall behind schedule。 |
-| U066 加练，假设多分配资源 | If we had allocated more resources, then we most likely would not have fallen behind schedule. | 过去假设、否定和 fallen 均正确。then 可省。 |
+<a id="u058"></a>
 
-### 快速回应与概念辨析
+#### U058 · Round 1 · 肯定陈述句
 
-| 题号与任务 | 原答 | 点评 |
-|---|---|---|
-| U067 两天内能否上线 | Well, we most likely will release on time. | 有判断，漏理由。中性语序也可用 we'll most likely release。 |
-| U068 追问依据 | Well, I think we can work overtime and fix the top three critical ones, and have them tested by end of day tomorrow. | 给出加班、修复与测试计划。只有三个时 all three 更直接。have them tested 和 by end of day tomorrow 可用。 |
-| U069 一个缺陷无法按时修好 | Well, if this critical one is acceptable, then we can release as scheduled. But if it is not acceptable, then we have to assess it again this afternoon and give you the ETA by end of today | 说明两个分支，漏最可能的结果。明确风险是否可接受。一般表达用 by the end of today。 |
-| U070 冠词理解检查 | We will give you a new ETA by the end of this week at the latest. | 正确。学生问 by end of day 和 by the end of today 的区别。前者是商务惯用语，后者的 the 限定 end。 |
-| U071 追问最可能结果及建议 | Well, the most likely outcome is we will attract more users, because if we fix the critical one, the user experience will be better. And my suggestion is we postpone the release, and when we have the fix tested, we can release. | 形容词用法正确，预测偏到用户增长。My suggestion is (that) we postpone 可用，未测不定式。 |
-| U072 增加两项复杂需求，期限不变 | Well, since these two additional requirements are complicated, I think we most likely won't be able to release as planned. And we suggest we either postpone the release or implement these two additional requirements in the second phase. | 副词用法、预测、理由和两项建议均到位。可用 both 或 them 减少重复。 |
+- **中文**　我们很可能需要重新评估项目成本。
+- **学生答案**　`We most likely need to estimate the project's costs again.`
+- **评价**　✅ `most likely` 放在 `need` 前，`we` 和 `need` 搭配正确。`the project's costs` 清楚地指向这个项目的成本。
+- **辨析**　`estimate … again` 适合“重新算一遍大概多少钱”。若要重新审视原来的成本判断和假设，`reassess` 范围更合适。原句在重新估算金额的情境下可以保留。
+- **参考表达**　`We most likely need to reassess the project costs.`
 
-完成六类句式和两轮快速回应及加练。后续先复测建议句型。参考 [likely](https://dictionary.cambridge.org/grammar/british-grammar/likely-and-unlikely)、[suggest](https://dictionary.cambridge.org/grammar/british-grammar/suggest)、[either … or](https://dictionary.cambridge.org/grammar/british-grammar/either-or)、[end of day](https://dictionary.cambridge.org/dictionary/english/end-of-day)。
+<a id="u059"></a>
+
+#### U059 · Round 2 · 否定陈述句
+
+- **中文**　我们今天很可能不会给这项任务分配资源。
+- **学生答案**　`We most likely won't allocate any resource to this task today.`
+- **评价**　✅ `most likely won't`、`allocate … to this task` 和 `today` 都到位。对照 [U024](#u024)，这次明确由 `we` 分配资源，接收方前也有 `to`。
+- **不足**　🟡 这里泛指人手、经费等项目资源，`any resources` 更自然。`any resource` 可以指任意一项资源，不宜把这个差异记成“any 后一律加复数”。
+- **修正**　`We most likely won't allocate any resources to this task today.`
+
+<a id="u060"></a>
+
+#### U060 · Round 3 · 特殊疑问句
+
+- **中文**　我们最可能给哪项任务分配更多资源？
+- **学生答案**　`Which task will we allocate the more resources to?`
+- **评价**　✅ `Which task will we … to?` 的倒装和句尾介词正确，`resources` 也改成了复数。
+- **不足**　🔴 表示“更多资源”直接说 `more resources`。这里没有“越……越……”的两段比较关系。🟡 漏掉 `most likely` 后，问题偏向询问既定安排，少了让对方做预测的意思。
+- **修正**　`Which task will we most likely allocate more resources to?`
+- **加练原因**　换一个动作，检查疑问句中能否同时保留“最可能”和“更多”。
+
+<a id="u061"></a>
+
+#### U061 · Round 3 加练 · 问精力投入
+
+- **中文**　我们最可能在哪项任务上投入更多精力？
+- **学生答案**　`Which task will we most likely put more effort to?`
+- **评价**　✅ 这次完整保留 `will we most likely`，并且正确说出了 `more effort`。
+- **不足**　🔴 上题的 `allocate resources to a task` 在任务前用 `to`。这题的搭配是 `put effort into a task`，把 `which task` 移到句首后，`into` 仍要留在句尾。另一个句型 `make an effort to do something` 才用不定式表示努力做的事。
+- **修正**　`Which task will we most likely put more effort into?`
+- **复测**　[U062](#u062) 立即换成动名词，[U074](#u074) 又换了一个动作。两次都用对了 `into`。
+
+<a id="u062"></a>
+
+#### U062 · Round 4 · 反意疑问句
+
+- **中文**　我们很可能会投入更多精力改进测试，对吧？
+- **学生答案**　`We will most likely put more effort into improving tests, won't we?`
+- **评价**　✅ `will` 对应 `won't we?`，助动词、主语和正负关系一致。`put more effort into improving` 修复了上一题的搭配。
+- **辨析**　`improving tests` 可以指改进具体测试。若指团队整个测试流程，可说 `improving our testing process`。两者侧重点不同，原句没有语法错误。
+- **参考表达**　`We'll most likely put more effort into improving our testing process, won't we?`
+
+<a id="u063"></a>
+
+#### U063 · Round 5 · 选择疑问句
+
+- **中文**　我们最可能先做什么，通个电话还是等回复？
+- **学生答案**　`Which one should we most likely do? Have a call or wait for a reply?`
+- **第 1 句**　🟡 `should we` 在这个问题中容易听成“我们应该怎么做”，而题目请对方预测。改用 `will we` 能明确意图。`most likely` 已用出，但“先”漏了，`first` 要放回去。
+- **第 2 句**　✅ 两个选项都是动词短语。口头用停顿补充选项可以理解。`have a call` 可用，`hop on a call` 可复用当天的通话表达。
+- **修正**　`What will we most likely do first — hop on a call or wait for a reply?`
+- **自查**　如果对方给的是建议，是否仍能回答你的问题？要预测先后顺序，检查 `will` 和 `first` 是否同时出现。
+
+<a id="u064"></a>
+
+#### U064 · Round 5 加练 · 分配资源还是收集反馈
+
+- **中文**　他们最可能先分配资源还是收集反馈？
+- **学生答案**　`What will they most likely do first: allocate resources or collect feedback?`
+- **评价**　✅ `will they most likely do first` 一次修复了上一轮两处偏差。`allocate resources` 和 `collect feedback` 都能回答前面的 `do first`，`or` 两边形式平行。冒号引出备选动作，整句只需一个问号。
+- **保留原答**　这里承接的是“他们”，`they` 也选对了。单独一次主格正确，不能替代后面的主格与宾格专项。
+
+<a id="u065"></a>
+
+#### U065 · Round 6 · 过去虚拟条件句（Type 3）
+
+- **中文**　要是当时通了电话，我们很可能就不会延期了。
+- **学生答案**　`If we had hopped on a call at that time, we might have not delayed.`
+- **评价**　✅ `If we had hopped on a call` 正确表达过去没有发生的动作。`at that time` 对应“当时”。
+- **不足**　🟡 `might` 在过去假设里可以使用，但这里语气偏弱，也没复用“很可能”。若保留 `might`，普通否定语序是 `might not have delayed`。原答把 `not` 放在 `have` 后，中性陈述里更常把它紧跟在 `might` 后。
+- **语义**　`we delayed` 可表示“我们拖着没行动”。项目进度落后可用 `fall behind schedule`，超过最终期限可用 `miss the deadline`。根据要表达的后果来选。
+- **修正**　`If we had hopped on a call then, we most likely wouldn't have fallen behind schedule.`
+
+<a id="u066"></a>
+
+#### U066 · Round 6 加练 · 资源与进度
+
+- **中文**　如果当初分配了更多资源，我们很可能就不会延期了。
+- **学生答案**　`If we had allocated more resources, then we most likely would not have fallen behind schedule.`
+- **评价**　✅ `had allocated` 对应过去的假设，`would not have fallen` 对应过去可能不同的结果。`most likely`、`more resources` 和 `fallen` 都正确。
+- **辨析**　逗号后的 `then` 表示“那么”，可省略。若特别强调“当初”，可在从句末加 `back then`。过去完成时已交代过去的情境。
+- **复习点**　把 `fall → fell → fallen` 放回完成结构里复习。本题有加练前的示范，换动词后还需验证。
+
+**六类句式复盘**　肯定、否定和反意疑问句首答就用了目标副词。特殊疑问句漏了概率，选择疑问句漏了先后，过去假设弱化了概率。三类都已加练。词典参考见 [likely](https://dictionary.cambridge.org/grammar/british-grammar/likely-and-unlikely)、[estimate](https://dictionary.cambridge.org/dictionary/english/estimate)、[reassess](https://dictionary.cambridge.org/dictionary/english/reassess)、[allocate](https://dictionary.cambridge.org/dictionary/english/allocate)、[effort](https://www.oxfordlearnersdictionaries.com/definition/english/effort)、[选择问句](https://dictionary.cambridge.org/grammar/british-grammar/questions-alternative-questions)、[条件句](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if) 和 [fall behind](https://dictionary.cambridge.org/dictionary/english/fall-behind)。
+
+---
+
+<a id="quick-fire"></a>
+
+### 快速反应训练（Quick Fire）· 给 PM 一个能用于决策的判断
+
+#### 场景一 · 距上线两天，测试团队发现三个严重缺陷
+
+<a id="u067"></a>
+
+#### U067 · Quick Fire 1 · 首次判断
+
+- **PM**　`Do you think we can still release on time?`
+- **任务**　以 Tech Lead 身份说明判断和理由。
+- **学生答案**　`Well, we most likely will release on time.`
+- **评价**　✅ `Well` 起句自然，`most likely` 配合将来的预测。`we most likely will` 可以成立，中性口语也常说 `we'll most likely`。
+- **不足**　🟡 只给出结论，PM 还不知道你为什么认为两天足够。单纯调整副词位置解决不了这个问题。应补充一个可执行的安排或支撑判断的事实。
+- **参考表达**　结合下一条提出的方案，可以说 `We'll most likely be able to release on time if we can get all three fixes tested by tomorrow evening.` 这里的条件来自后续回答，首答未提及。
+
+<a id="u068"></a>
+
+#### U068 · Quick Fire 1 追问 · 凭什么能按时上线
+
+- **PM**　`What makes you so confident? We've only got two days left, and we still have three critical bugs to fix.`
+- **任务**　用 2～3 句说明依据。
+- **学生答案**　`Well, I think we can work overtime and fix the top three critical ones, and have them tested by end of day tomorrow.`
+- **评价**　✅ 补出“加班、修复、测试、明天下班前”四项信息。`have them tested` 能表达安排测试。`by end of day tomorrow` 是可用的商务说法。
+- **不足**　🟡 题设总共三个，`the top three critical ones` 容易让听者以为还有其他严重缺陷。`all three` 更准确。`them` 能指代缺陷，说明验证工作时 `the fixes` 更清楚。原答写成了一句，多次用 `and`，没有按要求把方案与依据拆开。
+- **参考表达**　`I think we can work overtime to fix all three critical bugs and have the fixes tested by the end of the day tomorrow. That should leave us enough time to release as planned.`
+- **复盘**　“可以加班”是可选方案。表达预估时保留 `I think`、`can` 或 `should`，不要让对方误以为测试已完成。
+
+<a id="u069"></a>
+
+#### U069 · Quick Fire 2 · 新信息改变原判断
+
+- **场景**　测试负责人说有一个严重缺陷比预期复杂，明天无法修复。
+- **PM**　`Given this new information, what's your assessment of the release timeline?`
+- **任务**　用 `most likely` 重新判断上线时间，并提出具体建议。
+- **学生答案**　`Well, if this critical one is acceptable, then we can release as scheduled. But if it is not acceptable, then we have to assess it again this afternoon and give you the ETA by end of today`
+- **第 1 句**　✅ `if … is …, then we can …` 表达现实条件。🟡 `this critical one is acceptable` 没说清楚谁能接受什么风险。可以具体说 `if we can accept the risk of releasing with this bug`。
+- **第 2 句**　✅ 给出了下午重新评估、今天反馈的计划。🟡 `assess it again` 和 `the ETA` 没有指明评估的是修复所需时间还是上线时间。书面稿还要补句号。
+- **最重要的不足**　给了两个分支，没选出自己认为最可能的结果，也漏了指定的副词。PM 仍不知道今天要不要调整排期。即使日期尚未确定，也可以先报告风险，再承诺何时更新估计。
+- **参考表达**　`Unless we can accept the risk, we'll most likely have to postpone the release. I suggest we reassess the impact this afternoon and give you a revised release estimate by the end of today.`
+- **跟进**　先处理下面的冠词追问，再回到同一场景。没有把这次插问记成跳题。
+
+<a id="question-eod"></a>
+
+#### 概念辨析 1 · 下班前和今天结束前
+
+- **学生提问**　“为什么by end of day不用加the，但是by the end of today需要加一个the？”
+- **回答要点**　`end of day` 在商务场景里可作为约定俗成的时间表达，常缩写为 `EOD`，通常指工作日结束。`by the end of today` 沿用 `the end of + 时间段`，`the` 限定 `end`。同样的结构还有 `by the end of this week`。`by the end of the day` 也很自然。
+- **使用边界**　工作消息里可能见到简写 `by end of today`。常规完整表达优先用 `by the end of today`。如果下班时间和日历日结束有区别，写明时刻和时区能避免误会。
+- **来源**　[Cambridge · end of day](https://dictionary.cambridge.org/dictionary/english/end-of-day) · [end](https://dictionary.cambridge.org/dictionary/english/end) · [by](https://dictionary.cambridge.org/grammar/british-grammar/by) · [at the latest](https://dictionary.cambridge.org/dictionary/english/at-the-latest)
+
+<a id="u070"></a>
+
+#### U070 · 理解检查 · 强调最迟期限
+
+- **中文**　我们最迟会在本周结束前给你一个新的预估。
+- **学生答案**　`We will give you a new ETA by the end of this week at the latest.`
+- **评价**　✅ `by the end of this week` 的冠词正确。`by` 本身包含“不迟于”，再加 `at the latest` 可以加强语气。`a new ETA` 的冠词也正确，`a` 在 `new` 前。
+- **辨析**　PM 已经在问上线时间，`ETA` 可理解为预期时间。若要估计成本或工作量，可换成 `a new estimate`。这题没有直接复测 `give someone an estimate`。
+- **可选说法**　`We'll give you a revised release estimate by the end of this week at the latest.`
+
+<a id="u071"></a>
+
+#### U071 · Quick Fire 2 加练 · 预测对象偏离了问题
+
+- **PM**　`I understand both scenarios, but what's the most likely outcome? And what would you recommend we do next?`
+- **任务**　用 2～3 句依次说出判断、理由、建议。
+- **学生答案**　`Well, the most likely outcome is we will attract more users, because if we fix the critical one, the user experience will be better. And my suggestion is we postpone the release, and when we have the fix tested, we can release.`
+- **第 1 句**　✅ `the most likely outcome` 里 `likely` 修饰 `outcome`，语法可行。🟡 这次预测的是用户增长。PM 要判断的是还能不能按期上线。修复问题可能改善体验，但没有证据说明一定会带来更多用户，句子也没有交代新的交付风险。
+- **第 2 句**　✅ `my suggestion is (that) we postpone the release` 和 `have the fix tested` 都成立。`we postpone` 是带主语的从句，不能按 [U056](#u056) 的情况判成漏 `to`。🟡 两个 `and` 连用，把建议、条件和重复的 `release` 堆在一起。用 `until` 能直接说明在什么条件下可以上线。
+- **修正**　`We'll most likely have to delay the release because the team won't be able to fix the bug by tomorrow. My suggestion is to wait until the fix has been tested before we go live.`
+- **复测方法**　先问“经理听完第一句，知道要不要改上线计划吗？”再补理由。下一题只改变业务背景。
+
+#### 场景二 · 追加需求，原定日期不变
+
+<a id="u072"></a>
+
+#### U072 · Quick Fire 2 换题 · 同时给出预测和取舍
+
+- **场景**　客户临时增加两个复杂需求，截止日期不变。
+- **PM**　`How will these additional requirements affect our delivery timeline, and what would you suggest?`
+- **学生答案**　`Well, since these two additional requirements are complicated, I think we most likely won't be able to release as planned. And we suggest we either postpone the release or implement these two additional requirements in the second phase.`
+- **第 1 句**　✅ 先交代两个新增需求的复杂性，再用 `most likely won't be able to release as planned` 预测无法按期发布。概率、原因和影响都在，修复了 [U071](#u071) 的答题方向。
+- **第 2 句**　✅ `we suggest (that) we either postpone … or implement …` 两个动作平行，分别对应调整日期和调整范围。`we suggest` 可以代表团队发言。个人提议可用 `I'd suggest`。
+- **可选润色**　`complicated` 可以保留。第二次出现 `these two additional requirements` 可换成 `them`。若担心“延期”和“第二阶段做”听起来没有区别，明确第二个方案能保住原发布日期。
+- **参考表达**　`With these two extra requirements, we'll most likely miss the original release date. I'd suggest we either postpone the release or keep the date and move both changes to phase two.`
+
+**快速回应复盘**　[U067](#u067) 有判断缺理由，[U069](#u069) 有分支缺判断，[U071](#u071) 有预测却换了对象。到 [U072](#u072) 才在新场景里同时交代影响、理由和选择。建议下次先用一句话回答 PM 眼下要做的决定。参考 [have something done](https://dictionary.cambridge.org/grammar/british-grammar/have-something-done)、[suggest](https://dictionary.cambridge.org/grammar/british-grammar/suggest) 和 [either … or](https://dictionary.cambridge.org/grammar/british-grammar/either-or)。
+
+---
 
 <a id="suggestion"></a>
 
-## 建议句型定向纠偏（U073–075）
+### 闪电纠偏记录一 · 建议句型（3 题）
 
-| 题目 | 原答 | 反馈 |
-|---|---|---|
-| U073 我的建议是先给测试组分配资源。 | My suggestion is to allocate resources to the test group first. | 不定式和表示分配对象的介词都用对了。软件测试团队可说 testing team，test group 也可能指试用者。 |
-| U074 我的建议是投入更多精力收集用户反馈。 | My suggestion is to put more effort into collecting customers' feedback. | put effort into doing 和 collect feedback 正确。user feedback 更贴合“用户反馈”。 |
-| U075 我的建议是等客户回复后再上线。 | My suggestion is to wait for customers' reply before releasing. | 建议句型和 wait for 正确。多位客户共同回复可以用单数 reply。若指一位特定客户，可说 wait for the customer to reply before we go live。 |
+首场 [U056](#u056) 曾说 `My suggestion is avoid …`。[U057](#u057) 换成 `I'd suggest doing`，[U071](#u071) 改用完整从句。这两种替代说法都可用，本组专门复测 `My suggestion is to + 动词原形`。
 
-三题均保留不定式 to。复用时继续区分客户人数及回复数量。参考 [Cambridge 所有格](https://dictionary.cambridge.org/grammar/british-grammar/apostrophe)、[go live](https://dictionary.cambridge.org/dictionary/english/go-live)。归档抽查候选为 depend on 和 end up doing。
+<a id="u073"></a>
+
+#### U073 · 纠偏题 1 · 两个 to 各管什么
+
+- **中文**　我的建议是先给测试组分配资源。
+- **学生答案**　`My suggestion is to allocate resources to the test group first.`
+- **评价**　✅ `to allocate` 引出建议采取的动作，`to the test group` 指资源分给谁。`first` 也保留了，首场的 `to` 遗漏已在同类题上修复。
+- **辨析**　`test group` 可能指试用者或参试组。如果说的是负责软件测试的同事，`testing team` 更明确。若团队确实叫 Test Group，可沿用团队名。
+- **参考表达**　`My suggestion is to allocate resources to the testing team first.`
+
+<a id="u074"></a>
+
+#### U074 · 纠偏题 2 · 在不定式后嵌入动名词
+
+- **中文**　我的建议是投入更多精力收集用户反馈。
+- **学生答案**　`My suggestion is to put more effort into collecting customers' feedback.`
+- **评价**　✅ `to put`、`into collecting` 与 `collect feedback` 串联正确。对照 [U061](#u061)，这次已能让 `into` 后直接跟动作。
+- **不足**　🟡 `customers' feedback` 所有格本身成立，但“客户”可能是采购方，“用户”指实际使用产品的人。两类人不一定重合。题目说“用户反馈”，`user feedback` 最准确。
+- **修正**　`My suggestion is to put more effort into collecting user feedback.`
+
+<a id="u075"></a>
+
+#### U075 · 纠偏题 3 · 等回复后再上线
+
+- **中文**　我的建议是等客户回复后再上线。
+- **学生答案**　`My suggestion is to wait for customers' reply before releasing.`
+- **评价**　✅ `to wait for` 和 `before releasing` 把动作顺序说清楚。原题没有交代客户人数，保留不同解读。
+- **辨析**　`the customer's reply` 表示某一位客户的回复。`the customers' reply` 可指多位客户联合给出的一份回复，分别回复可说 `the customers' replies`。软件上线可用 `go live`。若强调等人采取行动，改成 `wait for + 人 + to do`。
+- **参考表达**　按一位特定客户处理，`My suggestion is to wait for the customer to reply before we go live.`
+- **复测边界**　学生这里用的是 `wait for + 名词`。示范里的 `wait for the customer to reply` 留给后续主宾格专项验证。
+
+**小结**　三条原答都保留了 `My suggestion is to`。下次用自由建议检查能否在没有中文句首提示时调用。参见 [to](https://dictionary.cambridge.org/grammar/british-grammar/to)、[test group](https://dictionary.cambridge.org/dictionary/english/test-group)、[user](https://dictionary.cambridge.org/dictionary/english/user)、[customer](https://dictionary.cambridge.org/dictionary/english/customer) 和 [go live](https://dictionary.cambridge.org/dictionary/english/go-live)。
+
+---
 
 <a id="archive-check"></a>
 
-## 归档抽查
+### 历史归档抽查与综合巩固
 
-### U076 取决于（第 1 项）
-- 题目：能否按时上线取决于何时收到客户回复。
-- 原答：Whether we can release on time relies on when we receive customers' replies.
-- 反馈：两个从句语序和主谓一致正确。客户各自回复时 customers' replies 可用。表达一个结果由时间决定时，优先用 depends on。未主动用出归档项，回到 🟡 复测。receive … replies 表意成立，未直接复用 hear from。
-- 参考：Whether we can go live on time depends on when we hear from our customers. 见 [depend](https://dictionary.cambridge.org/dictionary/english/depend)、[rely on](https://dictionary.cambridge.org/dictionary/english/rely-on)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+#### 抽查 1 · depend on（取决于）
 
-### U077 第 1 项加练
-- 题目：项目能否按时启动取决于何时分配资源。
-- 原答：Whether the project can start depends on when the resources are allocated.
-- 反馈：提示后正确使用 depends on。主语从句、单数谓语和被动语态都正确。漏掉“按时”，在 start 后补 on time，表明评估的是能否赶上计划时间。见 [Cambridge time](https://dictionary.cambridge.org/dictionary/english/time)。
+<a id="u076"></a>
 
-### U078 第 2 项 · 最后还是
-- 题目：我们最后还是跟客户通了个电话。
-- 原答：We called the customer at last.
-- 反馈：语法正确。at last 放在句末可表达等了很久后终于打了电话。原题缺少背景，若重点在最终采取的行动，可说 We ended up calling the customer. 也可复用 We ended up hopping on a call with the customer. 本轮未用出 end up doing，重新激活，换明确交代原计划的题复测。
-- 来源：[Cambridge at last](https://dictionary.cambridge.org/grammar/british-grammar/finally-at-last-lastly-or-in-the-end)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)。
+#### U076 · 首答 · 判断按时上线的条件
 
-### U079 第 2 项加练
-- 题目：本想发问卷，最后却打电话收集反馈。
-- 原答：Instead of giving out the investigation, we ended up collecting feedback via calls.
-- 反馈：ended up collecting 和 collect feedback 正确。investigation 指调查过程，发问卷可用 send out a questionnaire。instead of 表达替代关系，原计划可用 were going to 明说。via calls 可理解，电话场景用 by phone 更简洁。
-- 参考：We were going to send out a questionnaire, but we ended up collecting feedback by phone. 见 [questionnaire](https://dictionary.cambridge.org/dictionary/english/questionnaire)、[investigation](https://dictionary.cambridge.org/dictionary/english/investigation)、[instead of](https://dictionary.cambridge.org/dictionary/english/instead-of)、[phone](https://dictionary.cambridge.org/dictionary/english/phone)。
+- **中文**　能否按时上线取决于何时收到客户回复。
+- **学生答案**　`Whether we can release on time relies on when we receive customers' replies.`
+- **评价**　✅ `Whether we can release on time` 整体作主语，单数谓语处理正确。两个从句都保留陈述语序。多位客户分别回复时 `customers' replies` 成立。
+- **不足**　🟡 `rely on` 常用于依靠某人或借助某种支持。这里表达“一件事的结果由另一个条件决定”，`depend on when …` 更贴切。本轮没有主动用出归档项。`receive customers' replies` 不扣语法分。
+- **修正**　`Whether we can release on time depends on when we receive replies from our customers.`
+- **历史复用**　另一个简洁版本是 `Whether we can go live on time depends on when we hear from our customers.` 注意 [U085](#u085) 后来把这两套表达混在了一起。
 
-### U080 综合巩固 · 原计划和实际结果
-- 题目：本想先通个电话，最后却直接发了问卷。
-- 原答：We wanted to make a call, but we ended up send out a questionnaire.
-- 反馈：make a call 成立，问卷用词已修复。U079 的 ended up collecting 可迁移为 ended up sending out。wanted to 偏重意愿，were going to 更明确地交代原计划。漏 first，just 可以表达跳过电话直接发问卷。
-- 参考：We were going to hop on a call first, but we ended up just sending out a questionnaire. 见 [end up](https://dictionary.cambridge.org/dictionary/english/end-up) 与 [future in the past](https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past)。
+<a id="u077"></a>
 
-### U081 原计划与实际结果加练
-- 题目：本想先开会，最后却直接分配了资源。
-- 原答：We wanted to have a meeting first, but we ended up allocating resources directly.
-- 反馈：ended up allocating 修复了 U080 的动词形式，first 也已补出。wanted to 表达意愿，were going to 更明确地交代计划。directly 可理解，若强调省去会议，可说 we ended up skipping the meeting and allocating the resources。
-- 参考：[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[directly](https://dictionary.cambridge.org/dictionary/english/directly)、[future in the past](https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past)。
+#### U077 · 加练 · 项目启动时间
+
+- **中文**　项目能否按时启动取决于何时分配资源。
+- **学生答案**　`Whether the project can start depends on when the resources are allocated.`
+- **评价**　✅ `depends on when` 已用对，`the resources are allocated` 的被动语态和复数一致。没有硬加一个不明确的资源分配者。
+- **不足**　🟡 缺 `on time`。哪怕项目肯定能启动，仍然可能晚于约定日期。原句把“能否按期启动”变成了“能否启动”。这是含义变化，不能只看语法是否正确。
+- **修正**　`Whether the project can start on time depends on when the resources are allocated.`
+- **下次自查**　先确认 `whether` 部分说的是可行性还是准时性，再补 `depends on` 后面的决定因素。
+
+#### 抽查 2 · end up doing（最后做了某事）
+
+<a id="u078"></a>
+
+#### U078 · 首答 · 终于还是最后选择
+
+- **中文**　我们最后还是跟客户通了个电话。
+- **学生答案**　`We called the customer at last.`
+- **评价**　✅ 句末 `at last` 位置正确。若等了很久才终于拨出这通电话，原答成立。原题没有交代等待或原计划，不能因此判语法错误。
+- **未测到的能力**　🟡 `at last` 突出等待过后终于发生，`in the end` 报告最后结果，`end up doing` 则把最后实际做的动作接在短语后。后者常与先前计划形成反差，但本身不一定表示意外。
+- **参考表达**　`We ended up calling the customer.` 复用课文的通话搭配也可以说 `We ended up hopping on a call with the customer.`
+- **加练原因**　下一题明确给出原计划，让“实际做了什么”有对照。
+
+<a id="u079"></a>
+
+#### U079 · 加练 · 问卷换成电话
+
+- **中文**　本想发问卷，最后却打电话收集反馈。
+- **学生答案**　`Instead of giving out the investigation, we ended up collecting feedback via calls.`
+- **评价**　✅ `ended up collecting feedback` 的动名词和搭配正确。`instead of` 后也用了动名词。
+- **不足**　🔴 `investigation` 是调查或查明问题的过程，不能充当本句发给用户填写的问卷。问卷用 `questionnaire`，发送电子问卷常用 `send out`，现场分发纸质问卷也可用 `hand out`。
+- **语义与语气**　🟡 `instead of` 能说明用电话替代问卷，但没有明说原先打算发问卷。`via calls` 可理解，`by phone` 直接交代方式。
+- **修正**　`We were going to send out a questionnaire, but we ended up collecting feedback by phone.`
+
+<a id="u080"></a>
+
+#### U080 · 综合巩固 · 改换实际动作后出现回退
+
+- **中文**　本想先通个电话，最后却直接发了问卷。
+- **学生答案**　`We wanted to make a call, but we ended up send out a questionnaire.`
+- **评价**　✅ `make a call` 可用，`send out a questionnaire` 修复了 [U079](#u079) 的名词选择。
+- **不足**　🔴 刚才是 `ended up collecting`，换成 `send out` 后却用了原形。过去时由 `ended` 表示，结果动作保持 `-ing`，所以是 `ended up sending out`。🟡 漏了 `first`，也没点出省掉通话这一步。
+- **辨析**　`wanted to` 可以说当时想做什么。若原来已有安排，`were going to` 更明确。`just` 在这里可以表达“干脆”。
+- **修正**　`We were going to hop on a call first, but we ended up just sending out a questionnaire.`
+- **自查**　先独立说出 `ended up sending`，再放回 `out a questionnaire`。换一个动词时，检查紧跟 `up` 的动作形式。
+
+<a id="u081"></a>
+
+#### U081 · 综合加练 · 跳过会议
+
+- **中文**　本想先开会，最后却直接分配了资源。
+- **学生答案**　`We wanted to have a meeting first, but we ended up allocating resources directly.`
+- **评价**　✅ `ended up allocating` 和 `first` 都修复了。`allocate resources` 正确，`wanted to` 仍可表达意愿。
+- **可选润色**　`directly` 可理解，但单独看也可能指资源直接拨给了接收方。如果重点是没有先开会，可以明说 `skipping the meeting`，再用 `and` 接同样形式的 `allocating`。
+- **参考表达**　`We were going to have a meeting first, but we ended up skipping it and allocating the resources.`
+- **复测边界**　这次实际用了 `wanted to`。是否能主动用 `were going to` 表达原计划，仍可换题验证。
+
+**归档结果**　两项都恢复到[复用候选库](../../progress/active-pool.md)观察。`depend on` 已换题用对，但漏时间条件。`end up doing` 经历 `collecting → send → allocating`，下一场景再用 `using`。参见 [depend](https://dictionary.cambridge.org/dictionary/english/depend)、[rely on](https://dictionary.cambridge.org/dictionary/english/rely-on)、[at last 与 in the end](https://dictionary.cambridge.org/grammar/british-grammar/finally-at-last-lastly-or-in-the-end)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[questionnaire](https://dictionary.cambridge.org/dictionary/english/questionnaire) 和 [investigation](https://dictionary.cambridge.org/dictionary/english/investigation)。
+
+---
+
+<a id="role-play-2"></a>
+
+### 场景化模拟实战（Micro Role-play）· 问卷系统故障后的进度汇报
+
+**任务**　昨天原计划通过问卷收集用户反馈，系统故障后改用电话采访。目前仅收集到一半反馈，报告原定今天提交。用 2～3 句整合 `end up doing` 和 `most likely`，回答 PM 的两个问题。
 
 <a id="u082"></a>
 
-## U082 微场景 · 反馈收集与报告交付
+#### U082 · 首答 · 昨天采取的措施和今天的预测
 
-- PM 问：How did the feedback collection go yesterday? Are we still on track to deliver the report today?
-- 原答：Well, we planned to use the questionnaire system to get the feedback. However, we ended up using the phone call because there were some issues with the questionnaire system yesterday, and we most likely will not be able to deliver it on time today.
-- 反馈：ended up using 和 most likely 均到位，昨天的过去时与今天的预测衔接正确。the phone call 像是特指一次通话，表达采访方式可用 interviewing users by phone。it 在对话里可理解，the report 更明确。没有说明目前只收齐一半反馈，下一轮用这个事实解释今天的交付风险。
-- 参考：[phone](https://dictionary.cambridge.org/dictionary/english/phone)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[likely](https://dictionary.cambridge.org/dictionary/english/likely)。
+- **PM**　`How did the feedback collection go yesterday? Are we still on track to deliver the report today?`
+- **学生答案**　`Well, we planned to use the questionnaire system to get the feedback. However, we ended up using the phone call because there were some issues with the questionnaire system yesterday, and we most likely will not be able to deliver it on time today.`
+- **第 1 句**　✅ `we planned to …` 清楚表达了原计划。`the feedback` 可以指双方正在讨论的那批反馈。🟡 `use the questionnaire system to get the feedback` 较长，`collect feedback through an online questionnaire` 可以把目的放在前面。
+- **第 2 句**　✅ `ended up using` 保住了 `-ing`。`there were` 配合 `issues`，过去经历和 `most likely will not be able to` 所表达的预测切换正确。`on time today` 把 [U077](#u077) 漏过的准时性保住了。
+- **职场语气**　`Well` 适合开口承接问题，`However` 表示转折。若口头汇报，把“计划改变”和“目前结果”分句，可以少用几次 `and` 和重复的 `the questionnaire system`。
 
-### U083 微场景追问 · 汇报进度
+| 原始表达或遗漏 | PM 还需要知道什么 | 具体修改 |
+|---|---|---|
+| `using the phone call` | 是在说某一次通话，还是整个收集渠道？ | 若指改用电话访问用户，写 `interviewing users by phone` 或 `conducting phone interviews` |
+| `some issues with the questionnaire system` | 前句已经提到系统，后面不必重复全名 | `the system went down` 适用于题设的系统故障 |
+| 未说“只收到一半” | 为什么换了渠道，报告仍可能迟交？ | 在预测前插入 `We've only collected half the feedback we need so far.` |
+| `deliver it` | 结合 PM 的问题可以推断是报告，但前面刚谈完反馈和系统 | 面向项目经理可直接说 `deliver the report` |
 
-- PM 问：How much feedback have we collected so far, and what does that mean for today's deadline?
-- 原答：Well, just about 50% so far, and I think we need one more day to finish it.
-- 反馈：口头简答自然，已补出约一半和预计再需一天。just about 可表示接近，准确的一半可直接说 half。it 可能指收集工作或报告，向 PM 确认交付时间时可点明报告。
-- 参考（如指交报告）：We've collected half the feedback we need so far. I think we'll need one more day to deliver the report. 见 [just about](https://dictionary.cambridge.org/dictionary/english/just-about)、[口语省略](https://dictionary.cambridge.org/grammar/british-grammar/ellipsis)、[现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)。
+<a id="u083"></a>
+
+#### U083 · PM 追问 · 用数字补全理由
+
+- **PM**　`How much feedback have we collected so far, and what does that mean for today's deadline?`
+- **学生答案**　`Well, just about 50% so far, and I think we need one more day to finish it.`
+- **评价**　✅ `just about 50% so far` 在对话中可以省略主谓，已补回半数进度。`I think` 也说明“多一天”是估计。任务要求的进度和对截止日期的影响都能听出来。
+- **不足**　🟡 `just about 50%` 侧重接近一半，要强调完成量不足可说 `only about half`。`finish it` 仍可能指收完反馈或写完报告。如果承诺的是报告，请明确交付物。学生没有承诺具体几点交付。
+- **修正**　`We've collected about half the feedback we need so far. I think we'll need one more day to deliver the report.`
+
+**综合示范 · 按“多一天交报告”理解，供复练**
+
+> We were going to send out a questionnaire yesterday, but the system went down, so we ended up interviewing users by phone. We've only collected about half the feedback we need so far. We'll most likely need another day to deliver the report.
+
+**复盘**　这三句分别说明昨天发生了什么、到现在完成了多少、接下来会怎样。读完能判断变化发生在哪里，也能知道哪项交付受影响。参见 [phone](https://dictionary.cambridge.org/dictionary/english/phone)、[just about](https://dictionary.cambridge.org/dictionary/english/just-about)、[口语省略](https://dictionary.cambridge.org/grammar/british-grammar/ellipsis) 和 [现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)。
+
+---
+
+### 闪电纠偏记录二 · 时间、数量与回复来源
+
+**本组目标**　保留“到目前为止、才、只有、五位中的两位”等限制信息，同时分清谁回复、谁收到回复。三道主问题分别是 [U084](#u084)、[U085](#u085)、[U087](#u087)。[U086](#u086) 是纠错加练，[U088](#u088) 是视角转换。
 
 <a id="u084"></a>
 
-## U084 时间与数量纠偏 1/3
-- 题目：到目前为止，我们只收到了三位客户的回复。
-- 原答：So far, we've only received replies of three customers.
-- 反馈：so far、only、three customers 和现在完成时均正确。表达回复的来源用 from。没有直接用出 hear from，下一题换过去时间复测。
-- 参考：So far, we've received replies from only three customers. 口语可说 So far, we've only heard from three customers. 见 [from](https://dictionary.cambridge.org/grammar/british-grammar/from) 和 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+#### U084 · 第 1 题 · 截至目前收到多少回复
 
-### U084 后的概念追问
-- 学生问：Hear from的意思是什么意思？要怎么理解？
-- hear from someone 表示收到某人的消息。from 后接消息来源，联系可以是邮件、电话或其他消息。对方也可以主动联系，只有在等待答复的情境中才自然译作“收到回复”。a reply 明确指答复。参考 [Cambridge hear from](https://dictionary.cambridge.org/dictionary/english/hear-from) 和 [reply](https://dictionary.cambridge.org/dictionary/english/reply)。
-- 仍待时间和数量纠偏第 2 题。未计为英文作答。
+- **中文**　到目前为止，我们只收到了三位客户的回复。
+- **学生答案**　`So far, we've only received replies of three customers.`
+- **评价**　✅ `so far`、`only`、`three customers` 和 `we've received` 都正确。时间范围从过去延续到现在，时态合适。
+- **不足**　🔴 `replies of three customers` 没有自然地标明消息来源。用 `from` 接发来消息的人。`replies to …` 指答复的对象或所回应的问题。
+- **修正**　`So far, we've received replies from only three customers.` 这里数的是客户，不能随意换成 `only three replies`，同一位客户可能回复多次。
+- **简洁说法**　`So far, we've only heard from three customers.` 本题没有要求必须使用这个短语，原答需要改的是介词。
 
-### U085 时间与数量纠偏 2/3
-- 题目：我们昨天才收到另外两位客户的回复。
-- 原答：We didn't hear from the other two customers' replies until yesterday.
-- 反馈：didn't … until yesterday 准确表达“昨天才”。若指已知群体中剩下的两位，the other two customers 合适。hear from 后直接接发消息的人，去掉所有格和 replies。保留 replies 时可用 receive replies from。
-- 参考：We didn't hear from the other two customers until yesterday. 见 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[until](https://dictionary.cambridge.org/dictionary/english/until)、[the other](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another)。
+<a id="question-hear"></a>
 
-### U086 时间与数量纠偏第 2 题加练
-- 题目：我们直到今早才收到那两个团队的回复。
-- 原答：We didn't hear from the two teams until today's morning.
-- 反馈：hear from 后直接接 the two teams，数量和 didn't … until 均正确。“今早”用 this morning。
-- 参考：We didn't hear from the two teams until this morning. 见 [morning](https://dictionary.cambridge.org/dictionary/english/morning)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[until](https://dictionary.cambridge.org/dictionary/english/until)。
+#### 概念辨析 2 · 收到消息和作出回复
 
-### U087 时间与数量纠偏 3/3
-- 题目：五位客户中，今早只有两位回复了我们。
-- 原答：Out of the five customers, only two replied to us this morning.
-- 反馈：原译正确。五位中的两位、only 和 this morning 均准确，上一轮时间表达已修复。reply to 以回复者作主语，明确表达答复。指定的 hear from 需要从收消息方的角度表达，保留同题换主语加练。
-- 参考：[out of](https://dictionary.cambridge.org/dictionary/english/out-of)、[reply](https://dictionary.cambridge.org/dictionary/english/reply)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+- **学生提问**　“Hear from的意思是什么意思？要怎么理解？”
+- **回答要点**　`hear from someone` 表示收到对方的消息，渠道可以是电话、邮件或聊天工具。对方也可以主动联系你。在等客户答复的情境中，可以自然地译为“收到回复”。`reply` 本身明确表示答复。
+- **理解检查**　回到已经提出的第 2 题，指定用 `hear from`。这次追问不单独计入英文作答。
 
-### U088 时间与数量纠偏第 3 题换主语加练
-- 原答：Out of the five customers, we only heard from two this morning.
-- 反馈：用 we 作接收方，heard from 后直接接 two，指上文五位客户中的两位。only 在动词前自然，this morning 及时间、数量范围均正确。U087、U088 两种视角都已完成。换场景再看能否独立调用。
-- 参考：[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[only](https://dictionary.cambridge.org/grammar/british-grammar/only)。
+| 同一个情境 | 谁作主语 | 介词后放什么 |
+|---|---|---|
+| `The customer replied to us.` | 客户发出回复 | `to` 后面放接收方 `us` |
+| `We received a reply from the customer.` | 我们收到一条回复 | `from` 后面放来源 `the customer`，消息内容由 `a reply` 表示 |
+| `We heard from the customer.` | 我们收到客户的消息 | `from` 后面直接放消息来源 |
+
+<a id="u085"></a>
+
+#### U085 · 第 2 题 · 昨天才收到另外两位客户的回复
+
+- **中文**　我们昨天才收到另外两位客户的回复。
+- **学生答案**　`We didn't hear from the other two customers' replies until yesterday.`
+- **评价**　✅ `didn't … until yesterday` 表明此前一直没有收到，到昨天才收到。过去时已由 `didn't` 表示，后面用 `hear` 正确。`the other two` 适用于已知群体中剩下的两位。
+- **不足**　🔴 `the other two customers' replies` 这一整组的中心词是 `replies`。放在 `hear from` 后读起来像消息来自“回复”本身。保留 `hear from` 就让短语停在 `customers`。如果保留 `replies`，应改用 `receive replies from …`。
+- **修正**　`We didn't hear from the other two customers until yesterday.`
+- **数量辨析**　若原意只是新增两位，并不确定是不是最后两位，可说 `two more customers`。中文没有说明总数，原来的 `the other two` 在已知范围内成立。
+
+<a id="u086"></a>
+
+#### U086 · 第 2 题加练 · 换成两个团队
+
+- **中文**　我们直到今早才收到那两个团队的回复。
+- **学生答案**　`We didn't hear from the two teams until today's morning.`
+- **评价**　✅ 这次 `hear from the two teams` 后就停住了，消息来源、数量和 `didn't … until` 都正确。
+- **不足**　🔴 表示“今天早上”的日常时间短语是 `this morning`。`today's meeting` 和 `today's deadline` 可以用所有格，不能直接套到“今早”。也可一起记 `this afternoon` 和 `this evening`。
+- **修正**　`We didn't hear from the two teams until this morning.`
+- **复测**　下面两次作答均保留了 `this morning`。
+
+<a id="u087"></a>
+
+#### U087 · 第 3 题 · 以回复者为主语
+
+- **中文**　五位客户中，今早只有两位回复了我们。
+- **学生答案**　`Out of the five customers, only two replied to us this morning.`
+- **评价**　✅ 原译准确自然。`out of the five customers` 限定总数，`only two` 限定实际回复人数，`replied to us` 的方向正确。上题的时间短语已修复。
+- **任务完成度**　题目鼓励尝试 `hear from`，学生先选了发消息者视角。保留这句作为正确译法，下一条单独检查能否改用收消息者视角。
+
+<a id="u088"></a>
+
+#### U088 · 第 3 题换主语加练 · 以接收方为主语
+
+- **中文**　五位客户中，今早只有两位回复了我们。
+- **要求**　以 `We` 作主语，使用 `hear from` 重新表达。
+- **学生答案**　`Out of the five customers, we only heard from two this morning.`
+- **评价**　✅ `we` 是接收方，`heard` 是过去式，`from two` 中的 `two` 承接开头的五位客户。`only` 放在实义动词前很自然，时间和数量均未丢失。原句无需修改。
+- **可选表达**　若汇报时想让人数更醒目，可以把 `only` 放到数字前面。`We heard from only two of the five customers this morning.`
+- **结果**　这次是指定表达后的正确转换。下次不给短语或主语提示，观察能否自己选对方向。
+
+**用法核对**　[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from) · [reply](https://dictionary.cambridge.org/dictionary/english/reply) · [from](https://dictionary.cambridge.org/grammar/british-grammar/from) · [until](https://dictionary.cambridge.org/dictionary/english/until) · [the other](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another) · [morning](https://dictionary.cambridge.org/dictionary/english/morning) · [out of](https://dictionary.cambridge.org/dictionary/english/out-of) · [only](https://dictionary.cambridge.org/grammar/british-grammar/only)
+
+---
+
+<a id="review-2"></a>
+
+### 重点纠错与不足总结（Knowledge Gaps）
+
+**最需要继续练的是完整回答对方的问题。** 你在不同题里分别用对了主语从句、过去假设和复合谓语。换到具体工作场景，容易丢掉影响决策的条件。先复习下表前三项，再看单个词的选择。优先级按对交付判断的影响和重复情况排列。
+
+| 涉及知识点 | 原始错误或不足 | 修正与自查 | 优先级 |
+|---|---|---|---|
+| 回答经理要做的决定 | [U067](#u067) 只说能按时，[U069](#u069) 两个条件分支都讲了却没有结论，[U071](#u071) 转向吸引用户 | 先回答“原日期能不能守住”，再给依据和动作。对照 [U072](#u072) 的两种取舍 | 高 |
+| 数字与交付物 | [U082](#u082) 漏掉只完成一半，[U083](#u083) 补了数字，但 `finish it` 仍指向不明 | 说清楚已收多少、还缺多少、哪份报告预计何时交。只有估计时保留 `I think` 或 `most likely` | 高 |
+| 时间、先后、程度 | [U063](#u063) 漏 `first`，[U077](#u077) 漏 `on time`，[U080](#u080) 漏“先”和“直接” | 把“能否启动”和“能否按时启动”分别译一次。检查时间点、范围、数量和动作顺序。见 [U087–088](#u087) | 高 |
+| 目标表达与语气 | [U060](#u060)、[U065](#u065)、[U069](#u069) 三次未说出 `most likely`。U065 有 `might`，仍保留了可能性 | 区分预测、建议、假设。先选 `will / should / would` 所表达的意图，再决定要表达多强的把握 | 高 |
+| 消息的来源 | [U084](#u084) `replies of` → [U085](#u085) `hear from … replies` | 先定主语。对方回复用 `reply to us`，我方收到消息用 `hear from them`。保留名词时用 `receive replies from them` | 高 |
+| 动词后接什么 | [U061](#u061) `put effort … to`，[U080](#u080) `ended up send` | 复习 `put effort into doing` 和 `end up doing`。换动词后仍要保留 `-ing`，用 [U074](#u074)、[U081](#u081) 自查 | 高 |
+| 过去假设的否定和结果 | [U065](#u065) `might have not delayed` | 本句通常把否定词放在情态动词后。表达进度落后用 `wouldn't have fallen behind schedule`。对照 [U066](#u066) | 中 |
+| 数量表达与冠词 | [U059](#u059) `any resource`，[U060](#u060) `the more resources`，[U075](#u075) `customers' reply` | 分别判断“泛指资源还是其中一项”“更多还是最多”“几位客户、几份回复”。只有第二处在原题中明确多了 `the` | 中 |
+| 对象与术语 | [U073](#u073) `test group`，[U074](#u074) `customers`，[U079](#u079) `investigation` | 先分清测试人员或试用者、购买者或使用者、调查活动或填写的表单 | 中 |
+| 口头表达与书面整理 | [U068](#u068) 一句连接多项安排，[U069](#u069) 末尾无句号，[U082](#u082) 第二句较长 | 将事实、判断和建议分句。标点可在转写后补，不能据此推断发音或现场反应慢 | 低 |
+
+<a id="gaps-2"></a>
+
+### 识别出的知识差距
+
+| 主题 | 本场证据 | 下一次怎样验证 |
+|---|---|---|
+| 提示后能修复，独立作答还需观察 | `depend on` 在 U077 恢复，但漏时间。`hear from` 在 U086、U088 用对，均有前文提示 | 换成供应商确认交期的情境，只给中文意图，检查能否同时表达时间、来源和决定条件 |
+| 能换形式，仍需对准问题 | U071 能把副词换成形容词，预测的却是用户增长。U072、U082 能用副词回答交期问题 | 先说交付预测，再用一个事实给依据。既要听懂概率，也要说清影响的是哪项交付 |
+| 相近结构需要分别验证 | U073–075 正确用不定式。U075 用的是 `wait for + 名词`。U059、U073 用 `allocate`，尚未直接用 `assign … to …` | 下一题先测代词主格、宾格和等待某人做事。后续再换分配资源的动作发起者 |
+| 可接受的变体不列为语法错误 | U058 重新估算金额，U062 改进具体测试，U078 等待后的“终于”，U087 以客户为主语 | 先看语境，再看是否完成本题要求。换说法成功和指定词组的主动复用分开记 |
+
+### 今日掌握的主题（第二场）
+
+| 主题 | 当前表现 | 证据 |
+|---|---|---|
+| 建议的两种结构 | 本组稳定 | U071 有主语的从句可用，U073–075 三题都用了 `My suggestion is to …` |
+| 两个相连的动词结构 | 本场已修复 | U062、U074 的 `into improving / collecting`，U081、U082 的 `ended up allocating / using` |
+| 时间与数量 | 本组通过 | U084–088 从“到目前为止”切到“昨天才、今早才”，最终能在两个视角下保留五位中的两位 |
+| 交付沟通 | 能在追问后补全 | U072 给出延期和分期两种可行路径。U083 补出约 50% 和还需一天。下次争取首答就交代关键数据 |
+
+<a id="next"></a>
+
+### 下次会话的行动项
+
+1. **接上已出未答的原题**　主格与宾格定向纠偏 1/3。**他们已经回复了，我们还得等他们确认吗？** 本次在出题后转为保存笔记，没有学生作答，也没有给出参考译文。
+2. **隔场抽查**　先不提示英文，让学生分清谁回复谁、何时收到回复、能否按时交付。不要把 [U088](#u088) 的同题换主语当成无提示首答。
+3. **复测实际行动**　给一个临时改变调查方式的情境。检查原计划、最终动作和进度三个信息，重点复测 `end up doing`，并确认是否自然用出 `were going to`。
+4. **保留旧进度**　首场主动跳过的两项不重开。其余旧题按[下一步计划](../../progress/next-steps.md)穿插。原有 `had run`、`need / require doing` 与旧说明页断点没有在本场完成。
+
+### 备注
+
+按 [03-14 双场笔记](../2026-03-14/session-notes.md) 的逐轮格式整理。课内说明和补充示范与学生原答分列。第二场没有进行新的大场景模拟或话题构建训练。所有复测结论只覆盖实际作答过的结构。
+
+[回到第二场索引](#second-session) · [查看首场错题](#review) · [学习进度](../../progress/english-study-tracker.md)

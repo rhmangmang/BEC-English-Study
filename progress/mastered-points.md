@@ -428,3 +428,15 @@
 - 原候选库备注保存如下。
 
 > 06-27 3 次成功复用 ✅；07-02 boost R1: `picked up on the difference` ✅ `on + 名词短语` 跨 session 持续稳定，可归档 🏆；12-17：前序摘要记录 The team has picked up on this issue 正确；保守不归档。 12-23 U090–091 两次遗漏，U092 提示后完成，U093、095 成功。
+
+<a id="dec26-causative"></a>
+
+## 2026-12-26 第二场 · 归档与重新激活
+
+- **have/get sth done**　原候选项为 🟢，首学于 04-19。[05-31 培训记录题](../sessions/2026-05-31/session-notes.md#L53) 用 `have all the training records done`，[U068](../sessions/2026-12-26/session-notes.md#u068) 用 `have them tested`，[U071](../sessions/2026-12-26/session-notes.md#u071) 用 `have the fix tested`。三个用例的“安排某事完成”结构正确，转入归档。后两次都使用 `have`，没有另测 `get`。U071 预测对象偏离另记。
+- **depend on/upon**　保留 01-27 记录。[U076–077](../sessions/2026-12-26/session-notes.md#u076) 首答改用 `relies on`，加练用出 `depends on` 但漏 `on time`，回到 🟡 观察。
+- **end up doing sth**　保留 01-27 记录。[U078–081](../sessions/2026-12-26/session-notes.md#u078) 首答 `at last` 在等待语境可用，未测到目标结构。提示后用了 `collecting`，换动词时误用原形 `send`，随后用对 `allocating`。[U082](../sessions/2026-12-26/session-notes.md#u082) 指定结构后用对 `using`，保留 🟡 观察。
+
+原候选库记录（截至本场前）如下。
+
+> have/get sth done · 🟢 · 2026-04-19 · 2026-05-16 · 🔴 -> 🟢 跨越式修复 🏆

@@ -2,16 +2,29 @@
 
 ## 2026-12-26｜当前复测重点
 
+### 第二场 · 先复习影响决策的遗漏
+
+[31 条逐题记录](../sessions/2026-12-26/session-notes.md#second-session) · [错题与严重程度](../sessions/2026-12-26/session-notes.md#review-2) · [未答题](../sessions/2026-12-26/session-notes.md#next)
+
+| 复习重点 | 哪一步出错 | 已经修复到哪一步 | 下一次检查 |
+|---|---|---|---|
+| 🔴 回答交付问题 | U067 缺理由，U069 列两种情况却没有判断，U071 预测了用户增长 | [U072](../sessions/2026-12-26/session-notes.md#u072) 正确给出排期影响和两种方案。[U082–083](../sessions/2026-12-26/session-notes.md#u082) 需追问才补出 50% | 首句答交期。再核对已有进度、风险、交付物和下一次更新 |
+| 🔴 关键限定信息 | U060、065、069 未用 most likely。U063 漏 first，U077 漏 on time，U080 漏“先”和“直接” | U064、066、081 换题补回关键结构。U084–088 保留时间与数量，U086 的 today’s morning 在 U087 改为 this morning | 在长句和口头汇报里同时保留概率、先后和期限 |
+| 🟡 回复来源 | U084 replies of，U085 hear from 后误接 customers’ replies | [U086–088](../sessions/2026-12-26/session-notes.md#u086) 从指定来源到换主语正确。U087 用 replied to us 同样成立 | 不提示主语，检查能否区分谁收到、谁回复以及消息本身 |
+| 🟡 动作搭配 | U061 put effort … to，U080 ended up send | U062、074 正确用 into doing。U081、082 正确用 allocating、using | 换动词再测。U075 仅验证 wait for + 名词，待查代词加动作 |
+| 🟡 原计划、实际结果与对象 | U076 relies on，U078 at last 未用出归档项，U079 investigation 误指问卷 | U077、079 提示后用出目标。U080 用出 questionnaire，U081 保留 first | 对照“能否”和“能否按时”，再区分调查过程与问卷、用户与购买者 |
+| 🟡 建议句型 | 首场 U056 漏 to，U057 改用动词 suggest | U071 用从句成立。[U073–075](../sessions/2026-12-26/session-notes.md#suggestion) 三次复测均保留不定式 to | 换场景让学生独立提出建议。主格、宾格专项还没作答 |
+
+### 首场 · U001–057 当时的记录
+
 见[错题复习索引](../sessions/2026-12-26/session-notes.md#review)。下列 4 组为本次新增或复发，旧记录按各自日期保留。
 
-- 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。U077 漏 on time，影响原意。U082 保留 on time today，但漏了只收齐一半反馈。U083 追问后补出约 50% 和还需一天，未明确 it 所指。U084 时间和数量齐全，回复来源误用 of。U085 正确表达“昨天才”和数量，但 hear from 后误接客户的回复。U086 已修复来源，今早误说成 today’s morning，U087 已改用 this morning，U088 换主语后回复来源、时间和数量均正确。换场景检验能否先问出目标问题。
+- 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。换场景检验能否先问出目标问题。
 - 🔴 **主干** · U016 you hasn't，U022 I'd curious，U024 do 后缺 we、tasks 误作资源分配者，U045 重复 it。U046 依示范修正。
 - 🔴 **句型小词** · U038 a lot 后漏 of，U053 漏 if，U056 My suggestion is 后漏 to。U039、054 已补，U057 只验证了 I'd suggest doing。
-- 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。U079 把问卷说成 investigation，U080 已改用 questionnaire，但 ended up 后误接 send 原形，漏 first 和“直接”。U081 补出 first 并改用 ended up allocating。复测具体方案、工作模式和真实反馈。
+- 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。复测具体方案、工作模式和真实反馈。
 - 🟡 **同场修复** · wait for、lack of、lead sb to do、go fully remote、ask sb sth。U023、025 只接 into it，另测 into doing。U028 require + 名词不代表 require doing 已掌握。
 - 🟢 **有隔场证据** · U017、033 的 coordinate with。泛指 in-person interaction 已归档，继续观察特指。
-
-同日[续练 U058–072](../sessions/2026-12-26/session-notes.md#most-likely) 中，U062 修复 into doing，U066 修复过去假设，U070 截止时间正确。U071 回答偏题，U072 已能针对交付预测并给建议。[U073–075](../sessions/2026-12-26/session-notes.md#suggestion) 连续三题正确使用 My suggestion is to do，转为观察。后续区分一位客户与多位客户、用户与买方。
 
 ## 2026-12-23｜历史复测重点
 
