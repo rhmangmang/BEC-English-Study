@@ -7,7 +7,8 @@
 - [x] [most likely 续练](../sessions/2026-12-26/session-notes.md#most-likely) U058–072 完成六类句式和快速回应。
 - [x] [建议句型定向纠偏](../sessions/2026-12-26/session-notes.md#suggestion) 3/3 完成。
 - [x] 两项归档抽查均已加练。U077、U079 提示后用对，待隔场复测。
-- [ ] 复测原计划与问卷搭配。本想先通个电话，最后却直接发了问卷。
+- [x] U080 问卷用词已修复。
+- [ ] 原计划和实际结果加练。本想先开会，最后却直接分配了资源。
 - [ ] 轮换少量[纠偏](../sessions/2026-12-26/session-notes.md#review)。优先测时间/程度、主语，隔场再测建议句型和 put effort into doing，再查过去假设、资源分配和提问目的。
 - [ ] 保留上次未专项复测的 they / them、had run、need / require doing 和旧说明页断点。已抽查两项，见 U076–079。候选库、缺口区原有超限仍待核验。
 

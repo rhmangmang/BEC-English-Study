@@ -7,7 +7,7 @@
 - 🔴 **信息与任务** · U009、010 连漏 now，U019 漏 also，U022 漏 costs。U023–024 从投入转向收益和优先级。U077 漏 on time，影响原意。换场景检验能否先问出目标问题。
 - 🔴 **主干** · U016 you hasn't，U022 I'd curious，U024 do 后缺 we、tasks 误作资源分配者，U045 重复 it。U046 依示范修正。
 - 🔴 **句型小词** · U038 a lot 后漏 of，U053 漏 if，U056 My suggestion is 后漏 to。U039、054 已补，U057 只验证了 I'd suggest doing。
-- 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。U079 把问卷说成 investigation，换场景复测发问卷和原计划。复测具体方案、工作模式和真实反馈。
+- 🔴 **搭配与语义** · U015 plate，U020 单数 solution 缺限定，U041 mixed working，U054 realistic feedback。U079 把问卷说成 investigation，U080 已改用 questionnaire，但 ended up 后误接 send 原形，漏 first 和“直接”。复测具体方案、工作模式和真实反馈。
 - 🟡 **同场修复** · wait for、lack of、lead sb to do、go fully remote、ask sb sth。U023、025 只接 into it，另测 into doing。U028 require + 名词不代表 require doing 已掌握。
 - 🟢 **有隔场证据** · U017、033 的 coordinate with。泛指 in-person interaction 已归档，继续观察特指。
 
