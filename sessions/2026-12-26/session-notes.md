@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 87 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
+本日合计 88 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
 
 ## 首场会话概览
 
@@ -759,3 +759,8 @@
 - 原答：Out of the five customers, only two replied to us this morning.
 - 反馈：原译正确。五位中的两位、only 和 this morning 均准确，上一轮时间表达已修复。reply to 以回复者作主语，明确表达答复。指定的 hear from 需要从收消息方的角度表达，保留同题换主语加练。
 - 参考：[out of](https://dictionary.cambridge.org/dictionary/english/out-of)、[reply](https://dictionary.cambridge.org/dictionary/english/reply)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+
+### U088 时间与数量纠偏第 3 题换主语加练
+- 原答：Out of the five customers, we only heard from two this morning.
+- 反馈：用 we 作接收方，heard from 后直接接 two，指上文五位客户中的两位。only 在动词前自然，this morning 及时间、数量范围均正确。U087、U088 两种视角都已完成。换场景再看能否独立调用。
+- 参考：[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[only](https://dictionary.cambridge.org/grammar/british-grammar/only)。
