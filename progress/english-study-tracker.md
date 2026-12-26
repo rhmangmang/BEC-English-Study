@@ -2,8 +2,8 @@
 
 ## 当前续练入口（2026-12-26）
 
-- [逐句笔记](../sessions/2026-12-26/session-notes.md) · 75 条英文作答，5 个语言点、无灵主语和两次微场景。[纠错与复测](knowledge-gaps.md)。
-- [下一题](next-steps.md)为归档抽查 1/2。most likely 和建议句型纠偏已完成。保留两个主动跳过项。
+- [逐句笔记](../sessions/2026-12-26/session-notes.md) · 76 条英文作答，5 个语言点、无灵主语和两次微场景。[纠错与复测](knowledge-gaps.md)。
+- [下一题](next-steps.md)为归档抽查 1/2 加练。most likely 和建议句型纠偏已完成。保留两个主动跳过项。
 
 ## 历史续练入口（2026-12-23）
 

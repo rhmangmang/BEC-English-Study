@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 75 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely) 和 [建议句型纠偏](#suggestion)。
+本日合计 76 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
 
 ## 首场会话概览
 
@@ -672,4 +672,14 @@
 | U074 我的建议是投入更多精力收集用户反馈。 | My suggestion is to put more effort into collecting customers' feedback. | put effort into doing 和 collect feedback 正确。user feedback 更贴合“用户反馈”。 |
 | U075 我的建议是等客户回复后再上线。 | My suggestion is to wait for customers' reply before releasing. | 建议句型和 wait for 正确。多位客户共同回复可以用单数 reply。若指一位特定客户，可说 wait for the customer to reply before we go live。 |
 
-三题均保留不定式 to。复用时继续区分客户人数及回复数量。参考 [Cambridge 所有格](https://dictionary.cambridge.org/grammar/british-grammar/apostrophe)、[go live](https://dictionary.cambridge.org/dictionary/english/go-live)。归档抽查候选为 depend on 和 end up doing，尚未作答。
+三题均保留不定式 to。复用时继续区分客户人数及回复数量。参考 [Cambridge 所有格](https://dictionary.cambridge.org/grammar/british-grammar/apostrophe)、[go live](https://dictionary.cambridge.org/dictionary/english/go-live)。归档抽查候选为 depend on 和 end up doing。
+
+<a id="archive-check"></a>
+
+## 归档抽查
+
+### U076 取决于（第 1 项）
+- 题目：能否按时上线取决于何时收到客户回复。
+- 原答：Whether we can release on time relies on when we receive customers' replies.
+- 反馈：两个从句语序和主谓一致正确。客户各自回复时 customers' replies 可用。表达一个结果由时间决定时，优先用 depends on。未主动用出归档项，回到 🟡 复测。receive … replies 表意成立，未直接复用 hear from。
+- 参考：Whether we can go live on time depends on when we hear from our customers. 见 [depend](https://dictionary.cambridge.org/dictionary/english/depend)、[rely on](https://dictionary.cambridge.org/dictionary/english/rely-on)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
