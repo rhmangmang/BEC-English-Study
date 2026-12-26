@@ -4,7 +4,8 @@
 
 - [x] 上次未答题见[U001](../sessions/2026-12-26/session-notes.md#u001)。hop on a call、I'd be curious to、intangible、leading question 均覆盖六类句式、快速回应和加练。两次短场景 U026、057 已反馈，另完成无灵主语专项。
 - [x] 已核对学生提问。按学生要求跳过 from your perspective 和名词 + of + doing，不统计为通关。
-- [ ] **先接 68BEC [most likely](../texts/68BEC-43s.md#L431) 肯定句第 1 轮**。“我们很可能需要重新评估项目成本。”已出未答，勿预填学生答案。
+- [x] [most likely 续练](../sessions/2026-12-26/session-notes.md#most-likely) U058–072 完成六类句式和快速回应。
+- [ ] 建议句型定向纠偏 1/3。我的建议是先给测试组分配资源。
 - [ ] 轮换少量[纠偏](../sessions/2026-12-26/session-notes.md#review)。优先测时间/程度、My suggestion is ...、主语和 put effort into doing，再查过去假设、资源分配和提问目的。
 - [ ] 保留上次未专项复测的 they / them、had run、need / require doing 和旧说明页断点。下一次按计划抽查归档 2–3 项。候选库、缺口区原有超限仍待核验。
 

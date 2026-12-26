@@ -11,6 +11,8 @@
 - 🟡 **同场修复** · wait for、lack of、lead sb to do、go fully remote、ask sb sth。U023、025 只接 into it，另测 into doing。U028 require + 名词不代表 require doing 已掌握。
 - 🟢 **有隔场证据** · U017、033 的 coordinate with。泛指 in-person interaction 已归档，继续观察特指。
 
+同日[续练 U058–072](../sessions/2026-12-26/session-notes.md#most-likely) 中，U062 修复 into doing，U066 修复过去假设，U070 截止时间正确。U071 回答偏题，U072 已能针对交付预测并给建议。My suggestion is 后接从句已用对，接不定式仍需复测。
+
 ## 2026-12-23｜历史复测重点
 
 证据编号见[逐句笔记](../sessions/2026-12-23/session-notes.md)。按本轮状态选择，旧条目保留作历史。

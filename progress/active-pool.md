@@ -7,26 +7,26 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
-| hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。 |
+| hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。U063 换表达，U065 had hopped on a call 正确。 |
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
 | intangible benefits of | 🟡 | 2026-12-26 | 2026-12-26 | U027–046、057。搭配稳定，另查部分否定与单一主语。 |
 | a lack of / lead sb to do | 🟡 | 2026-12-26 | 2026-12-26 | U030–032 连续修复介词和因果结构，换新主语复测。 |
 | wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，需与 now 一起检查。 |
 | go fully remote / hybrid working | 🟡 | 2026-12-26 | 2026-12-26 | U041 mixed working 待修复，U042–043 两种结构混用后修复。 |
-| My suggestion is to do | 🔴 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，未复测名词句型。 |
-| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。 |
+| My suggestion is to do | 🔴 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，仍待复测不定式。 |
+| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066 正确用 resources，未直接复测 assign。 |
 | ask sb a question / raise a question | 🟡 | 2026-12-26 | 2026-12-26 | U048–050 向人提问与提出议题。 |
 | 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
 | get more involved / get sb to participate | 🟡 | 2026-12-23 | 2026-12-23 | U062 错用 participated，U063 修复前一结构。 |
-| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-23 | U065 提示后用对，待独立复测。 |
+| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-26 | 12-23 U065 提示后用对。12-26 U064 独立用对 collect feedback。 |
 | the more …, the more … | 🟡 | 2026-12-23 | 2026-12-23 | U078 自主尝试，U080–081 修复 efficiently。 |
 | take … fully into account | 🟡 | 2026-12-23 | 2026-12-26 | U073–075 补程度和时间。 12-26 U024 用出 take into account，未单独测试 fully。 |
 | ask about / dissatisfaction with | 🟡 | 2026-12-23 | 2026-12-23 | U085、091 搭配待测，U092 提示后成功。 |
 | find out about / find out why | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 about 后修复；定位对象用 find。 |
 | coordinate with | 🟢 | 2026-12-17 | 2026-12-26 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 12-26 U017、033 均主动保留 with，首次学习未满 14 天。 |
 | worry about / my concern is that | 🟡 | 2026-12-17 | 2026-12-23 | what I worry is 遗漏 about。 12-23 U004 worry about 首答正确，其他结构未测。 |
-| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，直接接 doing 仍需独立验证。 |
+| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，U061 误用 to，U062 改为 into improving，待隔场验证。 |
 | compensate sb for overtime / compensation | 🟡 | 2026-12-17 | 2026-12-23 | make a compensation for the working overtime。 12-23 U003 无提示正确，观察保留。 |
 | alternative of doing / alternative to doing | 🟡 | 2026-12-17 | 2026-12-23 | alternative to take。 12-23 U007 指定搭配后正确，U072 自主使用 alternatives。 |
 | give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。 |
@@ -71,7 +71,7 @@
 | get on board with | 🟡 | 2026-05-02 | 2026-12-23 | 06-16 修复成功→07-02 boost R4: `got onboard with it very quickly` ✅ 隔 15 天成功复用，升级 🟢 🏆 12-23 U073 on boards，U074 修复，U084、095 双词复用。 |
 | intangible pieces of | 🟡 | 2026-05-02 | — | 选择疑问句平行结构、If not for |
 | leading question | 🟡 | 2026-05-02 | 2026-12-26 | indifferent vs neutral 词义 12-26 U047–057 六类句式与问卷模拟。U048 raise → U049、050 ask sb sth，同场提示后正确，保留观察。 |
-| most likely | 🟢 | 2026-05-02 | 2026-05-08 | 否定语序已固化；隔夜抽查通过 🏆 |
+| most likely | 🟡 | 2026-05-02 | 2026-12-26 | 05-08 否定语序通过。续练 U060、065、069 漏用，U071 用形容词但答偏，U072 正确用副词回应交付问题。待隔场复测。 |
 | hop on a meeting | 🟢 | 2026-05-02 | — | 5 句式全通关 🏆 |
 | I'd be curious from your perspective | 🔴 | 2026-05-02 | — | 主动使用意识需加强 |
 | plan out | 🟢 | 2026-05-03 | — | 代词位置 plan it out 🏆 |
@@ -405,4 +405,4 @@
 
 ## 2026-12-26 维护说明
 
-[U001–057](../sessions/2026-12-26/session-notes.md) 的新搭配按本次入池日期记。原有 hop on a meeting、I'd be curious from your perspective 和 intangible pieces of 记录保留，未把相近题当作原结构复测。most likely 仅出题。interaction 的泛指用法与 pick up on 已移入归档。主表按行计 237 项，仍超 80，历史条目不凭时间或同题重说批量关闭。
+[U001–057](../sessions/2026-12-26/session-notes.md) 的新搭配按本次入池日期记。原有 hop on a meeting、I'd be curious from your perspective 和 intangible pieces of 记录保留，未把相近题当作原结构复测。most likely 在 U058–072 续练完成。interaction 的泛指用法与 pick up on 已移入归档。主表按行计 237 项，仍超 80，历史条目不凭时间或同题重说批量关闭。
