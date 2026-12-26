@@ -1,8 +1,8 @@
-【老师说】
+【学生说】
 提取图片中的课文文本
 
 
-【学生说】
+【老师说】
 英文原文
 I'd like to begin by asking you to imagine that I've been asked to find some art for my company's offices.Where would I start?Well, the first stage in selecting art is normally for one of our art consultants to visit you on site to assess the location, the size of the area and the style of the building and so on.How much difference does it make where I actually put the paintings?A great deal!Art needs to be placed taking into account the function of a space.Different types of art are appropriate for different areas.Once we have an idea about what kind of work it is you do and how the space is used, then we begin to find artworks and present a selection of art for your business and building.We can do this on site or you can visit our galleries.The whole thing is a two-way collaborative process.So you already have the paintings?Yes, or we can ask an artist to create works for your specific space.In this case, the client has some input but it's important to remember when choosing workplace art that art is not your brand.If you ask the artist to emphasise your company image in some way, you'll just end up with bad art.Either way, you have an art consultant who oversees and project manages the production of any commissioned artwork and makes sure it's completed and installed on time and within budget.And that also includes fitting appropriate lighting and any other maintenance and fitting that you may have.
 

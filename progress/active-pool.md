@@ -7,6 +7,8 @@
 > **管理目标**　主表控制在 80 项以内。超出时，仅将符合全部条件的词组按首次学习时间从早到晚归档。下方历史快照和维护记录不计入主表。
 >
 > **出题优先级**　🔴 > 🟡（≥3 天未复用）> 🟢（≥7 天未复用）
+>
+> **日期与证据**　日期以能核对的学习和复用记录为准。“—”表示未记录确切日期。65BEC 的 U 编号链接到[跨日笔记](../sessions/2026-11-09/session-notes.md)，补录日期不能代替实际复用日期。
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
@@ -77,7 +79,7 @@
 | leading question | 🟡 | 2026-05-02 | 2026-12-26 | indifferent vs neutral 词义 12-26 U047–057 六类句式与问卷模拟。U048 raise → U049、050 ask sb sth，同场提示后正确，保留观察。 |
 | most likely | 🟡 | 2026-05-02 | 2026-12-26 | 05-08 否定语序通过。续练 U060、065、069 漏用，U071 用形容词但答偏，U072 正确用副词回应交付问题。U082 指定结构下用对，待无提示复测。 |
 | hop on a meeting | 🟢 | 2026-05-02 | — | 5 句式全通关 🏆 |
-| I'd be curious from your perspective | 🔴 | 2026-05-02 | — | 主动使用意识需加强 |
+| I'd be curious from your perspective | 🔴 | 2026-05-02 | — | 主动使用意识需加强。学生[12 月 26 日主动跳过](../sessions/2026-12-26/session-notes.md?plain=1#L34) from your perspective，保留旧记录，不主动重开。 |
 | plan out | 🟢 | 2026-05-03 | — | 代词位置 plan it out 🏆 |
 | have my calendar all organized | 🟡 | 2026-05-03 | — | Round 1 未命中目标结构 |
 | ultimately | 🟢 | 2026-05-03 | 2026-05-16 | 🏆 |
@@ -245,16 +247,31 @@
 | the issue of / issues with + noun（议题／具体问题） | 🟡 | 2026-09-21 | 2026-10-21 | 10-21 多次正确区分“议题”与“具体问题”，含 Tag 与 Micro Role-play；维持 🟡 等待下一次无提示复用 |
 | call + object + noun complement（称某物为……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；5 类句式+3QF+Micro RP 完成；Tag 极性、类别名词冠词及自由命名词汇均经修正后通过 |
 | deserve + noun（值得／理应配有……） | 🟡 | 2026-10-21 | 2026-10-21 | 64BEC 补训；6/6+2QF+Micro RP 完成；选择问句倒装错误 1 次，QF 语义关系与信息忠实度多轮修正 |
-| hear from + person/organization（收到消息／听取意见） | 🟡 | 2026-10-26 | 2026-12-26 | U084 未用出 hear from，误用 replies of 表示来源。U085 把 hear from 和 customers’ replies 混用，U086 正确使用 hear from the two teams。U087 正确用 replied to us，U088 按要求换主语用对 we only heard from two，待无提示复测。 U076 使用 receive … replies。11-04 `We need to hear from two teams now.` 来源框架正确，🔴→🟡观察；意见内容依语境，仍待新场景复测。历史： 65BEC 补训；6/6+2QF 完成；两次混成 `hear from + views`，两次未使用目标结构；早期 QF 多次改变决策主体或内容；10-30 在 `part of` 快练中两次按提示正确复用，仍需无提示复测 |
-| if I may（正式请求许可／礼貌插话；谓语可按语境省略） | 🟡 | 2026-10-27 | 2026-10-27 | 65BEC 补训；5 轮核心+2QF 完成；主动识别 `if I may [do so/ask/speak]` 的省略机制，并指出孤立题缺少语用场景、`ask` 并非必需；委婉反对中两次漏 `yet`，礼貌提问首次误用一般现在时，QF2 首轮未按要求置于句尾且写成 `submit the conflict of interest`，修正为 `I'd like to declare a conflict of interest now, if I may` 后通过，需隔场复测句尾用法与信息忠实度 |
-| part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-11-11 | 65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
+| hear from + person/organization（收到消息／听取意见） | 🟡 | 2026-10-21 | 2026-12-26 | [10-21 首答](../sessions/2026-11-02/session-notes.md?plain=1#L293)。U084 未用出 hear from，误用 replies of 表示来源。U085 把 hear from 和 customers’ replies 混用，U086 正确使用 hear from the two teams。U087 正确用 replied to us，U088 按要求换主语用对 we only heard from two，待无提示复测。 U076 使用 receive … replies。11-04 `We need to hear from two teams now.` 来源框架正确，🔴→🟡观察；意见内容依语境，仍待新场景复测。历史： 65BEC 补训；6/6+2QF 完成；两次混成 `hear from + views`，两次未使用目标结构；早期 QF 多次改变决策主体或内容；10-30 在 `part of` 快练中两次按提示正确复用，仍需无提示复测 |
+| if I may（正式请求许可／礼貌插话；谓语可按语境省略） | 🟡 | 2026-10-26 | 2026-11-08 | [10-26 首答](../sessions/2026-11-02/session-notes.md?plain=1#L505)，[11-08 补练](../sessions/2026-11-09/session-notes.md?plain=1#L1084)已覆盖独立 Tag。65BEC 补训；5 轮核心+2QF 完成；主动识别 `if I may [do so/ask/speak]` 的省略机制，并指出孤立题缺少语用场景、`ask` 并非必需；委婉反对中两次漏 `yet`，礼貌提问首次误用一般现在时，QF2 首轮未按要求置于句尾且写成 `submit the conflict of interest`，修正为 `I'd like to declare a conflict of interest now, if I may` 后通过，需隔场复测句尾用法与信息忠实度 |
+| part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-11-11 | [11-08 虚拟句](../sessions/2026-11-09/session-notes.md?plain=1#L1073)已补练。65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
+| plan submission | 🟡 | 2026-11-04 | 2026-11-11 | 65BEC [U001–007](../sessions/2026-11-09/session-notes.md?plain=1#L27)。核对名词修饰和 Tag 极性。[11 月 11 日](../sessions/2026-11-11/session-notes.md?plain=1#L23)再次用对。 |
+| declare a conflict of interest | 🟡 | 2026-04-29 | — | 65BEC [U008–019](../sessions/2026-11-09/session-notes.md?plain=1#L108)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练，11 月复训。复测信息完整性与句尾许可。 |
+| should have done / should not have done（过去本该／本不该） | 🟡 | 2026-04-29 | — | 65BEC [U020–037](../sessions/2026-11-09/session-notes.md?plain=1#L268)。[4 月 29 日已有作答](../sessions/2026-04-29/session-notes.md?plain=1#L99)，11 月 5 日完成专项。核对过去分词和否定位置。委员会旧题依然未答。 |
+| raise an issue（提出问题供讨论） | 🟡 | 2026-09-23 | 2026-12-17 | 65BEC [U038–048](../sessions/2026-11-09/session-notes.md?plain=1#L489)。[9 月 23 日已用过](../sessions/2026-09-23/session-notes.md?plain=1#L245)，11 月 7 日完成专项。[12 月 17 日](../sessions/2026-12-17/session-notes.md?plain=1#L72)用对 raised this issue。 |
+| submission / submissions（正式提交的材料、方案或意见，可数） | 🟡 | 2026-04-29 | — | 65BEC [U049–057](../sessions/2026-11-09/session-notes.md?plain=1#L623)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已用复数。区分提交行为和提交的材料。 |
+| deliberation / deliberations（慎重考虑／审议活动） | 🟡 | — | — | 65BEC [U058–072](../sessions/2026-11-09/session-notes.md?plain=1#L737)。11 月 8 日完成。按语境区分考虑过程与审议活动。 |
+| hear a submission（听取正式提出供审议的意见／主张） | 🟡 | — | 2026-11-08 | 65BEC [U073–086](../sessions/2026-11-09/session-notes.md?plain=1#L910)。复测主动语态和说话意图。另见 [11 月 8 日的使用记录](../sessions/2026-11-09/session-notes.md?plain=1#L1084)。 |
+| enter / enter into（地点、阶段与协议、讨论搭配） | 🟡 | 2026-04-29 | — | 65BEC [U089–103](../sessions/2026-11-09/session-notes.md?plain=1#L1099)。[4 月笔记](../sessions/2026-04-29/session-notes.md)有早期记录，11 月重新激活。[用法校正](../sessions/2026-11-09/session-notes.md?plain=1#L1782)。 |
+| be linked to（与……有关联，不必然表示隶属或所有权） | 🟡 | 2026-04-29 | — | 65BEC [U104–115](../sessions/2026-11-09/session-notes.md?plain=1#L1277)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练机构关联。复测关联与所有权的区别。 |
+| enter information into a system / enter a name in a box（录入／填写信息） | 🟡 | — | — | 65BEC [U132–141](../sessions/2026-11-09/session-notes.md?plain=1#L1611)。11 月 9 日完成。核对录入对象、位置和分批信息。 |
+| both of which / neither of which | 🟡 | 2026-04-29 | — | 65BEC [U116–125](../sessions/2026-11-09/session-notes.md?plain=1#L1418)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练前者，11 月扩展否定范围后重新激活。 |
+
+## 历史快照与补录
+
+下文的统计数字和课堂判断按当时保留，当前复习从页首主表选题。
 
 **历史快照**：210 条（⚠️ 远超 80 上限；本轮已扫描归档候选，但未逐项满足“最近 3 次主动复用全对”的可核验证据，暂不贸然归档。下次 session 优先做证据核验与批量归档）
 
 ## 2026-11-02｜wx-acp-codex-o9cq808V 全会话补录证据
 
 - 本次是历史回查，不是新做训练；不凭重读旧答案升级状态或刷新为新复用。详见 `sessions/2026-11-02/wx-acp-codex-o9cq808V/训练详细记录.md`。
-- `hear from`：首次明确训练在 10-21（U050 起），10-26 为续训完成；现有表中的 10-26 不应被误读为此前未学。U052/U056 两次混合来源与观点；U057 正确的 `hear the team’s views` 是替代表达，非语法错误。后段 U086/U094/U097/U099 正确整合，继续等无提示隔场复测。
+- `hear from`：首次明确训练在 10-21（U050 起），10-26 完成续训。U052/U056 两次混合来源与观点；U057 正确的 `hear the team’s views` 是替代表达，非语法错误。后段 U086/U094/U097/U099 正确整合，继续等无提示隔场复测。
 - `if I may`：10-26 已开始（U071），10-27 完成快练，10-28 至 10-30 做整合。现有“五轮核心”是功能练习，缺独立 Tag，未见缩减审批；不据此宣称标准句式池全覆盖。
 - `part of / the part of`：五类句式与两轮快练正确，未见虚拟轮适用性说明；保持 🟡，待无提示新场景确认。
 - `plan submission`：11-02 U101 仅回答概念含义；尚未英文造句，不加入已完成语言点行，不增加候选数量。

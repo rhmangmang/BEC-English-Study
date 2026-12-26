@@ -12,10 +12,10 @@
 
 | 文件 | 用途 | 何时更新 |
 | --- | --- | --- |
-| [下一步计划](next-steps.md) | 未答原题、轮次、待复测项和跳过项 | 当场完成的项目勾选，最新安排放在最前 |
-| [学习记录概览](session-overview.md) | 按日期和场次查找[逐题笔记](../sessions/) | 每场一行，最新场次在首表最上方 |
+| [下一步计划](next-steps.md) | 未答原题、轮次、待复测项和跳过项 | 更新当前安排，将旧计划保留在[历次学习计划](plan-history.md) |
+| [学习记录概览](session-overview.md) | 按月份、日期和场次查找[逐题笔记](../sessions/) | 每场一行，按月倒序，最新场次在最上方 |
 | [复用候选词组库](active-pool.md) | 出题前按状态和上次复用日期选词 | 新学、复用、归档或重新激活时更新 |
-| [知识缺口](knowledge-gaps.md) | 查阅近期错误和复测证据，区分待修复、持续观察、已归档 | 发现新问题、复发或复测后更新 |
+| [知识缺口](knowledge-gaps.md) | 查阅近期错误和复测证据，区分[待修复](knowledge-gaps.md#active)、[持续观察](knowledge-gaps.md#monitoring)、[已归档](knowledge-gaps.md#archived) | 发现新问题、复发或复测后更新 |
 | [语言点历史归档](mastered-points.md) | 核对练习范围、掌握证据和重新激活记录 | 只追加，保留历史 |
 
 ## 关键维护规则
@@ -29,7 +29,7 @@
 ## 历史续练入口（2026-12-23）
 
 - [逐句笔记](../sessions/2026-12-23/session-notes.md) · 95 条英文作答，15 道开场纠偏，68BEC 四个语言点及对话。复测重点和证据见 [knowledge-gaps](knowledge-gaps.md)。
-- 已完成 get on board with 与 pick up on 综合回应。下一题为 [hop on 第 1 轮](next-steps.md)，不要重复上次角色对话。
+- 已完成 get on board with 与 pick up on 综合回应。原定的 [hop on 第 1 轮](../sessions/2026-12-26/session-notes.md#u001) 已在 12 月 26 日作答。
 
 ## 历史续练入口（2026-12-17更新）
 
@@ -48,6 +48,6 @@
 
 ## 2026-11-09 补录时的续练入口（历史状态保留）
 
-- 65BEC跨日详细训练已补录：[141条逐句作答及不足](../sessions/2026-11-09/session-notes.md)，结构化索引在同目录65BEC-answer-ledger.json。
+- 65BEC 跨日详细训练已补录，见[141 条逐句作答及不足](../sessions/2026-11-09/session-notes.md)和[结构化索引](../sessions/2026-11-09/65BEC-answer-ledger.json)。
 - 当前英语训练断点：66BEC招聘语境a listing含义，已出题未答；本次先按学生要求保存65BEC并提交GitHub。
-- 下方历史表及11-04断点保留供回溯，当前优先级以next-steps最新节为准。
+- [历次学习计划](plan-history.md)保留了 11 月 4 日等较早的记录。当前优先级见[下一步计划](next-steps.md)。

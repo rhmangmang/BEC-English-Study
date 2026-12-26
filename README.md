@@ -5,9 +5,9 @@
 ## 从哪里开始
 
 - **接着上次练**　打开[学习进度总索引](progress/english-study-tracker.md)，按[下一步计划](progress/next-steps.md)最上方的未完成项继续。已出未答的题目排在新题前面。
-- **练指定单元**　在[课文目录](texts/)按单元号查找。两种文件名都在用，例如 [01BEC](texts/01BEC.md) 和 [68BEC](texts/68BEC-43s.md)。先看学生提了哪些问题。
+- **练指定单元**　在[课文目录](texts/README.md)按单元号或英文关键词查找，点关键词可定位到学生提问。缺失或空白的单元见[待补清单](texts/README.md#待补单元)。
 - **回顾错题**　从[学习记录概览](progress/session-overview.md)按日期找到[会话笔记](sessions/)，对照原答、修正和后续复测。[同日两场笔记示例](sessions/2026-12-26/session-notes.md)展示了如何接续编号。
-- **查零散问题**　[英语问答](english_questions/)收录课文以外的语法、搭配和用法辨析。
+- **查零散问题**　在[英语问题索引](english_questions/README.md)按主题查找语法、搭配和用法辨析。
 
 ## 复习资料
 
@@ -16,6 +16,7 @@
 | 哪些表达需要主动复用 | [复用候选词组库](progress/active-pool.md) |
 | 哪些问题反复出错，哪些还在观察 | [知识缺口与复测记录](progress/knowledge-gaps.md) |
 | 某个表达何时学过，有哪些掌握证据 | [语言点历史归档](progress/mastered-points.md) |
+| 以前的待答题后来练到哪一步 | [历次学习计划](progress/plan-history.md) |
 
 ## 用 Gemini 练习
 

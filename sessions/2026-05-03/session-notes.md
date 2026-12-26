@@ -301,7 +301,7 @@
   - ✅ Type 3 虚拟语气时态匹配精准 🏆
   - ⚠️ **`ultimately` 位置微调** — 插在 `have` 和 `been` 之间略别扭。更自然：`would **ultimately** not have been successful`（紧随第一个助动词）
 
-#### Quick Fire
+#### Quick Fire 3
 - **场景**: 项目复盘会总结发言，强调"不管过程多复杂，最终我们交付了客户满意的结果"。
 - **学生答案**: `Well, no matter how hard we worked; no matter how complicated the work was. Ultimately we delivered the best product to our users. I think they are satisfied with our work, with our product.`
 - **评价**:
@@ -359,7 +359,7 @@
   - ⚠️ **`someone going with him`** — 建议 `someone **to go** with him`（不定式表"陪同的目的"，`someone going` 听起来像"正走过去的人"）
   - ⚠️ 句首大写：`**I**f there had been`
 
-#### Quick Fire
+#### Quick Fire 4
 - **场景**: 刚入职两周的新人，第一次参加部门聚餐。同事问你感觉怎么样。
 - **学生答案**: `Well, at first, I didn't feel like comfortable. I just felt like out of place, but now everyone is friendly to me. So I feel better now.`
 - **评价**:
@@ -408,7 +408,7 @@
 - **学生答案**: `If the assistant had not had everything lined up for me, I would definitely have missed the deadline.`
 - **评价**: 🏆 **满分！** Type 3 虚拟语气 `had not had... would definitely have missed` 时态匹配精准，`definitely` 位置地道。
 
-#### Quick Fire
+#### Quick Fire 5
 - **场景**: 你下周休假，同事问工作交接好了没有。
 - **学生答案**: `Don't worry. I've had everything lined up. You just follow the list and do it. Everything will be okay.`
 - **评价**: 🏆 **优秀！** `I've had everything lined up` 核心结构自然植入，语气恰到好处。
@@ -457,7 +457,7 @@
   - ❌ **`stand` 过去分词错误** — `would not have stand` ❌ → `would not have **stood**` ✅。不规则动词：stand-**stood**-**stood**
 - **修正**: `If someone had talked to him, he would not have **stood** in the corner awkwardly.`
 
-#### Quick Fire
+#### Quick Fire 6
 - **场景**: 新同事在部门聚餐时一直低头看手机不交流，委婉提醒他。
 - **学生答案**: `Hello, do not stand in the corner. Just come here and talk to us.`
 - **评价**:
@@ -514,7 +514,7 @@
 - **学生答案**: `If someone had told me that I didn't need to worry about that whole standing in the corner kind of thing, I would not have been that nervous.`
 - **评价**: 🏆 **满分！** Type 3 虚拟语气 `had told... would not have been` 时态匹配精准，`kind of thing` 收尾自然，`standing in the corner` 跨语言点复用。
 
-#### Quick Fire
+#### Quick Fire 7
 - **场景**: 给新同事介绍公司团队文化，说大家很友好，不用害怕那种一个人尴尬坐着的"之类的"感觉。
 - **学生答案**: `Everyone is friendly. You don't have to worry about that whole standing in the corner kind of thing.`
 - **评价**: 🏆 **满分！** 自然、地道、语气恰当。
@@ -563,7 +563,7 @@
   - ✅ `would not have so many complaints` — Mixed Conditional（过去条件→现在结果），逻辑成立
   - ⚠️ 句首大写：`**I**f there had been...`
 
-#### Quick Fire
+#### Quick Fire 8
 - **场景**: 看合同时同事问是不是合同有问题。你说合同本身没问题，只是其中一条条款需要确认。
 - **学生答案**: `Well, everything looks fine. There is nothing wrong with the contract per se. We just need to double-check the items one by one.`
 - **评价**: 🏆 **满分！** `per se` 精准修饰 `the contract`，回应自然流畅。
