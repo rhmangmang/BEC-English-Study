@@ -736,3 +736,8 @@
 - 原答：So far, we've only received replies of three customers.
 - 反馈：so far、only、three customers 和现在完成时均正确。表达回复的来源用 from。没有直接用出 hear from，下一题换过去时间复测。
 - 参考：So far, we've received replies from only three customers. 口语可说 So far, we've only heard from three customers. 见 [from](https://dictionary.cambridge.org/grammar/british-grammar/from) 和 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+
+### U084 后的概念追问
+- 学生问：Hear from的意思是什么意思？要怎么理解？
+- hear from someone 表示收到某人的消息。from 后接消息来源，联系可以是邮件、电话或其他消息。对方也可以主动联系，只有在等待答复的情境中才自然译作“收到回复”。a reply 明确指答复。参考 [Cambridge hear from](https://dictionary.cambridge.org/dictionary/english/hear-from) 和 [reply](https://dictionary.cambridge.org/dictionary/english/reply)。
+- 仍待时间和数量纠偏第 2 题。未计为英文作答。
