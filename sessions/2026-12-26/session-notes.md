@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 83 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check) 和 [反馈收集微场景](#u082)。
+本日合计 84 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
 
 ## 首场会话概览
 
@@ -728,3 +728,11 @@
 - 原答：Well, just about 50% so far, and I think we need one more day to finish it.
 - 反馈：口头简答自然，已补出约一半和预计再需一天。just about 可表示接近，准确的一半可直接说 half。it 可能指收集工作或报告，向 PM 确认交付时间时可点明报告。
 - 参考（如指交报告）：We've collected half the feedback we need so far. I think we'll need one more day to deliver the report. 见 [just about](https://dictionary.cambridge.org/dictionary/english/just-about)、[口语省略](https://dictionary.cambridge.org/grammar/british-grammar/ellipsis)、[现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)。
+
+<a id="u084"></a>
+
+## U084 时间与数量纠偏 1/3
+- 题目：到目前为止，我们只收到了三位客户的回复。
+- 原答：So far, we've only received replies of three customers.
+- 反馈：so far、only、three customers 和现在完成时均正确。表达回复的来源用 from。没有直接用出 hear from，下一题换过去时间复测。
+- 参考：So far, we've received replies from only three customers. 口语可说 So far, we've only heard from three customers. 见 [from](https://dictionary.cambridge.org/grammar/british-grammar/from) 和 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
