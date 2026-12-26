@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 85 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
+本日合计 86 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
 
 ## 首场会话概览
 
@@ -747,3 +747,9 @@
 - 原答：We didn't hear from the other two customers' replies until yesterday.
 - 反馈：didn't … until yesterday 准确表达“昨天才”。若指已知群体中剩下的两位，the other two customers 合适。hear from 后直接接发消息的人，去掉所有格和 replies。保留 replies 时可用 receive replies from。
 - 参考：We didn't hear from the other two customers until yesterday. 见 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[until](https://dictionary.cambridge.org/dictionary/english/until)、[the other](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another)。
+
+### U086 时间与数量纠偏第 2 题加练
+- 题目：我们直到今早才收到那两个团队的回复。
+- 原答：We didn't hear from the two teams until today's morning.
+- 反馈：hear from 后直接接 the two teams，数量和 didn't … until 均正确。“今早”用 this morning。
+- 参考：We didn't hear from the two teams until this morning. 见 [morning](https://dictionary.cambridge.org/dictionary/english/morning)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[until](https://dictionary.cambridge.org/dictionary/english/until)。
