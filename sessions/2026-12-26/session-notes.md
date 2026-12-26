@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 77 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
+本日合计 78 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
 
 ## 首场会话概览
 
@@ -688,3 +688,9 @@
 - 题目：项目能否按时启动取决于何时分配资源。
 - 原答：Whether the project can start depends on when the resources are allocated.
 - 反馈：提示后正确使用 depends on。主语从句、单数谓语和被动语态都正确。漏掉“按时”，在 start 后补 on time，表明评估的是能否赶上计划时间。见 [Cambridge time](https://dictionary.cambridge.org/dictionary/english/time)。
+
+### U078 第 2 项 · 最后还是
+- 题目：我们最后还是跟客户通了个电话。
+- 原答：We called the customer at last.
+- 反馈：语法正确。at last 放在句末可表达等了很久后终于打了电话。原题缺少背景，若重点在最终采取的行动，可说 We ended up calling the customer. 也可复用 We ended up hopping on a call with the customer. 本轮未用出 end up doing，重新激活，换明确交代原计划的题复测。
+- 来源：[Cambridge at last](https://dictionary.cambridge.org/grammar/british-grammar/finally-at-last-lastly-or-in-the-end)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)。
