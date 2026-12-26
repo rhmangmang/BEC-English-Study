@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 82 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check) 和 [反馈收集微场景](#u082)。
+本日合计 83 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check) 和 [反馈收集微场景](#u082)。
 
 ## 首场会话概览
 
@@ -721,3 +721,10 @@
 - 原答：Well, we planned to use the questionnaire system to get the feedback. However, we ended up using the phone call because there were some issues with the questionnaire system yesterday, and we most likely will not be able to deliver it on time today.
 - 反馈：ended up using 和 most likely 均到位，昨天的过去时与今天的预测衔接正确。the phone call 像是特指一次通话，表达采访方式可用 interviewing users by phone。it 在对话里可理解，the report 更明确。没有说明目前只收齐一半反馈，下一轮用这个事实解释今天的交付风险。
 - 参考：[phone](https://dictionary.cambridge.org/dictionary/english/phone)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[likely](https://dictionary.cambridge.org/dictionary/english/likely)。
+
+### U083 微场景追问 · 汇报进度
+
+- PM 问：How much feedback have we collected so far, and what does that mean for today's deadline?
+- 原答：Well, just about 50% so far, and I think we need one more day to finish it.
+- 反馈：口头简答自然，已补出约一半和预计再需一天。just about 可表示接近，准确的一半可直接说 half。it 可能指收集工作或报告，向 PM 确认交付时间时可点明报告。
+- 参考（如指交报告）：We've collected half the feedback we need so far. I think we'll need one more day to deliver the report. 见 [just about](https://dictionary.cambridge.org/dictionary/english/just-about)、[口语省略](https://dictionary.cambridge.org/grammar/british-grammar/ellipsis)、[现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)。
