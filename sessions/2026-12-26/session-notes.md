@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 72 条英文作答。前 57 条见下方，后 15 条见 [most likely 续练](#most-likely)。
+本日合计 75 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely) 和 [建议句型纠偏](#suggestion)。
 
 ## 首场会话概览
 
@@ -661,3 +661,15 @@
 | U072 增加两项复杂需求，期限不变 | Well, since these two additional requirements are complicated, I think we most likely won't be able to release as planned. And we suggest we either postpone the release or implement these two additional requirements in the second phase. | 副词用法、预测、理由和两项建议均到位。可用 both 或 them 减少重复。 |
 
 完成六类句式和两轮快速回应及加练。后续先复测建议句型。参考 [likely](https://dictionary.cambridge.org/grammar/british-grammar/likely-and-unlikely)、[suggest](https://dictionary.cambridge.org/grammar/british-grammar/suggest)、[either … or](https://dictionary.cambridge.org/grammar/british-grammar/either-or)、[end of day](https://dictionary.cambridge.org/dictionary/english/end-of-day)。
+
+<a id="suggestion"></a>
+
+## 建议句型定向纠偏（U073–075）
+
+| 题目 | 原答 | 反馈 |
+|---|---|---|
+| U073 我的建议是先给测试组分配资源。 | My suggestion is to allocate resources to the test group first. | 不定式和表示分配对象的介词都用对了。软件测试团队可说 testing team，test group 也可能指试用者。 |
+| U074 我的建议是投入更多精力收集用户反馈。 | My suggestion is to put more effort into collecting customers' feedback. | put effort into doing 和 collect feedback 正确。user feedback 更贴合“用户反馈”。 |
+| U075 我的建议是等客户回复后再上线。 | My suggestion is to wait for customers' reply before releasing. | 建议句型和 wait for 正确。多位客户共同回复可以用单数 reply。若指一位特定客户，可说 wait for the customer to reply before we go live。 |
+
+三题均保留不定式 to。复用时继续区分客户人数及回复数量。参考 [Cambridge 所有格](https://dictionary.cambridge.org/grammar/british-grammar/apostrophe)、[go live](https://dictionary.cambridge.org/dictionary/english/go-live)。归档抽查候选为 depend on 和 end up doing，尚未作答。

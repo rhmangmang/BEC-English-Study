@@ -11,22 +11,22 @@
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
 | intangible benefits of | 🟡 | 2026-12-26 | 2026-12-26 | U027–046、057。搭配稳定，另查部分否定与单一主语。 |
 | a lack of / lead sb to do | 🟡 | 2026-12-26 | 2026-12-26 | U030–032 连续修复介词和因果结构，换新主语复测。 |
-| wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，需与 now 一起检查。 |
+| wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，U075 正确使用 wait for + 名词，待复测接人和动作。 |
 | go fully remote / hybrid working | 🟡 | 2026-12-26 | 2026-12-26 | U041 mixed working 待修复，U042–043 两种结构混用后修复。 |
-| My suggestion is to do | 🔴 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，仍待复测不定式。 |
+| My suggestion is to do | 🟡 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，U073–075 连续三题保留不定式 to，待隔场复测。 |
 | assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066 正确用 resources，未直接复测 assign。 |
 | ask sb a question / raise a question | 🟡 | 2026-12-26 | 2026-12-26 | U048–050 向人提问与提出议题。 |
 | 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
 | get more involved / get sb to participate | 🟡 | 2026-12-23 | 2026-12-23 | U062 错用 participated，U063 修复前一结构。 |
-| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-26 | 12-23 U065 提示后用对。12-26 U064 独立用对 collect feedback。 |
+| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-26 | 12-23 U065 提示后用对。12-26 U064 独立用对 collect feedback。U074 搭配正确，需区分用户与客户。 |
 | the more …, the more … | 🟡 | 2026-12-23 | 2026-12-23 | U078 自主尝试，U080–081 修复 efficiently。 |
 | take … fully into account | 🟡 | 2026-12-23 | 2026-12-26 | U073–075 补程度和时间。 12-26 U024 用出 take into account，未单独测试 fully。 |
 | ask about / dissatisfaction with | 🟡 | 2026-12-23 | 2026-12-23 | U085、091 搭配待测，U092 提示后成功。 |
 | find out about / find out why | 🟡 | 2026-12-17 | 2026-12-17 | 遗漏 about 后修复；定位对象用 find。 |
 | coordinate with | 🟢 | 2026-12-17 | 2026-12-26 | 遗漏 with 后 QF/RP 正确；隔场复测。 12-23 U024–026 提示后改协调，U028、041 主动使用。 12-26 U017、033 均主动保留 with，首次学习未满 14 天。 |
 | worry about / my concern is that | 🟡 | 2026-12-17 | 2026-12-23 | what I worry is 遗漏 about。 12-23 U004 worry about 首答正确，其他结构未测。 |
-| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，U061 误用 to，U062 改为 into improving，待隔场验证。 |
+| put effort into doing | 🟡 | 2026-12-17 | 2026-12-26 | put effort to tell 混用。 12-23 U002、050 两次易错，U056 正确，复测 effort 的数。 12-26 U023、025 into it 正确，U028 effort 总量正确，U061 误用 to，U062 改为 into improving，U074 再次用对 into collecting。 |
 | compensate sb for overtime / compensation | 🟡 | 2026-12-17 | 2026-12-23 | make a compensation for the working overtime。 12-23 U003 无提示正确，观察保留。 |
 | alternative of doing / alternative to doing | 🟡 | 2026-12-17 | 2026-12-23 | alternative to take。 12-23 U007 指定搭配后正确，U072 自主使用 alternatives。 |
 | give sb an estimate | 🟡 | 2026-12-17 | 2026-12-23 | estimation 搭配优化，未独立复测。 12-23 U048–049 初估与确定承诺已区分，复测 an estimate。 |
