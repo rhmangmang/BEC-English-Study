@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 84 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
+本日合计 85 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check)、[反馈收集微场景](#u082) 和 [时间与数量纠偏](#u084)。
 
 ## 首场会话概览
 
@@ -741,3 +741,9 @@
 - 学生问：Hear from的意思是什么意思？要怎么理解？
 - hear from someone 表示收到某人的消息。from 后接消息来源，联系可以是邮件、电话或其他消息。对方也可以主动联系，只有在等待答复的情境中才自然译作“收到回复”。a reply 明确指答复。参考 [Cambridge hear from](https://dictionary.cambridge.org/dictionary/english/hear-from) 和 [reply](https://dictionary.cambridge.org/dictionary/english/reply)。
 - 仍待时间和数量纠偏第 2 题。未计为英文作答。
+
+### U085 时间与数量纠偏 2/3
+- 题目：我们昨天才收到另外两位客户的回复。
+- 原答：We didn't hear from the other two customers' replies until yesterday.
+- 反馈：didn't … until yesterday 准确表达“昨天才”。若指已知群体中剩下的两位，the other two customers 合适。hear from 后直接接发消息的人，去掉所有格和 replies。保留 replies 时可用 receive replies from。
+- 参考：We didn't hear from the other two customers until yesterday. 见 [hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)、[until](https://dictionary.cambridge.org/dictionary/english/until)、[the other](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another)。
