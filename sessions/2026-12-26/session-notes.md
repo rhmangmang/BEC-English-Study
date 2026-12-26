@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 76 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
+本日合计 77 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
 
 ## 首场会话概览
 
@@ -683,3 +683,8 @@
 - 原答：Whether we can release on time relies on when we receive customers' replies.
 - 反馈：两个从句语序和主谓一致正确。客户各自回复时 customers' replies 可用。表达一个结果由时间决定时，优先用 depends on。未主动用出归档项，回到 🟡 复测。receive … replies 表意成立，未直接复用 hear from。
 - 参考：Whether we can go live on time depends on when we hear from our customers. 见 [depend](https://dictionary.cambridge.org/dictionary/english/depend)、[rely on](https://dictionary.cambridge.org/dictionary/english/rely-on)、[hear from](https://dictionary.cambridge.org/dictionary/english/hear-from)。
+
+### U077 第 1 项加练
+- 题目：项目能否按时启动取决于何时分配资源。
+- 原答：Whether the project can start depends on when the resources are allocated.
+- 反馈：提示后正确使用 depends on。主语从句、单数谓语和被动语态都正确。漏掉“按时”，在 start 后补 on time，表明评估的是能否赶上计划时间。见 [Cambridge time](https://dictionary.cambridge.org/dictionary/english/time)。
