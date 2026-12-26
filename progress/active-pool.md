@@ -7,7 +7,7 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
-| end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。补充原计划后换题复测。 |
+| end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，待隔场复测。 |
 | depend on + 疑问词从句 | 🟡 | 2026-01-27 | 2026-12-26 | U076 归档抽查用 relies on 表达结果取决于时间，重新激活。U077 提示后用对 depends on，漏 on time。 |
 | hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。U063 换表达，U065 had hopped on a call 正确。U078 用 called the customer，语义可接受。 |
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
@@ -21,7 +21,7 @@
 | 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
 | get more involved / get sb to participate | 🟡 | 2026-12-23 | 2026-12-23 | U062 错用 participated，U063 修复前一结构。 |
-| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-26 | 12-23 U065 提示后用对。12-26 U064 独立用对 collect feedback。U074 搭配正确，需区分用户与客户。 |
+| track participation rates / collect feedback | 🟡 | 2026-12-23 | 2026-12-26 | 12-23 U065 提示后用对。12-26 U064 独立用对 collect feedback。U074 搭配正确，需区分用户与客户。U079 collecting feedback 正确。 |
 | the more …, the more … | 🟡 | 2026-12-23 | 2026-12-23 | U078 自主尝试，U080–081 修复 efficiently。 |
 | take … fully into account | 🟡 | 2026-12-23 | 2026-12-26 | U073–075 补程度和时间。 12-26 U024 用出 take into account，未单独测试 fully。 |
 | ask about / dissatisfaction with | 🟡 | 2026-12-23 | 2026-12-23 | U085、091 搭配待测，U092 提示后成功。 |

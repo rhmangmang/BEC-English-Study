@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 78 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
+本日合计 79 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
 
 ## 首场会话概览
 
@@ -694,3 +694,9 @@
 - 原答：We called the customer at last.
 - 反馈：语法正确。at last 放在句末可表达等了很久后终于打了电话。原题缺少背景，若重点在最终采取的行动，可说 We ended up calling the customer. 也可复用 We ended up hopping on a call with the customer. 本轮未用出 end up doing，重新激活，换明确交代原计划的题复测。
 - 来源：[Cambridge at last](https://dictionary.cambridge.org/grammar/british-grammar/finally-at-last-lastly-or-in-the-end)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)。
+
+### U079 第 2 项加练
+- 题目：本想发问卷，最后却打电话收集反馈。
+- 原答：Instead of giving out the investigation, we ended up collecting feedback via calls.
+- 反馈：ended up collecting 和 collect feedback 正确。investigation 指调查过程，发问卷可用 send out a questionnaire。instead of 表达替代关系，原计划可用 were going to 明说。via calls 可理解，电话场景用 by phone 更简洁。
+- 参考：We were going to send out a questionnaire, but we ended up collecting feedback by phone. 见 [questionnaire](https://dictionary.cambridge.org/dictionary/english/questionnaire)、[investigation](https://dictionary.cambridge.org/dictionary/english/investigation)、[instead of](https://dictionary.cambridge.org/dictionary/english/instead-of)、[phone](https://dictionary.cambridge.org/dictionary/english/phone)。
