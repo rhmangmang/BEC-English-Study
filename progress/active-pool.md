@@ -7,7 +7,7 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
-| end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，U080 回退为 ended up send，U081 换题用对 ended up allocating，待场景复用。 |
+| end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，U080 回退为 ended up send，U081 换题用对 ended up allocating，U082 指定结构下用对 ended up using，待无提示复测。 |
 | depend on + 疑问词从句 | 🟡 | 2026-01-27 | 2026-12-26 | U076 归档抽查用 relies on 表达结果取决于时间，重新激活。U077 提示后用对 depends on，漏 on time。 |
 | hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。U063 换表达，U065 had hopped on a call 正确。U078 用 called the customer，U080 用 make a call，均可接受。 |
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
@@ -73,7 +73,7 @@
 | get on board with | 🟡 | 2026-05-02 | 2026-12-23 | 06-16 修复成功→07-02 boost R4: `got onboard with it very quickly` ✅ 隔 15 天成功复用，升级 🟢 🏆 12-23 U073 on boards，U074 修复，U084、095 双词复用。 |
 | intangible pieces of | 🟡 | 2026-05-02 | — | 选择疑问句平行结构、If not for |
 | leading question | 🟡 | 2026-05-02 | 2026-12-26 | indifferent vs neutral 词义 12-26 U047–057 六类句式与问卷模拟。U048 raise → U049、050 ask sb sth，同场提示后正确，保留观察。 |
-| most likely | 🟡 | 2026-05-02 | 2026-12-26 | 05-08 否定语序通过。续练 U060、065、069 漏用，U071 用形容词但答偏，U072 正确用副词回应交付问题。待隔场复测。 |
+| most likely | 🟡 | 2026-05-02 | 2026-12-26 | 05-08 否定语序通过。续练 U060、065、069 漏用，U071 用形容词但答偏，U072 正确用副词回应交付问题。U082 指定结构下用对，待无提示复测。 |
 | hop on a meeting | 🟢 | 2026-05-02 | — | 5 句式全通关 🏆 |
 | I'd be curious from your perspective | 🔴 | 2026-05-02 | — | 主动使用意识需加强 |
 | plan out | 🟢 | 2026-05-03 | — | 代词位置 plan it out 🏆 |

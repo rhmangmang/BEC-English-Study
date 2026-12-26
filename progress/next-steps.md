@@ -9,7 +9,8 @@
 - [x] 两项归档抽查均已加练。U077、U079 提示后用对，待隔场复测。
 - [x] U080 问卷用词已修复。
 - [x] U081 原计划和实际结果加练通过。
-- [ ] 微场景：昨天问卷系统故障，团队改用电话，仅收齐一半反馈。向 PM 说明实际做法并预测今天能否交报告，使用 end up doing 和 most likely。
+- [x] [U082](../sessions/2026-12-26/session-notes.md#u082) 微场景已用两个目标结构，漏当前进度。
+- [ ] PM 追问：How much feedback have we collected so far, and what does that mean for today’s deadline? 用一两句说明进度与报告交付风险。
 - [ ] 轮换少量[纠偏](../sessions/2026-12-26/session-notes.md#review)。优先测时间/程度、主语，隔场再测建议句型和 put effort into doing，再查过去假设、资源分配和提问目的。
 - [ ] 保留上次未专项复测的 they / them、had run、need / require doing 和旧说明页断点。已抽查两项，见 U076–079。候选库、缺口区原有超限仍待核验。
 

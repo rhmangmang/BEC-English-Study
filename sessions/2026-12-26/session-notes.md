@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 81 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
+本日合计 82 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion)、[归档抽查](#archive-check) 和 [反馈收集微场景](#u082)。
 
 ## 首场会话概览
 
@@ -712,3 +712,12 @@
 - 原答：We wanted to have a meeting first, but we ended up allocating resources directly.
 - 反馈：ended up allocating 修复了 U080 的动词形式，first 也已补出。wanted to 表达意愿，were going to 更明确地交代计划。directly 可理解，若强调省去会议，可说 we ended up skipping the meeting and allocating the resources。
 - 参考：[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[directly](https://dictionary.cambridge.org/dictionary/english/directly)、[future in the past](https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past)。
+
+<a id="u082"></a>
+
+## U082 微场景 · 反馈收集与报告交付
+
+- PM 问：How did the feedback collection go yesterday? Are we still on track to deliver the report today?
+- 原答：Well, we planned to use the questionnaire system to get the feedback. However, we ended up using the phone call because there were some issues with the questionnaire system yesterday, and we most likely will not be able to deliver it on time today.
+- 反馈：ended up using 和 most likely 均到位，昨天的过去时与今天的预测衔接正确。the phone call 像是特指一次通话，表达采访方式可用 interviewing users by phone。it 在对话里可理解，the report 更明确。没有说明目前只收齐一半反馈，下一轮用这个事实解释今天的交付风险。
+- 参考：[phone](https://dictionary.cambridge.org/dictionary/english/phone)、[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[likely](https://dictionary.cambridge.org/dictionary/english/likely)。
