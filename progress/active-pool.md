@@ -7,7 +7,7 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
-| end up doing sth | 🔴 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，U080 回退为 ended up send，需换题复测 -ing。 |
+| end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，U080 回退为 ended up send，U081 换题用对 ended up allocating，待场景复用。 |
 | depend on + 疑问词从句 | 🟡 | 2026-01-27 | 2026-12-26 | U076 归档抽查用 relies on 表达结果取决于时间，重新激活。U077 提示后用对 depends on，漏 on time。 |
 | hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。U063 换表达，U065 had hopped on a call 正确。U078 用 called the customer，U080 用 make a call，均可接受。 |
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |

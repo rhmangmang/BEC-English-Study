@@ -1,6 +1,6 @@
 # 会话笔记 - 2026-12-26
 
-本日合计 80 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
+本日合计 81 条英文作答。前 57 条见下方，另见 [most likely 续练](#most-likely)、[建议句型纠偏](#suggestion) 和 [归档抽查](#archive-check)。
 
 ## 首场会话概览
 
@@ -706,3 +706,9 @@
 - 原答：We wanted to make a call, but we ended up send out a questionnaire.
 - 反馈：make a call 成立，问卷用词已修复。U079 的 ended up collecting 可迁移为 ended up sending out。wanted to 偏重意愿，were going to 更明确地交代原计划。漏 first，just 可以表达跳过电话直接发问卷。
 - 参考：We were going to hop on a call first, but we ended up just sending out a questionnaire. 见 [end up](https://dictionary.cambridge.org/dictionary/english/end-up) 与 [future in the past](https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past)。
+
+### U081 原计划与实际结果加练
+- 题目：本想先开会，最后却直接分配了资源。
+- 原答：We wanted to have a meeting first, but we ended up allocating resources directly.
+- 反馈：ended up allocating 修复了 U080 的动词形式，first 也已补出。wanted to 表达意愿，were going to 更明确地交代计划。directly 可理解，若强调省去会议，可说 we ended up skipping the meeting and allocating the resources。
+- 参考：[end up](https://dictionary.cambridge.org/dictionary/english/end-up)、[directly](https://dictionary.cambridge.org/dictionary/english/directly)、[future in the past](https://dictionary.cambridge.org/grammar/british-grammar/future-in-the-past)。
