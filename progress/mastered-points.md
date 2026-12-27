@@ -440,3 +440,22 @@
 原候选库记录（截至本场前）如下。
 
 > have/get sth done · 🟢 · 2026-04-19 · 2026-05-16 · 🔴 -> 🟢 跨越式修复 🏆
+
+### 2026-12-27 · be worth doing
+
+<!-- review-archive 2026-12-27 6 -->
+| 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
+| :--- | :---: | :--- | :--- | :--- |
+| be worth doing | 🟢 | 2026-06-15 | 2026-12-26 | 11-12 `It isn't worth talking about yesterday's interaction anymore.` 结构及语义正确；维持 🟢。 |
+
+最近三次有确切日期的独立复用见 [2026-11-12 第 33 行](../sessions/2026-11-12/session-notes.md?plain=1#L33) · [2026-11-12 第 64 行](../sessions/2026-11-12/session-notes.md?plain=1#L64) · [2026-12-26 第 256 行](../sessions/2026-12-26/session-notes.md?plain=1#L256)。
+
+### 2026-12-27 · in place
+
+<!-- review-archive 2026-12-27 7 -->
+| 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
+| :--- | :---: | :--- | :--- | :--- |
+| in place | 🟢 | 2026-05-02 | 2026-08-21 | 08-21 在 process / backup plan / security measures 等语境中多次正确复用，维持 🟢 🏆 |
+
+最近三次有确切日期的独立复用见 [2026-08-21 第 383 行](../sessions/2026-08-21/session-notes.md?plain=1#L383) · [2026-08-21 第 419 行](../sessions/2026-08-21/session-notes.md?plain=1#L419) · [2026-08-21 第 445 行](../sessions/2026-08-21/session-notes.md?plain=1#L445)。
+另有 9 月 9–11 日的三次独立正确使用，具体日期未标出，见[第 259 行](../sessions/2026-09-11/session-notes.md?plain=1#L259)、[第 275 行](../sessions/2026-09-11/session-notes.md?plain=1#L275)、[第 404 行](../sessions/2026-09-11/session-notes.md?plain=1#L404)。

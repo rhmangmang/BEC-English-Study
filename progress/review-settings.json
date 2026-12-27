@@ -1,0 +1,19 @@
+{
+  "start": "2026-12-27",
+  "focus_limit": 20,
+  "regular_limit": 60,
+  "daily_limit": 18,
+  "priorities": [
+    "assign resources to tasks",
+    "hear from + person/organization（收到消息／听取意见）",
+    "end up doing sth",
+    "depend on + 疑问词从句",
+    "put effort into doing",
+    "My suggestion is to do",
+    "almost + adjective（几乎达到某状态）"
+  ],
+  "restarted": {},
+  "paused": [
+    "I'd be curious from your perspective"
+  ]
+}

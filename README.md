@@ -13,7 +13,8 @@
 
 | 想查什么 | 去哪里看 |
 | --- | --- |
-| 哪些表达需要主动复用 | [复用候选词组库](progress/active-pool.md) |
+| 今天穿插哪些旧表达，本周复习什么 | [复习计划](progress/review-plan.md) · [刷新与记录方法](progress/review-guide.md) |
+| 词组的历史状态和复用证据 | [复用候选词组库](progress/active-pool.md) · [首次盘点](progress/review-audit.md) |
 | 哪些问题反复出错，哪些还在观察 | [知识缺口与复测记录](progress/knowledge-gaps.md) |
 | 某个表达何时学过，有哪些掌握证据 | [语言点历史归档](progress/mastered-points.md) |
 | 以前的待答题后来练到哪一步 | [历次学习计划](progress/plan-history.md) |

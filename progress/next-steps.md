@@ -6,6 +6,8 @@
 - [ ] 换情境复测 `hear from`、`end up doing`、`depend on`，先不给英文提示。记录是否保留期限、总数、实际数量和回复来源。详见[第二场纠错表](../sessions/2026-12-26/session-notes.md#review-2)。
 - [ ] 技术评审场景先判断能否按时交付，再解释依据、询问投入。分散复测 `assign resources to tasks`、`put effort into doing`、建议句型和过去假设。保留 `had run`、`need / require doing` 和旧说明页断点。
 
+接完未答题后，从[复习计划](review-plan.md)挑合适的旧表达融入本场。保留本页的指定复测和跳过项。
+
 ### 本日已练
 
 - [x] 上次未答题见[U001](../sessions/2026-12-26/session-notes.md#u001)。hop on a call、I'd be curious to、intangible、leading question 均覆盖六类句式、快速回应和加练。两次短场景 U026、057 已反馈，另完成无灵主语专项。

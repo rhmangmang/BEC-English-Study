@@ -1,0 +1,4214 @@
+{
+  "as_of": "2026-12-27",
+  "week": 1,
+  "counts": {
+    "regular": 60,
+    "observation": 167,
+    "focus": 20,
+    "archived": 2
+  },
+  "today": [
+    "assign resources to tasks",
+    "hear from + person/organization（收到消息／听取意见）",
+    "end up doing sth",
+    "depend on + 疑问词从句",
+    "My suggestion is to do",
+    "almost + adjective（几乎达到某状态）",
+    "either（否定句搭配）",
+    "not in time for",
+    "high points",
+    "should have done / should not have done（过去本该／本不该）",
+    "be linked to（与……有关联，不必然表示隶属或所有权）",
+    "both of which / neither of which",
+    "submission / submissions（正式提交的材料、方案或意见，可数）",
+    "their + 单/复数",
+    "not as...as it needs to be",
+    "run the campaigns",
+    "intangible pieces of",
+    "have my calendar all organized"
+  ],
+  "weekly_gaps": [
+    {
+      "category": "信息完整与语义角色",
+      "items": [
+        {
+          "label": "先答能否按时交付，再报进度和风险",
+          "line": 15
+        },
+        {
+          "label": "保留时间、数量、概率和先后顺序",
+          "line": 16
+        },
+        {
+          "label": "问清成本和投入，避免偏到收益",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "category": "搭配与介词",
+      "items": [
+        {
+          "label": "hear from 后接回复者",
+          "line": 17
+        },
+        {
+          "label": "end up doing 和 put effort into doing",
+          "line": 18
+        },
+        {
+          "label": "depend on 后接从句，保留 on time",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "category": "主语与谓语",
+      "items": [
+        {
+          "label": "主格与宾格（they / them）",
+          "line": 20
+        },
+        {
+          "label": "补全主语，避免重复 it",
+          "line": 27
+        },
+        {
+          "label": "主谓一致 (Has/Have)",
+          "line": 52
+        }
+      ]
+    }
+  ],
+  "archive_quiz": [
+    {
+      "term": "`process vs progress` 混淆",
+      "source": "knowledge-gaps.md?plain=1#L273"
+    },
+    {
+      "term": "push back ... to",
+      "source": "mastered-points.md?plain=1#L245"
+    },
+    {
+      "term": "have a draft for sth.",
+      "source": "mastered-points.md?plain=1#L154"
+    }
+  ],
+  "trial": {
+    "start": "2026-12-27",
+    "end": "2027-01-09",
+    "study_days": 0,
+    "terms": 0,
+    "attempts": 0,
+    "results": {}
+  },
+  "items": [
+    {
+      "term": "As..., we'll...",
+      "status": "🟢",
+      "first_learned": "2026-05-10",
+      "last_reviewed": "2026-05-13",
+      "next_review": "2026-05-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-13",
+          "result": "prompted",
+          "source": "../sessions/2026-05-13/session-notes.md?plain=1#L81"
+        }
+      ]
+    },
+    {
+      "term": "I can't see how...",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-06-14",
+      "next_review": "2026-06-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "I suppose + clause / Do you suppose...?（推测/征询判断）",
+      "status": "🟡",
+      "first_learned": "2026-08-26",
+      "last_reviewed": "2026-08-26",
+      "next_review": "2026-08-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "I would suggest + doing（委婉建议做某事）",
+      "status": "🟢",
+      "first_learned": "2026-08-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-09-08",
+          "result": "alternative",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L102"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L583"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L850"
+        }
+      ]
+    },
+    {
+      "term": "I'd be curious from your perspective",
+      "status": "🔴",
+      "first_learned": "2026-05-02",
+      "last_reviewed": null,
+      "next_review": null,
+      "tier": "observation",
+      "paused": true,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "I'd be curious to know",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "I'm assuming",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "I'm here with somebody（会议/直播介绍开场白）",
+      "status": "🟢",
+      "first_learned": "2026-03-30",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "My suggestion is to do",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L871"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L881"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L891"
+        }
+      ]
+    },
+    {
+      "term": "That'd be...",
+      "status": "🟢",
+      "first_learned": "2026-05-13",
+      "last_reviewed": "2026-05-13",
+      "next_review": "2026-05-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-13",
+          "result": "prompted",
+          "source": "../sessions/2026-05-13/session-notes.md?plain=1#L81"
+        }
+      ]
+    },
+    {
+      "term": "What's my budget?",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-18",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "a choice of + 数量 + 名词",
+      "status": "🟡",
+      "first_learned": "2026-06-16",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "a flashing light（闪烁的警示灯）",
+      "status": "🟡",
+      "first_learned": "2026-07-02",
+      "last_reviewed": null,
+      "next_review": "2026-07-05",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "a lack of / lead sb to do",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "a moment of panic（一阵恐慌/瞬间慌神）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L235"
+        },
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L283"
+        }
+      ]
+    },
+    {
+      "term": "a paper + noun",
+      "status": "🟢",
+      "first_learned": "2026-04-30",
+      "last_reviewed": null,
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "a social setting",
+      "status": "🟢",
+      "first_learned": "2026-05-04",
+      "last_reviewed": "2026-05-05",
+      "next_review": "2026-05-06",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-05",
+          "result": "prompted",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L98"
+        }
+      ]
+    },
+    {
+      "term": "a tangled mess of + noun（一团相互纠缠的……）",
+      "status": "🟢",
+      "first_learned": "2026-08-26",
+      "last_reviewed": "2026-09-21",
+      "next_review": "2026-09-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L92"
+        },
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L109"
+        },
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L117"
+        }
+      ]
+    },
+    {
+      "term": "account for",
+      "status": "🟢",
+      "first_learned": "2026-05-22",
+      "last_reviewed": null,
+      "next_review": "2026-05-29",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "advancement(s) in / the advancement of（某领域的进展／某事物的发展）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-08",
+      "next_review": "2026-09-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "aligned with（方向/立场一致）vs similar to（表面相似）",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "all hands on deck",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "all together in person（全员线下聚在一起）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": null,
+      "next_review": "2026-07-12",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "almost + adjective（几乎达到某状态）",
+      "status": "🔴",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-11-13",
+      "next_review": "2026-11-14",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 2,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-11-12",
+          "result": "error",
+          "source": "../sessions/2026-11-12/session-notes.md?plain=1#L73"
+        },
+        {
+          "date": "2026-11-13",
+          "result": "error",
+          "source": "../sessions/2026-11-13/session-notes.md?plain=1#L17"
+        },
+        {
+          "date": "2026-11-13",
+          "result": "prompted",
+          "source": "../sessions/2026-11-13/session-notes.md?plain=1#L37"
+        }
+      ]
+    },
+    {
+      "term": "alternative of doing / alternative to doing",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "any longer 肯定条件句用法 (non-assertive)",
+      "status": "🟢",
+      "first_learned": "2026-05-27",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-09",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "apologies for（固定口语道歉短句）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "appreciate sb doing",
+      "status": "🟢",
+      "first_learned": "2026-05-10",
+      "last_reviewed": "2026-05-13",
+      "next_review": "2026-05-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-13",
+          "result": "prompted",
+          "source": "../sessions/2026-05-13/session-notes.md?plain=1#L81"
+        }
+      ]
+    },
+    {
+      "term": "as + adj 作状语",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-18",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "as somebody who",
+      "status": "🟡",
+      "first_learned": "2026-05-04",
+      "last_reviewed": "2026-05-05",
+      "next_review": "2026-05-08",
+      "tier": "regular",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-05-05",
+          "result": "prompted",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L98"
+        },
+        {
+          "date": "2026-05-05",
+          "result": "correct",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L316"
+        }
+      ]
+    },
+    {
+      "term": "ask about / dissatisfaction with",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "ask sb a question / raise a question",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "assign resources to tasks",
+      "status": "🔴",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L686"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L696"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L871"
+        }
+      ]
+    },
+    {
+      "term": "at my own pace",
+      "status": "🟢",
+      "first_learned": "2026-05-05",
+      "last_reviewed": "2026-05-31",
+      "next_review": "2026-06-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-31",
+          "result": "correct",
+          "source": "../sessions/2026-05-31/session-notes.md?plain=1#L240"
+        }
+      ]
+    },
+    {
+      "term": "back in + 时间（早在……那会儿）",
+      "status": "🟡",
+      "first_learned": "2026-06-27",
+      "last_reviewed": "2026-06-27",
+      "next_review": "2026-06-30",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be about (核心在于)",
+      "status": "🟢",
+      "first_learned": "2026-06-07",
+      "last_reviewed": null,
+      "next_review": "2026-06-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be being + pp（被动进行态）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be in",
+      "status": "🟡",
+      "first_learned": "2026-05-30",
+      "last_reviewed": null,
+      "next_review": "2026-06-02",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be in charge of + doing（负责做某事）",
+      "status": "🟡",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2027-01-06",
+      "tier": "observation",
+      "paused": false,
+      "streak": 3,
+      "error_count": 0,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-11-11",
+          "result": "correct",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L41"
+        },
+        {
+          "date": "2026-11-11",
+          "result": "correct",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L47"
+        },
+        {
+          "date": "2026-12-23",
+          "result": "correct",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L125"
+        }
+      ]
+    },
+    {
+      "term": "be limited to",
+      "status": "🟢",
+      "first_learned": "2026-04-30",
+      "last_reviewed": null,
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be linked to（与……有关联，不必然表示隶属或所有权）",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": null,
+      "next_review": "2026-05-02",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be nailed down",
+      "status": "🟢",
+      "first_learned": "2026-05-01",
+      "last_reviewed": null,
+      "next_review": "2026-05-08",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be of + noun (性质/类别/关联)",
+      "status": "🟢",
+      "first_learned": "2026-06-07",
+      "last_reviewed": null,
+      "next_review": "2026-06-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be past that",
+      "status": "🟢",
+      "first_learned": "2026-05-08",
+      "last_reviewed": null,
+      "next_review": "2026-05-15",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be so used to",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be split into",
+      "status": "🟡",
+      "first_learned": "2026-05-22",
+      "last_reviewed": null,
+      "next_review": "2026-05-25",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "be worth doing",
+      "status": "🟢",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2027-02-24",
+      "tier": "archived",
+      "paused": false,
+      "streak": 6,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-11-12",
+          "result": "correct",
+          "source": "../sessions/2026-11-12/session-notes.md?plain=1#L33"
+        },
+        {
+          "date": "2026-11-12",
+          "result": "correct",
+          "source": "../sessions/2026-11-12/session-notes.md?plain=1#L64"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L256"
+        }
+      ],
+      "archived_on": "2026-12-27"
+    },
+    {
+      "term": "become successful doing（在做某事上取得成功）",
+      "status": "🟡",
+      "first_learned": "2026-03-30",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "blend A with B / blend A into B（把 A 与 B 融合／把 A 融入 B）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-08",
+      "next_review": "2026-09-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "boost（商务义：提升/加强/拉升）",
+      "status": "🟡",
+      "first_learned": "2026-07-02",
+      "last_reviewed": null,
+      "next_review": "2026-07-05",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "both of which / neither of which",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": null,
+      "next_review": "2026-05-02",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "bother to do（费心去做）",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-04",
+          "result": "correct",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L426"
+        }
+      ]
+    },
+    {
+      "term": "bring people on / bring on（招聘/雇用新人）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-07-10",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L666",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "bring up（提出/引出话题）",
+      "status": "🟡",
+      "first_learned": "2026-07-02",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "broader confusion of",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "build A into B",
+      "status": "🟢",
+      "first_learned": "2026-05-08",
+      "last_reviewed": null,
+      "next_review": "2026-05-15",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "call + object + noun complement（称某物为……）",
+      "status": "🟡",
+      "first_learned": "2026-10-21",
+      "last_reviewed": "2026-10-21",
+      "next_review": "2026-10-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "change 不可数抽象 vs changes 可数具体",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "check + 省略 if/that (口语确认动词后)",
+      "status": "🟡",
+      "first_learned": "2026-06-04",
+      "last_reviewed": null,
+      "next_review": "2026-06-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "check into (a hotel)",
+      "status": "🟢",
+      "first_learned": "2026-05-27",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-22",
+      "tier": "observation",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L349"
+        },
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L359"
+        }
+      ]
+    },
+    {
+      "term": "check with + 人 + on + 事",
+      "status": "🟢",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-07-10",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L80"
+        },
+        {
+          "date": "2026-07-04",
+          "result": "correct",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L207"
+        },
+        {
+          "date": "2026-07-09",
+          "result": "alternative",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L435"
+        }
+      ]
+    },
+    {
+      "term": "choose + 数量 + out of + 数量",
+      "status": "🟡",
+      "first_learned": "2026-06-16",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "close off（关掉/完结工单）",
+      "status": "🟢",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L118"
+        }
+      ]
+    },
+    {
+      "term": "cohort（一批人/一届人/一期人）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-08-08",
+      "tier": "observation",
+      "paused": false,
+      "streak": 4,
+      "error_count": 0,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L340"
+        },
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L516"
+        },
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L589"
+        }
+      ]
+    },
+    {
+      "term": "come across as",
+      "status": "🟡",
+      "first_learned": "2026-05-06",
+      "last_reviewed": "2026-08-26",
+      "next_review": "2026-08-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-06-21",
+          "result": "correct",
+          "source": "../sessions/2026-06-21/session-notes.md?plain=1#L723"
+        },
+        {
+          "date": "2026-06-27",
+          "result": "error",
+          "source": "../sessions/2026-06-27/session-notes.md?plain=1#L294"
+        },
+        {
+          "date": "2026-08-26",
+          "result": "alternative",
+          "source": "../sessions/2026-08-26/session-notes.md?plain=1#L153"
+        }
+      ]
+    },
+    {
+      "term": "communicate 职场义（同步/告知）",
+      "status": "🟡",
+      "first_learned": "2026-06-27",
+      "last_reviewed": "2026-06-27",
+      "next_review": "2026-06-30",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "compensate sb for overtime / compensation",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "conference vs meeting（区分日常会/正式大会）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "consume (knowledge/info)",
+      "status": "🟢",
+      "first_learned": "2026-05-06",
+      "last_reviewed": null,
+      "next_review": "2026-05-13",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "contract/partnership/agreement with [partner]",
+      "status": "🟢",
+      "first_learned": "2026-05-28",
+      "last_reviewed": null,
+      "next_review": "2026-06-04",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "convene（正式召开/召集）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "coordinate with",
+      "status": "🟢",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2027-01-25",
+      "tier": "observation",
+      "paused": false,
+      "streak": 4,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-12-23",
+          "result": "correct",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L254"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L200"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L356"
+        }
+      ]
+    },
+    {
+      "term": "core + noun（核心目标／任务／要求）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-21",
+      "next_review": "2026-09-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "declare a conflict of interest",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": "2026-10-27",
+      "next_review": "2026-10-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-10-27",
+          "result": "error",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L613"
+        },
+        {
+          "date": "2026-10-27",
+          "result": "prompted",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L625"
+        }
+      ]
+    },
+    {
+      "term": "delegator vs delegate vs delegatee",
+      "status": "🟡",
+      "first_learned": "2026-05-31",
+      "last_reviewed": null,
+      "next_review": "2026-06-03",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "deliberation / deliberations（慎重考虑／审议活动）",
+      "status": "🟡",
+      "first_learned": null,
+      "last_reviewed": null,
+      "next_review": "2026-12-27",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "depend on + 疑问词从句",
+      "status": "🟡",
+      "first_learned": "2026-01-27",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L912"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L923"
+        }
+      ]
+    },
+    {
+      "term": "deserve + noun（值得／理应配有……）",
+      "status": "🟡",
+      "first_learned": "2026-10-21",
+      "last_reviewed": "2026-10-30",
+      "next_review": "2026-10-31",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 5,
+      "recent": [
+        {
+          "date": "2026-10-26",
+          "result": "prompted",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L557"
+        },
+        {
+          "date": "2026-10-29",
+          "result": "correct",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L868"
+        },
+        {
+          "date": "2026-10-30",
+          "result": "prompted",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L880"
+        }
+      ]
+    },
+    {
+      "term": "development stream",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "do a check-in（会议签到/同步状态）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "do the schedules (do 表\"制定/安排\"义)",
+      "status": "🟡",
+      "first_learned": "2026-05-31",
+      "last_reviewed": null,
+      "next_review": "2026-06-03",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "drive engagement",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "effortless / make it effortless for sb to do（毫不费力／让某人做某事不费力）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-21",
+      "next_review": "2026-09-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "either（否定句搭配）",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-16",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-15",
+          "result": "error",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L275"
+        }
+      ]
+    },
+    {
+      "term": "end up doing sth",
+      "status": "🟡",
+      "first_learned": "2026-01-27",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 5,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "error",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L958"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L970"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L991"
+        }
+      ]
+    },
+    {
+      "term": "enhance（提品质/优化）",
+      "status": "🟡",
+      "first_learned": "2026-07-02",
+      "last_reviewed": null,
+      "next_review": "2026-07-05",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "enough (adj + enough)",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L62"
+        }
+      ]
+    },
+    {
+      "term": "entail",
+      "status": "🟡",
+      "first_learned": "2026-04-28",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "enter / enter into（地点、阶段与协议、讨论搭配）",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": "2026-09-24",
+      "next_review": "2026-09-25",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-09-24",
+          "result": "correct",
+          "source": "../sessions/2026-09-24/session-notes.md?plain=1#L360",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "enter information into a system / enter a name in a box（录入／填写信息）",
+      "status": "🟡",
+      "first_learned": null,
+      "last_reviewed": null,
+      "next_review": "2026-12-27",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "ever (Do you ever...? 偶尔／有时)",
+      "status": "🟡",
+      "first_learned": "2026-05-13",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "find out about / find out why",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-17",
+      "next_review": "2026-12-20",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "fit in / fit in with / fit sth in（融入／相符／安排进日程）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-08",
+      "next_review": "2026-09-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "fly sb out（安排某人坐飞机过来）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-07-12",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L559"
+        }
+      ]
+    },
+    {
+      "term": "frantically（慌乱地/焦急地）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": null,
+      "next_review": "2026-07-12",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "future opportunities / areas of growth",
+      "status": "🟢",
+      "first_learned": "2026-05-22",
+      "last_reviewed": null,
+      "next_review": "2026-05-29",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "get down vs go down（短语语义辨析）",
+      "status": "🟡",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-06-23",
+      "next_review": "2026-06-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "get hold of",
+      "status": "🟢",
+      "first_learned": "2026-05-30",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-22",
+      "tier": "observation",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-06-15",
+          "result": "alternative",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L224"
+        },
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L275"
+        },
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L364"
+        }
+      ]
+    },
+    {
+      "term": "get more involved / get sb to participate",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "get on board with",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "get onboarded（被引导完成入职/入驻/上手流程）",
+      "status": "🟡",
+      "first_learned": "2026-03-30",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-07-12",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 3,
+      "review_count": 7,
+      "recent": [
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L528"
+        },
+        {
+          "date": "2026-07-09",
+          "result": "error",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L608"
+        },
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L645"
+        }
+      ]
+    },
+    {
+      "term": "get sb doing",
+      "status": "🟡",
+      "first_learned": "2026-04-30",
+      "last_reviewed": "2026-06-06",
+      "next_review": "2026-06-09",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "get sb up to speed",
+      "status": "🟢",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L104"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L114"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L170"
+        }
+      ]
+    },
+    {
+      "term": "give an overview of",
+      "status": "🟢",
+      "first_learned": "2026-05-22",
+      "last_reviewed": null,
+      "next_review": "2026-05-29",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "give sb an estimate",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "give sb the option to do",
+      "status": "🟡",
+      "first_learned": "2026-06-16",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "give sb time to do sth（给某人时间做某事）",
+      "status": "🟡",
+      "first_learned": "2026-08-26",
+      "last_reviewed": "2026-09-08",
+      "next_review": "2026-09-15",
+      "tier": "observation",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L108"
+        },
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L124"
+        }
+      ]
+    },
+    {
+      "term": "go back to",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go down the list（逐条过清单）",
+      "status": "🟡",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-06-23",
+      "next_review": "2026-06-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go fully remote / hybrid working",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go in and speak their language",
+      "status": "🟡",
+      "first_learned": "2026-05-06",
+      "last_reviewed": null,
+      "next_review": "2026-05-09",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go into work",
+      "status": "🟢",
+      "first_learned": "2026-05-13",
+      "last_reviewed": "2026-05-16",
+      "next_review": "2026-05-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go out（商务义）",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-18",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "go remote（转为远程办公/线上模式）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "error",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L442"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L452"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L460"
+        }
+      ]
+    },
+    {
+      "term": "go with",
+      "status": "🟢",
+      "first_learned": "2026-05-01",
+      "last_reviewed": "2026-10-26",
+      "next_review": "2026-11-09",
+      "tier": "observation",
+      "paused": false,
+      "streak": 3,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-06-16",
+          "result": "correct",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L50"
+        },
+        {
+          "date": "2026-06-16",
+          "result": "correct",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L132"
+        },
+        {
+          "date": "2026-10-26",
+          "result": "correct",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L449"
+        }
+      ]
+    },
+    {
+      "term": "good for",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-04",
+          "result": "correct",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L398"
+        }
+      ]
+    },
+    {
+      "term": "ground rule",
+      "status": "🟢",
+      "first_learned": "2026-05-08",
+      "last_reviewed": "2026-05-08",
+      "next_review": "2026-05-15",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "have + 时间 + off",
+      "status": "🟢",
+      "first_learned": "2026-05-13",
+      "last_reviewed": null,
+      "next_review": "2026-05-20",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "have + 时间 + to do",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "have context with/on sth",
+      "status": "🟢",
+      "first_learned": "2026-05-09",
+      "last_reviewed": "2026-05-10",
+      "next_review": "2026-05-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "have my calendar all organized",
+      "status": "🟡",
+      "first_learned": "2026-05-03",
+      "last_reviewed": null,
+      "next_review": "2026-05-06",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "have no problem doing",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-12-23",
+          "result": "alternative",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L173"
+        },
+        {
+          "date": "2026-12-23",
+          "result": "prompted",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L177"
+        },
+        {
+          "date": "2026-12-23",
+          "result": "prompted",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L181"
+        }
+      ]
+    },
+    {
+      "term": "have something lined up",
+      "status": "🟢",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-08-26",
+      "next_review": "2026-09-02",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "head up（负责/主管/领导）",
+      "status": "🟡",
+      "first_learned": "2026-03-30",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "hear a submission（听取正式提出供审议的意见／主张）",
+      "status": "🟡",
+      "first_learned": null,
+      "last_reviewed": "2026-11-08",
+      "next_review": "2026-11-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "hear from + person/organization（收到消息／听取意见）",
+      "status": "🟡",
+      "first_learned": "2026-10-21",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L1066"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L1077"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L1087"
+        }
+      ]
+    },
+    {
+      "term": "high points",
+      "status": "🟡",
+      "first_learned": "2026-05-05",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-21",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-20",
+          "result": "error",
+          "source": "../sessions/2026-06-20/session-notes.md?plain=1#L104"
+        }
+      ]
+    },
+    {
+      "term": "high-level questions",
+      "status": "🟢",
+      "first_learned": "2026-05-06",
+      "last_reviewed": null,
+      "next_review": "2026-05-13",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "hop on a call",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "hop on a meeting",
+      "status": "🟢",
+      "first_learned": "2026-05-02",
+      "last_reviewed": null,
+      "next_review": "2026-05-09",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "hopefully（句首副词：乐观但不确定）",
+      "status": "🟡",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-06-23",
+      "next_review": "2026-06-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "if I can remember",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "if I may（正式请求许可／礼貌插话；谓语可按语境省略）",
+      "status": "🟡",
+      "first_learned": "2026-10-26",
+      "last_reviewed": "2026-11-08",
+      "next_review": "2026-11-11",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "if you wish",
+      "status": "🟡",
+      "first_learned": "2026-06-16",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "in a corporate role（任职于企业岗位）",
+      "status": "🟡",
+      "first_learned": "2026-09-08",
+      "last_reviewed": "2026-09-21",
+      "next_review": "2026-09-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "in a nutshell / the nutshell is",
+      "status": "🟢",
+      "first_learned": "2026-05-01",
+      "last_reviewed": null,
+      "next_review": "2026-05-08",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "in a way（从某种角度看）",
+      "status": "🟢",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "in place",
+      "status": "🟢",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2027-01-10",
+      "tier": "archived",
+      "paused": false,
+      "streak": 7,
+      "error_count": 0,
+      "review_count": 7,
+      "recent": [
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L383"
+        },
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L419"
+        },
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L445"
+        }
+      ],
+      "archived_on": "2026-12-27"
+    },
+    {
+      "term": "in the field（在现场/外勤/一线）",
+      "status": "🟢",
+      "first_learned": "2026-07-02",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-07-04",
+          "result": "correct",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L236"
+        },
+        {
+          "date": "2026-07-04",
+          "result": "error",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L284"
+        },
+        {
+          "date": "2026-07-04",
+          "result": "prompted",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L295"
+        }
+      ]
+    },
+    {
+      "term": "initially（最初/一开始）",
+      "status": "🟡",
+      "first_learned": "2026-06-27",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "intangible benefits of",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "intangible pieces of",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": null,
+      "next_review": "2026-05-05",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "invite sb over",
+      "status": "🟢",
+      "first_learned": "2026-05-13",
+      "last_reviewed": null,
+      "next_review": "2026-05-20",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "issue-type issue",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "it is 口语插入 wh- 从句",
+      "status": "🟡",
+      "first_learned": "2026-06-06",
+      "last_reviewed": null,
+      "next_review": "2026-06-09",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "kind of thing",
+      "status": "🟢",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-08-26",
+      "next_review": "2026-09-02",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L83"
+        }
+      ]
+    },
+    {
+      "term": "leading question",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "let alone + 原形",
+      "status": "🟢",
+      "first_learned": "2026-05-06",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-16",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L295"
+        },
+        {
+          "date": "2026-06-15",
+          "result": "prompted",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L300"
+        }
+      ]
+    },
+    {
+      "term": "localize + content/materials（使内容/物料本地化）",
+      "status": "🟢",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "make it into（赶进/进入某版本/状态）",
+      "status": "🟢",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L114"
+        }
+      ]
+    },
+    {
+      "term": "make lunch",
+      "status": "🟡",
+      "first_learned": "2026-05-04",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "make notes / take notes",
+      "status": "🟡",
+      "first_learned": "2026-06-16",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-04",
+          "result": "correct",
+          "source": "../sessions/2026-07-04/session-notes.md?plain=1#L218"
+        }
+      ]
+    },
+    {
+      "term": "marketing material / materials（营销材料/物料）",
+      "status": "🟡",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "material（话题素材义）",
+      "status": "🟢",
+      "first_learned": "2026-04-30",
+      "last_reviewed": null,
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "meet with sb",
+      "status": "🟢",
+      "first_learned": "2026-05-06",
+      "last_reviewed": null,
+      "next_review": "2026-05-13",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "most likely",
+      "status": "🟡",
+      "first_learned": "2026-05-02",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "must go (must 表紧迫口语)",
+      "status": "🟢",
+      "first_learned": "2026-05-31",
+      "last_reviewed": null,
+      "next_review": "2026-06-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "naturally vs in nature",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "need to like (前提条件结构)",
+      "status": "🟡",
+      "first_learned": "2026-05-24",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "need/want/require + doing (主动表被动)",
+      "status": "🟡",
+      "first_learned": "2026-06-06",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-30",
+          "result": "correct",
+          "source": "../sessions/2026-06-30/session-notes.md?plain=1#L42"
+        }
+      ]
+    },
+    {
+      "term": "next week vs the next week (时间参照点)",
+      "status": "🟢",
+      "first_learned": "2026-05-31",
+      "last_reviewed": "2026-07-09",
+      "next_review": "2026-07-10",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 8,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L114",
+          "partial": true
+        },
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L138",
+          "partial": true
+        },
+        {
+          "date": "2026-07-09",
+          "result": "correct",
+          "source": "../sessions/2026-07-09/session-notes.md?plain=1#L558",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "next year's + noun",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-16",
+          "result": "correct",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L180"
+        }
+      ]
+    },
+    {
+      "term": "noise（讨论/反馈义）",
+      "status": "🟢",
+      "first_learned": "2026-05-01",
+      "last_reviewed": null,
+      "next_review": "2026-05-08",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "not as...as it needs to be",
+      "status": "🟡",
+      "first_learned": "2026-05-01",
+      "last_reviewed": null,
+      "next_review": "2026-05-04",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "not in time for",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-17",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 3,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-06-16",
+          "result": "error",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L120"
+        },
+        {
+          "date": "2026-06-16",
+          "result": "error",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L213"
+        },
+        {
+          "date": "2026-06-16",
+          "result": "error",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L236"
+        }
+      ]
+    },
+    {
+      "term": "not really like（不算是/算不上）",
+      "status": "🟡",
+      "first_learned": "2026-06-27",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-30",
+          "result": "correct",
+          "source": "../sessions/2026-06-30/session-notes.md?plain=1#L43"
+        }
+      ]
+    },
+    {
+      "term": "not...until 省略",
+      "status": "🟡",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-06-15",
+      "next_review": "2026-06-18",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "office space",
+      "status": "🟢",
+      "first_learned": "2026-05-13",
+      "last_reviewed": null,
+      "next_review": "2026-05-20",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "opinions on",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-06-14",
+      "next_review": "2026-06-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "or anything (诸如此类/或其他什么)",
+      "status": "🟡",
+      "first_learned": "2026-06-07",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-20",
+          "result": "correct",
+          "source": "../sessions/2026-06-20/session-notes.md?plain=1#L159"
+        }
+      ]
+    },
+    {
+      "term": "or whatever",
+      "status": "🟡",
+      "first_learned": "2026-05-04",
+      "last_reviewed": null,
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "out of place",
+      "status": "🟡",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-06-16",
+      "next_review": "2026-06-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-06-16",
+          "result": "correct",
+          "source": "../sessions/2026-06-16/session-notes.md?plain=1#L70"
+        }
+      ]
+    },
+    {
+      "term": "part of / the part of（组成关系／特定部分）",
+      "status": "🟡",
+      "first_learned": "2026-10-30",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 5,
+      "recent": [
+        {
+          "date": "2026-12-23",
+          "result": "correct",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L360",
+          "partial": true
+        },
+        {
+          "date": "2026-12-23",
+          "result": "error",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L410"
+        },
+        {
+          "date": "2026-12-23",
+          "result": "prompted",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L414"
+        }
+      ]
+    },
+    {
+      "term": "per se",
+      "status": "🟢",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-06-21",
+          "result": "correct",
+          "source": "../sessions/2026-06-21/session-notes.md?plain=1#L171"
+        },
+        {
+          "date": "2026-06-21",
+          "result": "prompted",
+          "source": "../sessions/2026-06-21/session-notes.md?plain=1#L180"
+        },
+        {
+          "date": "2026-06-21",
+          "result": "correct",
+          "source": "../sessions/2026-06-21/session-notes.md?plain=1#L212"
+        }
+      ]
+    },
+    {
+      "term": "percentage graph",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "personally",
+      "status": "🟢",
+      "first_learned": "2026-04-30",
+      "last_reviewed": null,
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "phase out / run in parallel",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "pick your brain（请教/取经/向有经验的人讨教）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": null,
+      "next_review": "2026-07-12",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "plan out",
+      "status": "🟢",
+      "first_learned": "2026-05-03",
+      "last_reviewed": null,
+      "next_review": "2026-05-10",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "plan submission",
+      "status": "🟡",
+      "first_learned": "2026-11-04",
+      "last_reviewed": "2026-11-11",
+      "next_review": "2026-11-14",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-11-11",
+          "result": "correct",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L23"
+        }
+      ]
+    },
+    {
+      "term": "planned downtime",
+      "status": "🟡",
+      "first_learned": "2026-05-04",
+      "last_reviewed": "2026-05-05",
+      "next_review": "2026-05-06",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-05",
+          "result": "prompted",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L182"
+        }
+      ]
+    },
+    {
+      "term": "priority 可数/不可数",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-08-26",
+          "result": "correct",
+          "source": "../sessions/2026-08-26/session-notes.md?plain=1#L189",
+          "partial": true
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L266",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "process behind that",
+      "status": "🟡",
+      "first_learned": "2026-05-05",
+      "last_reviewed": "2026-05-05",
+      "next_review": "2026-05-06",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-05",
+          "result": "prompted",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L98"
+        }
+      ]
+    },
+    {
+      "term": "push back on（反对/抵制）+ push through（强行推动）",
+      "status": "🟢",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L41",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "put effort into doing",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 1,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "error",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L707"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L718"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L881"
+        }
+      ]
+    },
+    {
+      "term": "quote unquote",
+      "status": "🟢",
+      "first_learned": "2026-05-10",
+      "last_reviewed": "2026-05-16",
+      "next_review": "2026-05-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-13",
+          "result": "prompted",
+          "source": "../sessions/2026-05-13/session-notes.md?plain=1#L81"
+        }
+      ]
+    },
+    {
+      "term": "raise an issue（提出问题供讨论）",
+      "status": "🟡",
+      "first_learned": "2026-09-23",
+      "last_reviewed": "2026-12-17",
+      "next_review": "2026-12-20",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "recap（简要回顾/总结要点）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "rely on sb to do sth",
+      "status": "🟢",
+      "first_learned": "2026-04-28",
+      "last_reviewed": "2026-12-17",
+      "next_review": "2026-12-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-11-04",
+          "result": "correct",
+          "source": "../sessions/2026-11-04/session-notes.md?plain=1#L31"
+        }
+      ]
+    },
+    {
+      "term": "run cohorts（带新人入职批次）",
+      "status": "🟡",
+      "first_learned": "2026-07-09",
+      "last_reviewed": null,
+      "next_review": "2026-07-12",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "run into (issues/problems)",
+      "status": "🟢",
+      "first_learned": "2026-04-27",
+      "last_reviewed": "2026-12-17",
+      "next_review": "2026-12-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 8,
+      "recent": [
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L487"
+        },
+        {
+          "date": "2026-09-24",
+          "result": "correct",
+          "source": "../sessions/2026-09-24/session-notes.md?plain=1#L332"
+        },
+        {
+          "date": "2026-09-24",
+          "result": "prompted",
+          "source": "../sessions/2026-09-24/session-notes.md?plain=1#L360"
+        }
+      ]
+    },
+    {
+      "term": "run the campaigns",
+      "status": "🟡",
+      "first_learned": "2026-05-01",
+      "last_reviewed": null,
+      "next_review": "2026-05-04",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "set up 被动口语缩略 (be setting up = be being done)",
+      "status": "🟡",
+      "first_learned": "2026-05-27",
+      "last_reviewed": null,
+      "next_review": "2026-05-30",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "share the workload",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "should be doing（进行态：抱怨/推断/未来预期）",
+      "status": "🟡",
+      "first_learned": "2026-06-23",
+      "last_reviewed": "2026-06-23",
+      "next_review": "2026-06-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "should have done / should not have done（过去本该／本不该）",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": "2026-06-27",
+      "next_review": "2026-06-28",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 1,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-06-15",
+          "result": "correct",
+          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L175",
+          "partial": true
+        },
+        {
+          "date": "2026-06-27",
+          "result": "correct",
+          "source": "../sessions/2026-06-27/session-notes.md?plain=1#L77",
+          "partial": true
+        },
+        {
+          "date": "2026-06-27",
+          "result": "error",
+          "source": "../sessions/2026-06-27/session-notes.md?plain=1#L270"
+        }
+      ]
+    },
+    {
+      "term": "show + 宾语 + 现在分词",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-06-14",
+      "next_review": "2026-06-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "sit around",
+      "status": "🟢",
+      "first_learned": "2026-06-15",
+      "last_reviewed": "2026-09-08",
+      "next_review": "2026-10-08",
+      "tier": "observation",
+      "paused": false,
+      "streak": 4,
+      "error_count": 0,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L96"
+        },
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L101"
+        },
+        {
+          "date": "2026-09-08",
+          "result": "correct",
+          "source": "../sessions/2026-09-08/session-notes.md?plain=1#L115"
+        }
+      ]
+    },
+    {
+      "term": "so to speak",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "speak their language",
+      "status": "🟡",
+      "first_learned": "2026-05-05",
+      "last_reviewed": "2026-05-08",
+      "next_review": "2026-05-11",
+      "tier": "regular",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-08",
+          "result": "correct",
+          "source": "../sessions/2026-05-08/session-notes.md?plain=1#L23"
+        }
+      ]
+    },
+    {
+      "term": "specifically",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "stage/step in + doing",
+      "status": "🟡",
+      "first_learned": "2026-06-06",
+      "last_reviewed": null,
+      "next_review": "2026-06-09",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "stand in the corner",
+      "status": "🟡",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-05-04",
+      "next_review": "2026-05-11",
+      "tier": "regular",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-05-04",
+          "result": "correct",
+          "source": "../sessions/2026-05-04/session-notes.md?plain=1#L68"
+        },
+        {
+          "date": "2026-05-04",
+          "result": "correct",
+          "source": "../sessions/2026-05-04/session-notes.md?plain=1#L388"
+        }
+      ]
+    },
+    {
+      "term": "start school",
+      "status": "🟡",
+      "first_learned": "2026-05-16",
+      "last_reviewed": "2026-05-16",
+      "next_review": "2026-05-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "step in",
+      "status": "🟡",
+      "first_learned": "2026-04-25",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "streamline（精简/去冗余）vs optimize（广泛优化）",
+      "status": "🟢",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-22",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L57",
+          "partial": true
+        },
+        {
+          "date": "2026-08-21",
+          "result": "correct",
+          "source": "../sessions/2026-08-21/session-notes.md?plain=1#L289",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "strike up a conversation",
+      "status": "🟡",
+      "first_learned": "2026-03-07",
+      "last_reviewed": "2026-05-04",
+      "next_review": "2026-05-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-04",
+          "result": "correct",
+          "source": "../sessions/2026-05-04/session-notes.md?plain=1#L380"
+        }
+      ]
+    },
+    {
+      "term": "stuff（口语泛指\"东西/工作内容\"）",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "submission / submissions（正式提交的材料、方案或意见，可数）",
+      "status": "🟡",
+      "first_learned": "2026-04-29",
+      "last_reviewed": null,
+      "next_review": "2026-05-02",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "support + doing（支持做某事）",
+      "status": "🟡",
+      "first_learned": "2026-09-20",
+      "last_reviewed": "2026-11-11",
+      "next_review": "2026-11-14",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 1,
+      "review_count": 3,
+      "recent": [
+        {
+          "date": "2026-11-11",
+          "result": "error",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L31"
+        },
+        {
+          "date": "2026-11-11",
+          "result": "prompted",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L35"
+        },
+        {
+          "date": "2026-11-11",
+          "result": "correct",
+          "source": "../sessions/2026-11-11/session-notes.md?plain=1#L59"
+        }
+      ]
+    },
+    {
+      "term": "take + [vehicle] + straight + to + [place]",
+      "status": "🟢",
+      "first_learned": "2026-05-24",
+      "last_reviewed": null,
+      "next_review": "2026-05-31",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "take part in",
+      "status": "🟡",
+      "first_learned": "2026-05-16",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 2,
+      "error_count": 0,
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-06-30",
+          "result": "correct",
+          "source": "../sessions/2026-06-30/session-notes.md?plain=1#L73"
+        },
+        {
+          "date": "2026-06-30",
+          "result": "correct",
+          "source": "../sessions/2026-06-30/session-notes.md?plain=1#L76"
+        }
+      ]
+    },
+    {
+      "term": "take … fully into account",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "talk shop",
+      "status": "🟢",
+      "first_learned": "2026-05-08",
+      "last_reviewed": null,
+      "next_review": "2026-05-15",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "technical glitch（小技术故障/小毛病）",
+      "status": "🟡",
+      "first_learned": "2026-06-30",
+      "last_reviewed": "2026-06-30",
+      "next_review": "2026-07-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "technical services（复数表部门）",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "the issue of / issues with + noun（议题／具体问题）",
+      "status": "🟡",
+      "first_learned": "2026-09-21",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 4,
+      "recent": [
+        {
+          "date": "2026-10-30",
+          "result": "correct",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L664",
+          "partial": true
+        },
+        {
+          "date": "2026-10-30",
+          "result": "prompted",
+          "source": "../sessions/2026-11-02/session-notes.md?plain=1#L880"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L991",
+          "partial": true
+        }
+      ]
+    },
+    {
+      "term": "the more …, the more …",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "the same as（简洁比较结构）",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-07-02",
+      "next_review": "2026-07-05",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-07-02",
+          "result": "correct",
+          "source": "../sessions/2026-07-02/session-notes.md?plain=1#L60"
+        }
+      ]
+    },
+    {
+      "term": "the same thing happens with",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "the sort of (泛化任意名词)",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-06-14",
+      "next_review": "2026-06-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "the sort of thing (这类东西)",
+      "status": "🟡",
+      "first_learned": "2026-06-07",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "the superset of",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "their + 单/复数",
+      "status": "🟡",
+      "first_learned": "2026-04-30",
+      "last_reviewed": null,
+      "next_review": "2026-05-03",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "there may not be any way to do（可能没有办法做）",
+      "status": "🟡",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "throughout",
+      "status": "🟢",
+      "first_learned": "2026-05-10",
+      "last_reviewed": "2026-05-13",
+      "next_review": "2026-05-14",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-13",
+          "result": "prompted",
+          "source": "../sessions/2026-05-13/session-notes.md?plain=1#L81"
+        }
+      ]
+    },
+    {
+      "term": "time off in lieu / compensatory time off",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-17",
+      "next_review": "2026-12-20",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "track participation rates / collect feedback",
+      "status": "🟡",
+      "first_learned": "2026-12-23",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "treat A as B",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "tricky（棘手的/需要仔细处理的）",
+      "status": "🟢",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "typically vs generally",
+      "status": "🟡",
+      "first_learned": "2026-06-21",
+      "last_reviewed": "2026-06-21",
+      "next_review": "2026-06-24",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "ultimately",
+      "status": "🟢",
+      "first_learned": "2026-05-03",
+      "last_reviewed": "2026-05-16",
+      "next_review": "2026-05-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "up to date",
+      "status": "🟡",
+      "first_learned": "2026-06-14",
+      "last_reviewed": "2026-07-04",
+      "next_review": "2026-07-07",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "wait for sb to do / wait until",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "walk a fine line between A and B（在两者间谨慎平衡）",
+      "status": "🟢",
+      "first_learned": "2026-08-21",
+      "last_reviewed": "2026-08-21",
+      "next_review": "2026-08-28",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "walk around the block",
+      "status": "🟢",
+      "first_learned": "2026-05-04",
+      "last_reviewed": "2026-05-05",
+      "next_review": "2026-05-06",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-05-05",
+          "result": "prompted",
+          "source": "../sessions/2026-05-05/session-notes.md?plain=1#L182"
+        }
+      ]
+    },
+    {
+      "term": "what would be (委婉归类)",
+      "status": "🟢",
+      "first_learned": "2026-05-09",
+      "last_reviewed": "2026-05-10",
+      "next_review": "2026-05-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "whenever this lifts",
+      "status": "🟢",
+      "first_learned": "2026-05-10",
+      "last_reviewed": null,
+      "next_review": "2026-05-17",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "will do",
+      "status": "🟢",
+      "first_learned": "2026-05-30",
+      "last_reviewed": null,
+      "next_review": "2026-06-06",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "with (containing/including) 包含/附带义",
+      "status": "🟡",
+      "first_learned": "2026-06-04",
+      "last_reviewed": null,
+      "next_review": "2026-06-07",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "with + doing",
+      "status": "🟡",
+      "first_learned": "2026-05-16",
+      "last_reviewed": "2026-05-16",
+      "next_review": "2026-05-19",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "with how well it went",
+      "status": "🟢",
+      "first_learned": "2026-05-09",
+      "last_reviewed": "2026-05-10",
+      "next_review": "2026-05-17",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "with 依托载体结构 (persuade with / market with)",
+      "status": "🟡",
+      "first_learned": "2026-05-24",
+      "last_reviewed": null,
+      "next_review": "2026-05-27",
+      "tier": "regular",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "without compromising quality",
+      "status": "🟢",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-12-23",
+          "result": "correct",
+          "source": "../sessions/2026-12-23/session-notes.md?plain=1#L168"
+        }
+      ]
+    },
+    {
+      "term": "work with / align with the business",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "worry about / my concern is that",
+      "status": "🟡",
+      "first_learned": "2026-12-17",
+      "last_reviewed": "2026-12-23",
+      "next_review": "2026-12-26",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "would 假设/委婉语气",
+      "status": "🟢",
+      "first_learned": "2026-06-06",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-27",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 6,
+      "recent": [
+        {
+          "date": "2026-12-26",
+          "result": "correct",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L583"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "alternative",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L748"
+        },
+        {
+          "date": "2026-12-26",
+          "result": "prompted",
+          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L759"
+        }
+      ]
+    },
+    {
+      "term": "无灵主语 + require / enable / indicate",
+      "status": "🟡",
+      "first_learned": "2026-12-26",
+      "last_reviewed": "2026-12-26",
+      "next_review": "2026-12-29",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    },
+    {
+      "term": "进行时表常态化工作流程",
+      "status": "🟡",
+      "first_learned": "2026-06-20",
+      "last_reviewed": "2026-06-20",
+      "next_review": "2026-06-23",
+      "tier": "observation",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
+    }
+  ]
+}
