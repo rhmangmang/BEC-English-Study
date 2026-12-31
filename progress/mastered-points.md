@@ -459,3 +459,10 @@
 
 最近三次有确切日期的独立复用见 [2026-08-21 第 383 行](../sessions/2026-08-21/session-notes.md?plain=1#L383) · [2026-08-21 第 419 行](../sessions/2026-08-21/session-notes.md?plain=1#L419) · [2026-08-21 第 445 行](../sessions/2026-08-21/session-notes.md?plain=1#L445)。
 另有 9 月 9–11 日的三次独立正确使用，具体日期未标出，见[第 259 行](../sessions/2026-09-11/session-notes.md?plain=1#L259)、[第 275 行](../sessions/2026-09-11/session-notes.md?plain=1#L275)、[第 404 行](../sessions/2026-09-11/session-notes.md?plain=1#L404)。
+
+## 2026-12-27 至 12-31 · 归档抽查与复用
+
+- **push back ... to**　[U003](../sessions/2026-12-31/session-notes.md#u003) 用 `postponed the meeting to next week` 准确说明改期。原归档搭配尚未直接用出，回到 🟡 观察，保留 03-19 的原记录。
+- **have a draft for sth.**　[U030–031](../sessions/2026-12-31/session-notes.md#u030) 多加 `'ve` 后修复。[U053](../sessions/2026-12-31/session-notes.md#u053) 换合同语境，正确使用 `We already have two drafts for ...`。复测时仍要看审核和批准的区别。回到 🟡 观察，保留 02-21 原记录。
+- **process 与 progress**　[U015](../sessions/2026-12-31/session-notes.md#u015) 和 [U048](../sessions/2026-12-31/session-notes.md#u048) 用 `progress` 表达进展，[U018](../sessions/2026-12-31/session-notes.md#u018) 用 `process` 表达流程。归档缺口本次未复发。
+- **pick up on**　[U005](../sessions/2026-12-31/session-notes.md#u005) 正确表达察觉问题。主格已有上一题提醒，搭配本身使用恰当。

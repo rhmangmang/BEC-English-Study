@@ -12,6 +12,36 @@
 | 11 月 9 日的招聘语境 listing | [11 月 10 日笔记](../sessions/2026-11-10/session-notes.md)记录了词义辨析和造句 |
 | 12 月 17 日的项目接手题 | [12 月 23 日 U001](../sessions/2026-12-23/session-notes.md?plain=1#L23) 已作答 |
 | 12 月 23 日的 hop on 首题 | [12 月 26 日 U001](../sessions/2026-12-26/session-notes.md#u001) 已作答 |
+| 12 月 26 日的主格和宾格复测 1/3 | [U001](../sessions/2026-12-31/session-notes.md#u001) 已答，复发与修复见 [U047–048](../sessions/2026-12-31/session-notes.md#u047) |
+| 64BEC 说明页面 | [U021](../sessions/2026-12-31/session-notes.md#u021) 已答，漏了“每个” |
+| 65BEC 委员会审议 | [U022](../sessions/2026-12-31/session-notes.md#u022) 已答，正式意见和审议的后续复测见 [U056–058](../sessions/2026-12-31/session-notes.md#u056) |
+
+---
+
+## 2026-12-26｜历史续练入口
+
+- [ ] **接上[最后一题](../sessions/2026-12-26/session-notes.md#next)，主格和宾格复测 1/3**　他们已经回复了，我们还得等他们确认吗？已出未答，先让学生作答。
+- [ ] 换情境复测 `hear from`、`end up doing`、`depend on`，先不给英文提示。记录是否保留期限、总数、实际数量和回复来源。详见[第二场纠错表](../sessions/2026-12-26/session-notes.md#review-2)。
+- [ ] 技术评审场景先判断能否按时交付，再解释依据、询问投入。分散复测 `assign resources to tasks`、`put effort into doing`、建议句型和过去假设。保留 `had run`、`need / require doing` 和旧说明页断点。
+
+接完未答题后，从[复习计划](review-plan.md)挑合适的旧表达融入本场。保留本页的指定复测和跳过项。
+
+### 本日已练
+
+- [x] 上次未答题见[U001](../sessions/2026-12-26/session-notes.md#u001)。hop on a call、I'd be curious to、intangible、leading question 均覆盖六类句式、快速回应和加练。两次短场景 U026、057 已反馈，另完成无灵主语专项。
+- [x] 已核对学生提问。按学生要求跳过 from your perspective 和名词 + of + doing，不统计为通关。
+- [x] [most likely 续练](../sessions/2026-12-26/session-notes.md#most-likely) U058–072 完成六类句式和快速回应。
+- [x] [建议句型定向纠偏](../sessions/2026-12-26/session-notes.md#suggestion) 3/3 完成。
+- [x] [两项归档抽查](../sessions/2026-12-26/session-notes.md#archive-check)及综合加练 U076–081。U077 用出 depends on 但漏 on time。U080 修复问卷用词，U081 修复 ended up 后的动词形式。
+- [x] [微场景与 PM 追问](../sessions/2026-12-26/session-notes.md#u082) U082–083。补出反馈收集进度和还需一天的估计。
+- [x] [时间与数量纠偏](../sessions/2026-12-26/session-notes.md#u084) 3/3。U084–085 混淆回复来源，U086 修复，U087–088 从回复者和接收方两种视角正确表达时间与人数。
+
+### 仍需保留的旧题
+
+以下题目尚无原题作答记录。按复测计划穿插，先接续上面的主格与宾格题。
+
+- [64BEC 说明页面](../sessions/2026-10-21/session-notes.md?plain=1#L583)　不能指望每个用户自己找到说明页面。
+- [65BEC 委员会审议](../sessions/2026-11-09/session-notes.md?plain=1#L1920)　委员会本该在审议前听取团队的正式意见。
 
 ---
 

@@ -8,6 +8,7 @@
 
 | 日期 | 主要内容 | 状态 | 备注 |
 | :--- | :--- | :---: | :--- |
+| [2026-12-27 至 12-31](../sessions/2026-12-31/session-notes.md) | **68BEC 跨日回顾**　项目交付、测试资源、问卷回收及委员会审议 | [第 7 项 Quick Fire](../sessions/2026-12-31/session-notes.md#next) 已出未答 | 58 条英文作答共 75 句，另有 2 次中文追问。[主宾格首题](../sessions/2026-12-31/session-notes.md#u001)、[64BEC 说明页面](../sessions/2026-12-31/session-notes.md#u021)和 [65BEC 委员会审议](../sessions/2026-12-31/session-notes.md#u022) 已答。见[逐题改法](../sessions/2026-12-31/session-notes.md#review)和[复测重点](../sessions/2026-12-31/session-notes.md#gaps)。 |
 | [2026-12-26 第二场](../sessions/2026-12-26/session-notes.md#second-session) | **68BEC** most likely、建议句型、两项归档抽查、反馈收集与报告交付 | 6 类句式及加练完成 | [U058–088 共 31 条英文作答](../sessions/2026-12-26/session-notes.md#second-session)，另有 2 次中文追问。重点复习[时间与数量、回复来源、预测对象](../sessions/2026-12-26/session-notes.md#review-2)。[主宾格首题](../sessions/2026-12-26/session-notes.md#next)未答。 |
 | [2026-12-26 首场](../sessions/2026-12-26/session-notes.md#first-session) | **68BEC** 通话、委婉提问、无形价值、诱导性问题、无灵主语 | 4 点已练，待复测 | [57 条英文作答](../sessions/2026-12-26/session-notes.md#first-session)，含 2 次场景模拟。复测主语、信息范围和建议句型。most likely 首题由第二场接续。 |
 | [2026-12-23](../sessions/2026-12-23/session-notes.md) | **68BEC** 纠偏15题、4个语言点、Quick Fire 与角色对话 | 已记录，待复测 | [逐句笔记](../sessions/2026-12-23/session-notes.md)，95条英文回答，另8条中文互动。重点为信息完整、动词结构、反问主格和临场调用。hop on R1 已出未答。 |

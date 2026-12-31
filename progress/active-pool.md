@@ -12,16 +12,18 @@
 
 | 语言点 | 状态 | 首次学习 | 最近复用 | 备注 |
 | :--- | :---: | :--- | :--- | :--- |
+| push back ... to | 🟡 | 2026-03-19 | — | [U003](../sessions/2026-12-31/session-notes.md#u003) 用 postponed ... to 准确表达改期。归档目标未用出，恢复观察。跨日记录无确切复测日。 |
+| have a draft for sth. | 🟡 | 2026-02-21 | 2026-12-31 | [U030](../sessions/2026-12-31/session-notes.md#u030) 多出助动词，U031 即时修复。[U053](../sessions/2026-12-31/session-notes.md#u053) 正确使用 have two drafts for，审核语义偏差另记。 |
 | end up doing sth | 🟡 | 2026-01-27 | 2026-12-26 | U078 用 at last 表达终于，未用出目标结构。U079 提示后正确使用 ended up collecting，U080 回退为 ended up send，U081 换题用对 ended up allocating，U082 指定结构下用对 ended up using，待无提示复测。 |
 | depend on + 疑问词从句 | 🟡 | 2026-01-27 | 2026-12-26 | U076 归档抽查用 relies on 表达结果取决于时间，重新激活。U077 提示后用对 depends on，漏 on time。 |
 | hop on a call | 🟡 | 2026-12-26 | 2026-12-26 | U001 漏通话载体，U008 换表达。U013、014、026 复用成功。U063 换表达，U065 had hopped on a call 正确。U078 用 called the customer，U080 用 make a call，均可接受。 |
 | I'd be curious to know | 🟡 | 2026-12-26 | 2026-12-26 | U022 漏 be，U023–024 问偏，U025 提示后修复，U026 整合。 |
 | intangible benefits of | 🟡 | 2026-12-26 | 2026-12-26 | U027–046、057。搭配稳定，另查部分否定与单一主语。 |
 | a lack of / lead sb to do | 🟡 | 2026-12-26 | 2026-12-26 | U030–032 连续修复介词和因果结构，换新主语复测。 |
-| wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，U075 正确使用 wait for + 名词，待复测接人和动作。 |
+| wait for sb to do / wait until | 🟡 | 2026-12-26 | 2026-12-26 | U009–011 漏 for 后修复，U075 正确使用 wait for + 名词，当时待测接人和动作。[跨日 U047](../sessions/2026-12-31/session-notes.md#u047) 已独立用出 wait for them to confirm。wait until 仍待复测。 |
 | go fully remote / hybrid working | 🟡 | 2026-12-26 | 2026-12-26 | U041 mixed working 待修复，U042–043 两种结构混用后修复。 |
-| My suggestion is to do | 🟡 | 2026-12-26 | 2026-12-26 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，U073–075 连续三题保留不定式 to，待隔场复测。 |
-| assign resources to tasks | 🔴 | 2026-12-26 | 2026-12-26 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066、073、081 使用 resources。U073 正确保留接收方前的 to，尚未直接复测 assign。 |
+| My suggestion is to do | 🟡 | 2026-12-26 | 2026-12-31 | U056 漏 to，U057 换成动词 suggest，U071 正确使用从句，U073–075 连续三题保留不定式 to。[12-31 U055](../sessions/2026-12-31/session-notes.md#u055) 换任务分配场景，独立复用成功。 |
+| assign resources to tasks | 🟡 | 2026-12-26 | 2026-12-31 | U024 逻辑主语错位、缺 to。U059–060 用 allocate 保留 to，U064、066、073、081 使用 resources。U073 正确保留接收方前的 to，当时尚未直接复测 assign。[12-31 U055](../sessions/2026-12-31/session-notes.md#u055) 无提示用对 assign an engineer to each of these three tasks。 |
 | ask sb a question / raise a question | 🟡 | 2026-12-26 | 2026-12-26 | U048–050 向人提问与提出议题。 |
 | 无灵主语 + require / enable / indicate | 🟡 | 2026-12-26 | 2026-12-26 | U028、033、034 正确。U045 重复主语，U046 提示后修复。 |
 | phase out / run in parallel | 🟡 | 2026-12-23 | 2026-12-23 | U079 用出 phase out。并行运行仅讲解。 |
@@ -46,7 +48,7 @@
 | step in | 🟡 | 2026-04-25 | 2026-12-23 | 08-21 在 57BEC 中多次正确主动复用（`the expert stepped in` / `get the manager to step in`）；不及物用法稳定，升级 🟢 🏆；12-17：多次主动正确，Type1/3 均通过。 12-23 U038 首答误用 interact，U039 提示修正，U041 主动复用。 |
 | run into (issues/problems) | 🟢 | 2026-04-27 | 2026-12-17 | 09-21 在第三条件句中正确使用 `would not have run into`，过去分词与介词均稳定，维持 🟢；12-17：Do you ever run into any communication issues... 正确。 |
 | entail | 🟡 | 2026-04-28 | 2026-12-23 | 10-21 延迟复测首轮改用 `be involved in`，讲解后又采用生硬被动；经两轮提示才改为主动结构 `the rollout plan entails...`，主动召回与语义角色映射仍未自动化，维持 🟡；12-17：主动 Wh、Tag、选择、条件及 QF1 连续正确；独立否定仍待测，不归档。 12-23 U015 漏用，U016 重提目标后使用独立否定句。 |
-| rely on sb to do sth | 🟢 | 2026-04-28 | 2026-12-17 | 既有 🟢 保持；11-13 正确复用 `rely on emails`，但本句没有复现 `sb to do` 完整框架；旧说明页面题仍未答。；12-17：This feature relies on external APIs to fetch data 正确；sb 旧题仍未答。 |
+| rely on sb to do sth | 🟢 | 2026-04-28 | 2026-12-17 | 既有 🟢 保持；11-13 正确复用 `rely on emails`，但本句没有复现 `sb to do` 完整框架；当时说明页面题未答。12-17 的 This feature relies on external APIs to fetch data 正确。[跨日 U021](../sessions/2026-12-31/session-notes.md#u021) 已答说明页面旧题，rely on users to find 搭配对，漏 every。 |
 | material（话题素材义） | 🟢 | 2026-04-30 | — | 不可数；🏆 |
 | a paper + noun | 🟢 | 2026-04-30 | — | 纸质 vs 电子对比 |
 | personally | 🟢 | 2026-04-30 | — | 句首/主语后位置 |
@@ -150,7 +152,7 @@
 | with (containing/including) 包含/附带义 | 🟡 | 2026-06-04 | — | 18BEC 提取；7 句式+QF 通关；`distraction`→`summary` 词汇严重错误 1 次已修复；AI 题目设计不当 2 次 |
 | check + 省略 if/that (口语确认动词后) | 🟡 | 2026-06-04 | — | 18BEC 提取；6 句式+QF 通关；零关键性错误；表现稳定 |
 | stage/step in + doing | 🟡 | 2026-06-06 | — | 19BEC 提取；5/6 句式覆盖；特殊/反义 2 次漏用目标结构；需强化 `in + 动名词` 意识 |
-| need/want/require + doing (主动表被动) | 🟡 | 2026-06-06 | 2026-06-30 | 19BEC 提取；5/6 句式覆盖；一般疑问句漏结构 1 次 + `Does needs` 形态错误 1 次 |
+| need/want/require + doing (主动表被动) | 🟡 | 2026-06-06 | 2026-12-31 | 19BEC 提取；5/6 句式覆盖；一般疑问句漏结构 1 次 + `Does needs` 形态错误 1 次。[12-31 U054](../sessions/2026-12-31/session-notes.md#u054) 提示后用对 need reviewing。 |
 | it is 口语插入 wh- 从句 | 🟡 | 2026-06-06 | — | 19BEC 提取；4/6 句式覆盖；特殊/反义语序 3 轮纠正后掌握；稳定性需加强 |
 | would 假设/委婉语气 | 🟢 | 2026-06-06 | 2026-12-26 | 19BEC 提取；5/6 句式+QF 全满分 🏆；`many/much` 复发 1 次（非 `would` 问题） |
 | be about (核心在于) | 🟢 | 2026-06-07 | — | 20BEC 提取；7 句式+QF 全满分 🏆；零关键性错误 |
@@ -250,15 +252,15 @@
 | part of / the part of（组成关系／特定部分） | 🟡 | 2026-10-30 | 2026-12-23 | [11-08 虚拟句](../sessions/2026-11-09/session-notes.md?plain=1#L1073)已补练。65BEC 补训；5/5+2QF 完成；起初无法判断，讲解后能区分普通组成关系与带限定信息的特定部分；R1 仅书面复合修饰语漏连字符（`decision-making`）；R2 使用形式主语且目标结构正确，但 `solve issues`、冠词和指示词不如 `resolve the issues` / `this rollout plan` 精确；R3-R5 的特殊疑问句、Tag 与选择问句全对；QF1 自然改写为 `part of our job`，QF2 准确输出 `the part of ... that covers ...`；两次正确复用 `hear from`；11-11 `plan submission is part of our work` 正确复用。 |
 | plan submission | 🟡 | 2026-11-04 | 2026-11-11 | 65BEC [U001–007](../sessions/2026-11-09/session-notes.md?plain=1#L27)。核对名词修饰和 Tag 极性。[11 月 11 日](../sessions/2026-11-11/session-notes.md?plain=1#L23)再次用对。 |
 | declare a conflict of interest | 🟡 | 2026-04-29 | 2026-10-27 | 65BEC [U008–019](../sessions/2026-11-09/session-notes.md?plain=1#L108)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练，11 月复训。复测信息完整性与句尾许可。 |
-| should have done / should not have done（过去本该／本不该） | 🟡 | 2026-04-29 | 2026-06-27 | 65BEC [U020–037](../sessions/2026-11-09/session-notes.md?plain=1#L268)。[4 月 29 日已有作答](../sessions/2026-04-29/session-notes.md?plain=1#L99)，11 月 5 日完成专项。核对过去分词和否定位置。委员会旧题依然未答。 |
+| should have done / should not have done（过去本该／本不该） | 🟡 | 2026-04-29 | 2026-12-31 | 65BEC [U020–037](../sessions/2026-11-09/session-notes.md?plain=1#L268)。[4 月 29 日已有作答](../sessions/2026-04-29/session-notes.md?plain=1#L99)，11 月 5 日完成专项。核对过去分词和否定位置。[委员会旧题已答](../sessions/2026-12-31/session-notes.md#u022)。[12-31 U056](../sessions/2026-12-31/session-notes.md#u056) 用对 should have heard，未测否定。 |
 | raise an issue（提出问题供讨论） | 🟡 | 2026-09-23 | 2026-12-17 | 65BEC [U038–048](../sessions/2026-11-09/session-notes.md?plain=1#L489)。[9 月 23 日已用过](../sessions/2026-09-23/session-notes.md?plain=1#L245)，11 月 7 日完成专项。[12 月 17 日](../sessions/2026-12-17/session-notes.md?plain=1#L72)用对 raised this issue。 |
-| submission / submissions（正式提交的材料、方案或意见，可数） | 🟡 | 2026-04-29 | — | 65BEC [U049–057](../sessions/2026-11-09/session-notes.md?plain=1#L623)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已用复数。区分提交行为和提交的材料。 |
-| deliberation / deliberations（慎重考虑／审议活动） | 🟡 | — | — | 65BEC [U058–072](../sessions/2026-11-09/session-notes.md?plain=1#L737)。11 月 8 日完成。按语境区分考虑过程与审议活动。 |
-| hear a submission（听取正式提出供审议的意见／主张） | 🟡 | — | 2026-11-08 | 65BEC [U073–086](../sessions/2026-11-09/session-notes.md?plain=1#L910)。复测主动语态和说话意图。另见 [11 月 8 日的使用记录](../sessions/2026-11-09/session-notes.md?plain=1#L1084)。 |
+| submission / submissions（正式提交的材料、方案或意见，可数） | 🟡 | 2026-04-29 | 2026-12-31 | 65BEC [U049–057](../sessions/2026-11-09/session-notes.md?plain=1#L623)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已用复数。区分提交行为和提交的材料。[12-31 U056–057](../sessions/2026-12-31/session-notes.md#u056) 补回 each 后说明一家一份。 |
+| deliberation / deliberations（慎重考虑／审议活动） | 🟡 | — | 2026-12-31 | 65BEC [U058–072](../sessions/2026-11-09/session-notes.md?plain=1#L737)。11 月 8 日完成。按语境区分考虑过程与审议活动。[12-31 U056–058](../sessions/2026-12-31/session-notes.md#u056) 从 before reviewing 到漏时间，提醒后补回 before the deliberations。 |
+| hear a submission（听取正式提出供审议的意见／主张） | 🟡 | — | 2026-12-31 | 65BEC [U073–086](../sessions/2026-11-09/session-notes.md?plain=1#L910)。复测主动语态和说话意图。[跨日 U024](../sessions/2026-12-31/session-notes.md#u024) 的 has not hear 待复测，[U056](../sessions/2026-12-31/session-notes.md#u056) 已用对 should have heard。另见 [11 月 8 日的使用记录](../sessions/2026-11-09/session-notes.md?plain=1#L1084)。 |
 | enter / enter into（地点、阶段与协议、讨论搭配） | 🟡 | 2026-04-29 | 2026-09-24 | 65BEC [U089–103](../sessions/2026-11-09/session-notes.md?plain=1#L1099)。[4 月笔记](../sessions/2026-04-29/session-notes.md)有早期记录，11 月重新激活。[用法校正](../sessions/2026-11-09/session-notes.md?plain=1#L1782)。 |
 | be linked to（与……有关联，不必然表示隶属或所有权） | 🟡 | 2026-04-29 | — | 65BEC [U104–115](../sessions/2026-11-09/session-notes.md?plain=1#L1277)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练机构关联。复测关联与所有权的区别。 |
 | enter information into a system / enter a name in a box（录入／填写信息） | 🟡 | — | — | 65BEC [U132–141](../sessions/2026-11-09/session-notes.md?plain=1#L1611)。11 月 9 日完成。核对录入对象、位置和分批信息。 |
-| both of which / neither of which | 🟡 | 2026-04-29 | — | 65BEC [U116–125](../sessions/2026-11-09/session-notes.md?plain=1#L1418)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练前者，11 月扩展否定范围后重新激活。 |
+| both of which / neither of which | 🟡 | 2026-04-29 | 2026-12-31 | 65BEC [U116–125](../sessions/2026-11-09/session-notes.md?plain=1#L1418)。[4 月笔记](../sessions/2026-04-29/session-notes.md)已练前者，11 月扩展否定范围后重新激活。[U028–033](../sessions/2026-12-31/session-notes.md#u028) 谓语和否定范围经加练修复。[U053–054](../sessions/2026-12-31/session-notes.md#u053) 句法成立，需看业务状态。 |
 
 ## 历史快照与补录
 

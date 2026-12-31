@@ -150,3 +150,85 @@
 | --- | --- | --- | --- |
 | [第 90 行](../sessions/2026-12-17/session-notes.md?plain=1#L90) | run into (issues/problems) | 换表达 | 使用 encountered several issues，同义表达正确，未直接测到 run into。 |
 | [第 126 行](../sessions/2026-12-17/session-notes.md?plain=1#L126) | run into (issues/problems) | 用对 | 一般疑问句问远程办公，主动用 run into any communication issues。 |
+
+### 2026-12-27 至 2026-12-31（68 条）
+
+以下补录 [U001](../sessions/2026-12-31/session-notes.md#u001) 至 [U049](../sessions/2026-12-31/session-notes.md#u049) 中能核对的词组证据。每条只评价所列搭配。“局部”表示只测到部分用法，或同题修改中保留了原来的搭配。换表达时若意思有偏差，另在说明中标出。逐题日期未能确认，保留日期范围，不改首次盘点的统计。
+
+| 学生原答 | 词组 | 结果 | 复核说明 |
+| --- | --- | --- | --- |
+| [U001](../sessions/2026-12-31/session-notes.md#u001) | hear from + person/organization（收到消息／听取意见） | 用对 | `have heard from them` 直接交代回复来自谁。 |
+| [U001](../sessions/2026-12-31/session-notes.md#u001) | wait for sb to do / wait until | 换表达 | `wait for their confirmation` 用名词交代要等的事，没有直接验证 `wait for + 人 + to do`。 |
+| [U002](../sessions/2026-12-31/session-notes.md#u002) | wait for sb to do / wait until | 有提示 | 改用 `wait for them to release`，保留了 `for` 和 `to`，但没说清要发布的新版。 |
+| [U003](../sessions/2026-12-31/session-notes.md#u003) | push back ... to | 换表达 | 归档抽查。`postponed the meeting to next week` 说清改期后的时间，未直接用出 `push back`。 |
+| [U003](../sessions/2026-12-31/session-notes.md#u003) | next week vs the next week (时间参照点) | 局部 | `next week` 以说话时为参照。未验证过去视角下的“下一周”。 |
+| [U004](../sessions/2026-12-31/session-notes.md#u004) | hear from + person/organization（收到消息／听取意见） | 局部 | `hear from them` 再次接回复方。与 U001 同一语境，并列主语中的 `me` 另记。 |
+| [U005](../sessions/2026-12-31/session-notes.md#u005) | pick up on | 用对 | 已归档。`pick up on this issue` 准确表示察觉问题。上一题的纠正针对并列主语。 |
+| [U006](../sessions/2026-12-31/session-notes.md#u006) | depend on + 疑问词从句 | 用对 | `depends on when we hear from the supplier` 接陈述语序的从句，主语中也保留了 `on time`。 |
+| [U006](../sessions/2026-12-31/session-notes.md#u006) | hear from + person/organization（收到消息／听取意见） | 用对 | 换到供应商回复时间，`hear from the supplier` 明确交代消息来源。 |
+| [U007](../sessions/2026-12-31/session-notes.md#u007) | end up doing sth | 用对 | `were going to do an interview` 交代原计划，`ended up sending out a questionnaire` 交代实际做法。回收数量另看表后记录。 |
+| [U010](../sessions/2026-12-31/session-notes.md#u010) | assign resources to tasks | 换表达 | `allocate one more testing engineer` 表达调人。后接 `to be responsible for` 表示职责，未用 `assign ... to + 任务`。 |
+| [U010](../sessions/2026-12-31/session-notes.md#u010) | phase out / run in parallel | 换表达 | `can be executed in parallel` 保留并行的意思，未直接用 `run in parallel`。 |
+| [U011](../sessions/2026-12-31/session-notes.md#u011) | My suggestion is to do | 用对 | `My suggestion is to allocate` 保留了不定式的 `to`。 |
+| [U011](../sessions/2026-12-31/session-notes.md#u011) | assign resources to tasks | 换表达 | `allocate resources to` 保留了接收方前的 `to`。`each of tasks` 缺限定词，还漏了“足够的”。 |
+| [U012](../sessions/2026-12-31/session-notes.md#u012) | My suggestion is to do | 局部 | 换成工程师分组时继续保留 `is to assign`，与 U011 连续练习。 |
+| [U012](../sessions/2026-12-31/session-notes.md#u012) | assign resources to tasks | 有提示 | 指定 `assign` 后说出 `assign two engineers to each group`。表达了每组两人，尚未按题意用 `each of`。 |
+| [U013](../sessions/2026-12-31/session-notes.md#u013) | My suggestion is to do | 有提示 | 同题改句尾时保留 `My suggestion is to assign`。 |
+| [U013](../sessions/2026-12-31/session-notes.md#u013) | assign resources to tasks | 有提示 | 同题补成 `assign two engineers to each of the groups`。验证了人和组的关系，仍待换任务复测。 |
+| [U014](../sessions/2026-12-31/session-notes.md#u014) | should have done / should not have done（过去本该／本不该） | 用对 | `should have put` 表达过去本该投入更多精力。 |
+| [U014](../sessions/2026-12-31/session-notes.md#u014) | put effort into doing | 用对 | `put more effort into improving automated testing` 用对 `into` 和动名词。 |
+| [U016](../sessions/2026-12-31/session-notes.md#u016) | not in time for | 换表达 | 尝试用 `catch` 表示赶上评审会，写成 `might not have catched`。分词有误，未验证 `not in time for`。 |
+| [U017](../sessions/2026-12-31/session-notes.md#u017) | not in time for | 换表达 | 纠正后用 `might not have caught the last bus`，修复了分词，仍未验证目标短语。 |
+| [U018](../sessions/2026-12-31/session-notes.md#u018) | 无灵主语 + require / enable / indicate | 局部 | `Approval process improvement requires merging ...` 以改进流程这件事作主语，验证了 `require` 接动作。 |
+| [U019](../sessions/2026-12-31/session-notes.md#u019) | almost + adjective（几乎达到某状态） | 用错 | `This report has almost finished` 未表达报告接近完成的状态。需区分 `is almost finished` 与 `has almost finished`。 |
+| [U019](../sessions/2026-12-31/session-notes.md#u019) | need/want/require + doing (主动表被动) | 局部 | `still needs checking` 表达报告还需检查，未具体说到校对。 |
+| [U020](../sessions/2026-12-31/session-notes.md#u020) | almost + adjective（几乎达到某状态） | 有提示 | 看过报告句的纠正后，在合同句说出 `is almost done`。 |
+| [U020](../sessions/2026-12-31/session-notes.md#u020) | need/want/require + doing (主动表被动) | 有提示 | 紧接前题用 `still needs approving`，保留了合同作为审批对象的关系。 |
+| [U021](../sessions/2026-12-31/session-notes.md#u021) | rely on sb to do sth | 用对 | `rely on users to find` 明确由用户去找页面，漏译“每个”另记。 |
+| [U022](../sessions/2026-12-31/session-notes.md#u022) | should have done / should not have done（过去本该／本不该） | 用对 | 从自动化测试换到委员会审议，`should have heard` 保留了过去分词。 |
+| [U022](../sessions/2026-12-31/session-notes.md#u022) | hear from + person/organization（收到消息／听取意见） | 局部 | `heard from the team` 交代了意见来源。这里只验证 `from` 后接谁。 |
+| [U022](../sessions/2026-12-31/session-notes.md#u022) | hear a submission（听取正式提出供审议的意见／主张） | 换表达 | `heard from the team` 未体现听取的是正式提交的意见。 |
+| [U022](../sessions/2026-12-31/session-notes.md#u022) | deliberation / deliberations（慎重考虑／审议活动） | 换表达 | `before the review` 表达评审前，没有明确委员会审议这一环节。 |
+| [U023](../sessions/2026-12-31/session-notes.md#u023) | hear a submission（听取正式提出供审议的意见／主张） | 有提示 | 看过示范后说出 `heard a submission from two institutions`，交代了所听取的内容和来源。 |
+| [U023](../sessions/2026-12-31/session-notes.md#u023) | deliberation / deliberations（慎重考虑／审议活动） | 有提示 | 用 `before the deliberations` 表示审议开始之前。 |
+| [U023](../sessions/2026-12-31/session-notes.md#u023) | submission / submissions（正式提交的材料、方案或意见，可数） | 有提示 | `a submission from two institutions` 表达一份意见来自两家机构，未验证各交一份。 |
+| [U024](../sessions/2026-12-31/session-notes.md#u024) | hear a submission（听取正式提出供审议的意见／主张） | 用错 | `has not hear a submission` 的完成时缺少过去分词 `heard`。 |
+| [U024](../sessions/2026-12-31/session-notes.md#u024) | submission / submissions（正式提交的材料、方案或意见，可数） | 局部 | 保留了 `a submission` 的可数用法。`from any institutions` 没有交代两家机构分别提交的情况。 |
+| [U025](../sessions/2026-12-31/session-notes.md#u025) | submission / submissions（正式提交的材料、方案或意见，可数） | 局部 | 用 `a submission` 和 `two separate submissions` 区分原先预期和实际份数。沿用上题的机构，漏换成部门。 |
+| [U025](../sessions/2026-12-31/session-notes.md#u025) | both of which / neither of which | 换表达 | `and neither of the submissions has got approval yet` 另起分句，表达了两份都未获批，未用关系从句。 |
+| [U026](../sessions/2026-12-31/session-notes.md#u026) | both of which / neither of which | 有提示 | 指定结构后用 `neither of which has been signed`，否定范围和单数谓语都准确。 |
+| [U028](../sessions/2026-12-31/session-notes.md#u028) | both of which / neither of which | 用错 | `both of which has` 的主语指两个问题，应接 `have`。 |
+| [U028](../sessions/2026-12-31/session-notes.md#u028) | be linked to（与……有关联，不必然表示隶属或所有权） | 换表达 | `has something to do with` 表达关联，未用 `be linked to`。谓语单复数见上一行。 |
+| [U029](../sessions/2026-12-31/session-notes.md#u029) | both of which / neither of which | 有提示 | 按上题纠正改用 `both of which have gotten approval`，复数谓语已修复。 |
+| [U030](../sessions/2026-12-31/session-notes.md#u030) | have a draft for sth. | 用错 | 归档抽查。`We've already have a draft for the training plan` 多了 `'ve`，可改成 `We already have a draft for the training plan`。 |
+| [U031](../sessions/2026-12-31/session-notes.md#u031) | have a draft for sth. | 局部 | 改成 `We already have two drafts`，去掉多余的助动词。未带 `for` 和所拟文件。 |
+| [U031](../sessions/2026-12-31/session-notes.md#u031) | both of which / neither of which | 局部 | `both of which have not been approved yet` 用了复数谓语。“两份都没获批”的范围仍需说清，宜用 `neither`。 |
+| [U032](../sessions/2026-12-31/session-notes.md#u032) | both of which / neither of which | 换表达 | `but neither of them is within the budget` 语义明确，但用了并列分句，未按要求使用非限定性关系从句。 |
+| [U033](../sessions/2026-12-31/session-notes.md#u033) | both of which / neither of which | 有提示 | 同题改为 `neither of which is within the budget`，保留了单数谓语。 |
+| [U034](../sessions/2026-12-31/session-notes.md#u034) | worry about / my concern is that | 局部 | `my concern is we may need to ...` 引出对重做培训材料的担心，未用 `worry about`。 |
+| [U034](../sessions/2026-12-31/session-notes.md#u034) | I'd be curious to know | 换表达 | `could you help estimate` 问的是能否帮忙估算，没问对方是否已经考虑过投入。 |
+| [U034](../sessions/2026-12-31/session-notes.md#u034) | put effort into doing | 用对 | `how much effort we need to put into reproducing` 保留 `into doing`。后面的 `it` 与复数材料不一致。 |
+| [U035](../sessions/2026-12-31/session-notes.md#u035) | I'd be curious to know | 局部 | `I'd be curious to know how much ...` 委婉地问了投入量，仍未询问对方是否考虑过。 |
+| [U035](../sessions/2026-12-31/session-notes.md#u035) | put effort into doing | 用对 | `time and effort we need to put into moving` 搭配正确。迁移对象仍说成了系统。 |
+| [U036](../sessions/2026-12-31/session-notes.md#u036) | I'd be curious to know | 有提示 | 改为 `whether you have considered how much ...`，补问对方是否考虑过，迁移对象还未改。 |
+| [U036](../sessions/2026-12-31/session-notes.md#u036) | put effort into doing | 局部 | 同题修改提问方式，保留 `put into moving the system`，不另计独立用对。 |
+| [U037](../sessions/2026-12-31/session-notes.md#u037) | I'd be curious to know | 有提示 | 同题再次修改，保留 `whether you have considered`，把迁移对象改为现有数据。 |
+| [U037](../sessions/2026-12-31/session-notes.md#u037) | put effort into doing | 局部 | `put into moving the existing data` 补对对象。与前两答是同一题。 |
+| [U038](../sessions/2026-12-31/session-notes.md#u038) | assign resources to tasks | 换表达 | `allocate more test members to the project` 用 `allocate` 表达增派人手，`need` 后漏了 `to`。 |
+| [U039](../sessions/2026-12-31/session-notes.md#u039) | I'd be curious to know | 有提示 | 针对性加练用 `whether you've considered the additional cost`，询问对方是否考虑成本。 |
+| [U040](../sessions/2026-12-31/session-notes.md#u040) | assign resources to tasks | 换表达 | `allocate more testers to it` 仍用 `allocate`。单数 `it` 未指清两套系统。 |
+| [U041](../sessions/2026-12-31/session-notes.md#u041) | assign resources to tasks | 局部 | 学生在点评前自行补回 `need to`，原来的 `allocate ... to it` 未变。与 U040 合看，只算一次尝试。 |
+| [U045](../sessions/2026-12-31/session-notes.md#u045) | most likely | 换表达 | `cannot start ... on time` 直接断言无法按时开始，未保留“很可能”的程度。 |
+| [U045](../sessions/2026-12-31/session-notes.md#u045) | My suggestion is to do | 用对 | 换到入职培训场景，主动用 `my suggestion is to postpone`。延后几天的说法另查。 |
+| [U045](../sessions/2026-12-31/session-notes.md#u045) | I'd be curious to know | 用对 | 催交设备的场景中说出 `I'd be curious to know if you considered`。后面两个 `them` 指代不同。 |
+| [U046](../sessions/2026-12-31/session-notes.md#u046) | most likely | 有提示 | 讲过概率表达后说出 `most likely won't be able to release as planned`。 |
+| [U046](../sessions/2026-12-31/session-notes.md#u046) | My suggestion is to do | 局部 | 紧接培训延期题再次用 `My suggestion is to postpone`，不另计独立复用。 |
+| [U047](../sessions/2026-12-31/session-notes.md#u047) | wait for sb to do / wait until | 局部 | 无英文提示时说出 `wait for them to confirm the new launch date`，已保留人和动作。`wait until` 未测。 |
+| [U048](../sessions/2026-12-31/session-notes.md#u048) | give sb an update on sth | 换表达 | `report the project progress to them` 改用动词 `report` 交代汇报对象，未直接使用归档搭配。 |
+
+下列对照供复习时查原句，不计入上表的词组条数。
+
+- **问卷回收**　[U007](../sessions/2026-12-31/session-notes.md#u007) 说 `taken back half the questionnaire`。[U008](../sessions/2026-12-31/session-notes.md#u008) 刚学完区别后改用 `gotten back eight of them`。[U049](../sessions/2026-12-31/session-notes.md#u049) 无英文提示时用出 `got back one third  of them`，但 `30 questionnaire` 少了复数词尾。
+- **流程和进度**　[U015](../sessions/2026-12-31/session-notes.md#u015) 用 `progress` 指项目进度，[U018](../sessions/2026-12-31/session-notes.md#u018) 用 `process` 指审批流程。两处均符合题意。
+- **场景中未说出的搭配**　[U009](../sessions/2026-12-31/session-notes.md#u009) 说还需要一名工程师，尚未表达把人分给哪项任务。[U027](../sessions/2026-12-31/session-notes.md#u027) 说了报价超预算和议价，漏掉已有初稿，不能据此判断 `have a draft for sth.` 的用法。
+- **两者都不**　[U040](../sessions/2026-12-31/session-notes.md#u040) 和 [U041](../sessions/2026-12-31/session-notes.md#u041) 谈系统，[U042](../sessions/2026-12-31/session-notes.md#u042) 谈方案，[U043](../sessions/2026-12-31/session-notes.md#u043) 谈服务器，[U044](../sessions/2026-12-31/session-notes.md#u044) 和 [U045](../sessions/2026-12-31/session-notes.md#u045) 谈供应商。各题用 `neither of the two + 名词` 作主语，未直接复测 `neither of which`。

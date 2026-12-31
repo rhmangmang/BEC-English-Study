@@ -1,31 +1,31 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-31",
   "week": 1,
   "counts": {
     "regular": 60,
-    "observation": 167,
+    "observation": 169,
     "focus": 20,
     "archived": 2
   },
   "today": [
-    "assign resources to tasks",
     "hear from + person/organization（收到消息／听取意见）",
     "end up doing sth",
     "depend on + 疑问词从句",
-    "My suggestion is to do",
+    "put effort into doing",
     "almost + adjective（几乎达到某状态）",
     "either（否定句搭配）",
     "not in time for",
     "high points",
-    "should have done / should not have done（过去本该／本不该）",
+    "push back ... to",
     "be linked to（与……有关联，不必然表示隶属或所有权）",
-    "both of which / neither of which",
-    "submission / submissions（正式提交的材料、方案或意见，可数）",
     "their + 单/复数",
     "not as...as it needs to be",
-    "run the campaigns",
-    "intangible pieces of",
-    "have my calendar all organized"
+    "be split into",
+    "with 依托载体结构 (persuade with / market with)",
+    "account for",
+    "future opportunities / areas of growth",
+    "give an overview of",
+    "set up 被动口语缩略 (be setting up = be being done)"
   ],
   "weekly_gaps": [
     {
@@ -33,15 +33,15 @@
       "items": [
         {
           "label": "先答能否按时交付，再报进度和风险",
-          "line": 15
+          "line": 13
         },
         {
           "label": "保留时间、数量、概率和先后顺序",
-          "line": 16
+          "line": 14
         },
         {
           "label": "问清成本和投入，避免偏到收益",
-          "line": 26
+          "line": 15
         }
       ]
     },
@@ -50,15 +50,15 @@
       "items": [
         {
           "label": "hear from 后接回复者",
-          "line": 17
+          "line": 20
         },
         {
           "label": "end up doing 和 put effort into doing",
-          "line": 18
+          "line": 21
         },
         {
           "label": "depend on 后接从句，保留 on time",
-          "line": 19
+          "line": 22
         }
       ]
     },
@@ -67,40 +67,41 @@
       "items": [
         {
           "label": "主格与宾格（they / them）",
-          "line": 20
+          "line": 16
         },
         {
           "label": "补全主语，避免重复 it",
-          "line": 27
+          "line": 17
         },
         {
           "label": "主谓一致 (Has/Have)",
-          "line": 52
+          "line": 70
         }
       ]
     }
   ],
   "archive_quiz": [
     {
-      "term": "`process vs progress` 混淆",
-      "source": "knowledge-gaps.md?plain=1#L273"
+      "term": "read back to sb",
+      "source": "mastered-points.md?plain=1#L73"
     },
     {
-      "term": "push back ... to",
-      "source": "mastered-points.md?plain=1#L245"
-    },
-    {
-      "term": "have a draft for sth.",
-      "source": "mastered-points.md?plain=1#L154"
+      "term": "As low as / As high as",
+      "source": "mastered-points.md?plain=1#L51"
     }
   ],
   "trial": {
     "start": "2026-12-27",
     "end": "2027-01-09",
-    "study_days": 0,
-    "terms": 0,
-    "attempts": 0,
-    "results": {}
+    "study_days": 1,
+    "terms": 9,
+    "attempts": 13,
+    "results": {
+      "partial": 3,
+      "prompted": 5,
+      "correct": 4,
+      "alternative": 1
+    }
   },
   "items": [
     {
@@ -128,7 +129,7 @@
       "first_learned": "2026-06-14",
       "last_reviewed": "2026-06-14",
       "next_review": "2026-06-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -233,19 +234,14 @@
       "term": "My suggestion is to do",
       "status": "🟡",
       "first_learned": "2026-12-26",
-      "last_reviewed": "2026-12-26",
-      "next_review": "2026-12-27",
-      "tier": "focus",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-03",
+      "tier": "observation",
       "paused": false,
-      "streak": 0,
+      "streak": 1,
       "error_count": 1,
-      "review_count": 6,
+      "review_count": 7,
       "recent": [
-        {
-          "date": "2026-12-26",
-          "result": "prompted",
-          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L871"
-        },
         {
           "date": "2026-12-26",
           "result": "prompted",
@@ -255,6 +251,11 @@
           "date": "2026-12-26",
           "result": "prompted",
           "source": "../sessions/2026-12-26/session-notes.md?plain=1#L891"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L720"
         }
       ]
     },
@@ -283,7 +284,7 @@
       "first_learned": "2026-06-15",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-18",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -296,7 +297,7 @@
       "first_learned": "2026-06-16",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -359,7 +360,7 @@
       "first_learned": "2026-04-30",
       "last_reviewed": null,
       "next_review": "2026-05-07",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -420,7 +421,7 @@
       "first_learned": "2026-05-22",
       "last_reviewed": null,
       "next_review": "2026-05-29",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -572,7 +573,7 @@
       "first_learned": "2026-06-15",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-18",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -631,21 +632,16 @@
     },
     {
       "term": "assign resources to tasks",
-      "status": "🔴",
+      "status": "🟡",
       "first_learned": "2026-12-26",
-      "last_reviewed": "2026-12-26",
-      "next_review": "2026-12-27",
-      "tier": "focus",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-03",
+      "tier": "observation",
       "paused": false,
-      "streak": 0,
+      "streak": 1,
       "error_count": 1,
-      "review_count": 4,
+      "review_count": 5,
       "recent": [
-        {
-          "date": "2026-12-26",
-          "result": "alternative",
-          "source": "../sessions/2026-12-26/session-notes.md?plain=1#L686"
-        },
         {
           "date": "2026-12-26",
           "result": "alternative",
@@ -655,6 +651,11 @@
           "date": "2026-12-26",
           "result": "alternative",
           "source": "../sessions/2026-12-26/session-notes.md?plain=1#L871"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L720"
         }
       ]
     },
@@ -664,7 +665,7 @@
       "first_learned": "2026-05-05",
       "last_reviewed": "2026-05-31",
       "next_review": "2026-06-03",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 1,
       "error_count": 0,
@@ -764,7 +765,7 @@
       "first_learned": "2026-04-30",
       "last_reviewed": null,
       "next_review": "2026-05-07",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -790,7 +791,7 @@
       "first_learned": "2026-05-01",
       "last_reviewed": null,
       "next_review": "2026-05-08",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -816,7 +817,7 @@
       "first_learned": "2026-05-08",
       "last_reviewed": null,
       "next_review": "2026-05-15",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -842,7 +843,7 @@
       "first_learned": "2026-05-22",
       "last_reviewed": null,
       "next_review": "2026-05-25",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -922,14 +923,26 @@
       "term": "both of which / neither of which",
       "status": "🟡",
       "first_learned": "2026-04-29",
-      "last_reviewed": null,
-      "next_review": "2026-05-02",
-      "tier": "focus",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
-      "review_count": 0,
-      "recent": []
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L696",
+          "partial": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "prompted",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L708"
+        }
+      ]
     },
     {
       "term": "bother to do（费心去做）",
@@ -1002,7 +1015,7 @@
       "first_learned": "2026-05-08",
       "last_reviewed": null,
       "next_review": "2026-05-15",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1054,7 +1067,7 @@
       "first_learned": "2026-05-27",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-22",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 2,
       "error_count": 0,
@@ -1107,7 +1120,7 @@
       "first_learned": "2026-06-16",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1236,7 +1249,7 @@
       "first_learned": "2026-05-06",
       "last_reviewed": null,
       "next_review": "2026-05-13",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1352,14 +1365,25 @@
       "term": "deliberation / deliberations（慎重考虑／审议活动）",
       "status": "🟡",
       "first_learned": null,
-      "last_reviewed": null,
-      "next_review": "2026-12-27",
-      "tier": "regular",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
-      "review_count": 0,
-      "recent": []
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-12-31",
+          "result": "alternative",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L732"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "prompted",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L756"
+        }
+      ]
     },
     {
       "term": "depend on + 疑问词从句",
@@ -1682,7 +1706,7 @@
       "first_learned": "2026-05-22",
       "last_reviewed": null,
       "next_review": "2026-05-29",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1792,7 +1816,7 @@
       "first_learned": "2026-04-30",
       "last_reviewed": "2026-06-06",
       "next_review": "2026-06-09",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1834,7 +1858,7 @@
       "first_learned": "2026-05-22",
       "last_reviewed": null,
       "next_review": "2026-05-29",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1860,7 +1884,7 @@
       "first_learned": "2026-06-16",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1936,7 +1960,7 @@
       "first_learned": "2026-05-06",
       "last_reviewed": null,
       "next_review": "2026-05-09",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1949,7 +1973,7 @@
       "first_learned": "2026-05-13",
       "last_reviewed": "2026-05-16",
       "next_review": "2026-05-23",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -1962,7 +1986,7 @@
       "first_learned": "2026-06-15",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-18",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2065,7 +2089,7 @@
       "first_learned": "2026-05-13",
       "last_reviewed": null,
       "next_review": "2026-05-20",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2086,12 +2110,31 @@
       "recent": []
     },
     {
+      "term": "have a draft for sth.",
+      "status": "🟡",
+      "first_learned": "2026-02-21",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-03",
+      "tier": "observation",
+      "paused": false,
+      "streak": 1,
+      "error_count": 0,
+      "review_count": 1,
+      "recent": [
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L696"
+        }
+      ]
+    },
+    {
       "term": "have context with/on sth",
       "status": "🟢",
       "first_learned": "2026-05-09",
       "last_reviewed": "2026-05-10",
       "next_review": "2026-05-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2104,7 +2147,7 @@
       "first_learned": "2026-05-03",
       "last_reviewed": null,
       "next_review": "2026-05-06",
-      "tier": "focus",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2170,14 +2213,25 @@
       "term": "hear a submission（听取正式提出供审议的意见／主张）",
       "status": "🟡",
       "first_learned": null,
-      "last_reviewed": "2026-11-08",
-      "next_review": "2026-11-11",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
       "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
-      "review_count": 0,
-      "recent": []
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L732"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "prompted",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L744"
+        }
+      ]
     },
     {
       "term": "hear from + person/organization（收到消息／听取意见）",
@@ -2233,7 +2287,7 @@
       "first_learned": "2026-05-06",
       "last_reviewed": null,
       "next_review": "2026-05-13",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2259,7 +2313,7 @@
       "first_learned": "2026-05-02",
       "last_reviewed": null,
       "next_review": "2026-05-09",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2337,7 +2391,7 @@
       "first_learned": "2026-05-01",
       "last_reviewed": null,
       "next_review": "2026-05-08",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2461,7 +2515,7 @@
       "first_learned": "2026-05-13",
       "last_reviewed": null,
       "next_review": "2026-05-20",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2532,7 +2586,7 @@
       "first_learned": "2026-05-06",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-16",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2588,7 +2642,7 @@
       "first_learned": "2026-05-04",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2633,7 +2687,7 @@
       "first_learned": "2026-04-30",
       "last_reviewed": null,
       "next_review": "2026-05-07",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2646,7 +2700,7 @@
       "first_learned": "2026-05-06",
       "last_reviewed": null,
       "next_review": "2026-05-13",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2709,18 +2763,23 @@
       "term": "need/want/require + doing (主动表被动)",
       "status": "🟡",
       "first_learned": "2026-06-06",
-      "last_reviewed": "2026-06-30",
-      "next_review": "2026-07-03",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
       "tier": "observation",
       "paused": false,
-      "streak": 1,
+      "streak": 0,
       "error_count": 0,
-      "review_count": 1,
+      "review_count": 2,
       "recent": [
         {
           "date": "2026-06-30",
           "result": "correct",
           "source": "../sessions/2026-06-30/session-notes.md?plain=1#L42"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "prompted",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L708"
         }
       ]
     },
@@ -2762,7 +2821,7 @@
       "first_learned": "2026-06-15",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 1,
       "error_count": 0,
@@ -2781,7 +2840,7 @@
       "first_learned": "2026-05-01",
       "last_reviewed": null,
       "next_review": "2026-05-08",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2855,7 +2914,7 @@
       "first_learned": "2026-06-15",
       "last_reviewed": "2026-06-15",
       "next_review": "2026-06-18",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2868,7 +2927,7 @@
       "first_learned": "2026-05-13",
       "last_reviewed": null,
       "next_review": "2026-05-20",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2881,7 +2940,7 @@
       "first_learned": "2026-06-14",
       "last_reviewed": "2026-06-14",
       "next_review": "2026-06-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2913,7 +2972,7 @@
       "first_learned": "2026-05-04",
       "last_reviewed": null,
       "next_review": "2026-05-07",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -2926,7 +2985,7 @@
       "first_learned": "2026-05-03",
       "last_reviewed": "2026-06-16",
       "next_review": "2026-06-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 1,
       "error_count": 0,
@@ -3017,7 +3076,7 @@
       "first_learned": "2026-04-30",
       "last_reviewed": null,
       "next_review": "2026-05-07",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3056,7 +3115,7 @@
       "first_learned": "2026-05-03",
       "last_reviewed": null,
       "next_review": "2026-05-10",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3088,7 +3147,7 @@
       "first_learned": "2026-05-04",
       "last_reviewed": "2026-05-05",
       "next_review": "2026-05-06",
-      "tier": "focus",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3133,7 +3192,7 @@
       "first_learned": "2026-05-05",
       "last_reviewed": "2026-05-05",
       "next_review": "2026-05-06",
-      "tier": "focus",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3145,6 +3204,19 @@
           "source": "../sessions/2026-05-05/session-notes.md?plain=1#L98"
         }
       ]
+    },
+    {
+      "term": "push back ... to",
+      "status": "🟡",
+      "first_learned": "2026-03-19",
+      "last_reviewed": null,
+      "next_review": "2026-03-22",
+      "tier": "focus",
+      "paused": false,
+      "streak": 0,
+      "error_count": 0,
+      "review_count": 0,
+      "recent": []
     },
     {
       "term": "push back on（反对/抵制）+ push through（强行推动）",
@@ -3172,7 +3244,7 @@
       "first_learned": "2026-12-17",
       "last_reviewed": "2026-12-26",
       "next_review": "2026-12-29",
-      "tier": "observation",
+      "tier": "focus",
       "paused": false,
       "streak": 1,
       "error_count": 1,
@@ -3201,7 +3273,7 @@
       "first_learned": "2026-05-10",
       "last_reviewed": "2026-05-16",
       "next_review": "2026-05-23",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3320,7 +3392,7 @@
       "first_learned": "2026-05-27",
       "last_reviewed": null,
       "next_review": "2026-05-30",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3357,20 +3429,14 @@
       "term": "should have done / should not have done（过去本该／本不该）",
       "status": "🟡",
       "first_learned": "2026-04-29",
-      "last_reviewed": "2026-06-27",
-      "next_review": "2026-06-28",
-      "tier": "focus",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 1,
-      "review_count": 3,
+      "review_count": 4,
       "recent": [
-        {
-          "date": "2026-06-15",
-          "result": "correct",
-          "source": "../sessions/2026-06-15/session-notes.md?plain=1#L175",
-          "partial": true
-        },
         {
           "date": "2026-06-27",
           "result": "correct",
@@ -3381,6 +3447,12 @@
           "date": "2026-06-27",
           "result": "error",
           "source": "../sessions/2026-06-27/session-notes.md?plain=1#L270"
+        },
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L732",
+          "partial": true
         }
       ]
     },
@@ -3390,7 +3462,7 @@
       "first_learned": "2026-06-14",
       "last_reviewed": "2026-06-14",
       "next_review": "2026-06-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3514,7 +3586,7 @@
       "first_learned": "2026-05-16",
       "last_reviewed": "2026-05-16",
       "next_review": "2026-05-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3596,14 +3668,26 @@
       "term": "submission / submissions（正式提交的材料、方案或意见，可数）",
       "status": "🟡",
       "first_learned": "2026-04-29",
-      "last_reviewed": null,
-      "next_review": "2026-05-02",
-      "tier": "focus",
+      "last_reviewed": "2026-12-31",
+      "next_review": "2027-01-01",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
-      "review_count": 0,
-      "recent": []
+      "review_count": 2,
+      "recent": [
+        {
+          "date": "2026-12-31",
+          "result": "correct",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L732",
+          "partial": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "prompted",
+          "source": "../sessions/2026-12-31/session-notes.md?plain=1#L744"
+        }
+      ]
     },
     {
       "term": "support + doing（支持做某事）",
@@ -3690,7 +3774,7 @@
       "first_learned": "2026-05-08",
       "last_reviewed": null,
       "next_review": "2026-05-15",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3805,7 +3889,7 @@
       "first_learned": "2026-06-14",
       "last_reviewed": "2026-06-14",
       "next_review": "2026-06-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -3954,7 +4038,7 @@
       "first_learned": "2026-05-03",
       "last_reviewed": "2026-05-16",
       "next_review": "2026-05-23",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -4025,7 +4109,7 @@
       "first_learned": "2026-05-09",
       "last_reviewed": "2026-05-10",
       "next_review": "2026-05-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -4038,7 +4122,7 @@
       "first_learned": "2026-05-10",
       "last_reviewed": null,
       "next_review": "2026-05-17",
-      "tier": "regular",
+      "tier": "observation",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -4077,7 +4161,7 @@
       "first_learned": "2026-05-16",
       "last_reviewed": "2026-05-16",
       "next_review": "2026-05-19",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -4090,7 +4174,7 @@
       "first_learned": "2026-05-09",
       "last_reviewed": "2026-05-10",
       "next_review": "2026-05-17",
-      "tier": "observation",
+      "tier": "regular",
       "paused": false,
       "streak": 0,
       "error_count": 0,
@@ -4103,7 +4187,7 @@
       "first_learned": "2026-05-24",
       "last_reviewed": null,
       "next_review": "2026-05-27",
-      "tier": "regular",
+      "tier": "focus",
       "paused": false,
       "streak": 0,
       "error_count": 0,

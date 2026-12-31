@@ -2,11 +2,12 @@
 
 续练时先看当前入口，再核对[最新计划](next-steps.md)和链接中的原题。下方历史记录保留当时的安排，已经完成或主动跳过的题目不重复安排。
 
-## 当前续练入口（2026-12-26）
+## 当前续练入口（2026-12-31）
 
-- **本日两场共 88 条英文作答**　[首场 U001–057](../sessions/2026-12-26/session-notes.md#first-session) · [第二场 U058–088](../sessions/2026-12-26/session-notes.md#second-session)。第二场有 31 条英文作答（36 句），另有[截止时间](../sessions/2026-12-26/session-notes.md#question-eod)和[回复来源](../sessions/2026-12-26/session-notes.md#question-hear)两次追问。
-- **复习重点**　[逐题不足与改法](../sessions/2026-12-26/session-notes.md#review-2) · [跨题复测记录](knowledge-gaps.md)。优先检查是否回答了经理关心的交期、是否保留数量和时间、`from` 后接的消息来源是否正确。
-- **下一题已出未答**　[主格和宾格 1/3](../sessions/2026-12-26/session-notes.md#next)。接续[下一步计划](next-steps.md)，保留两项主动跳过的练习。
+- **下一题已出未答**　[68BEC 今日回顾第 7 项 Quick Fire](../sessions/2026-12-31/session-notes.md#next)。按[原题](next-steps.md)回应同事的回归测试自动化建议。题面保留同事的英文原话和中文任务，未提示回答句型。
+- **12 月 27 日至 31 日跨日记录**　[58 条英文作答，共 75 句](../sessions/2026-12-31/session-notes.md)，另有两次中文追问，分别讨论 [take back 与 get back](../sessions/2026-12-31/session-notes.md#question-get-back) 和 [neither 后的单数名词](../sessions/2026-12-31/session-notes.md#question-neither)。
+- **已接续的旧题**　[主格和宾格 1/3](../sessions/2026-12-31/session-notes.md#u001)、[64BEC 说明页面](../sessions/2026-12-31/session-notes.md#u021)、[65BEC 委员会审议](../sessions/2026-12-31/session-notes.md#u022) 均已作答。
+- **复测重点**　对照[逐题改法](../sessions/2026-12-31/session-notes.md#review)和[反复出现的问题](../sessions/2026-12-31/session-notes.md#gaps)，检查并列主语、两项都不成立时的表达、过去假设的结果和复数指代。
 
 ## 文件结构与职责
 
@@ -26,6 +27,12 @@
 - **控制复习量**　重点最多 20 项，常规最多 60 项，长期观察轮换。每周复测 3 类缺口，每类 2–3 个问题。保留全部历史证据，首次清点见[盘点记录](review-audit.md)。
 
 ---
+
+## 历史续练入口（2026-12-26）
+
+- **本日两场共 88 条英文作答**　[首场 U001–057](../sessions/2026-12-26/session-notes.md#first-session) · [第二场 U058–088](../sessions/2026-12-26/session-notes.md#second-session)。第二场有 31 条英文作答（36 句），另有[截止时间](../sessions/2026-12-26/session-notes.md#question-eod)和[回复来源](../sessions/2026-12-26/session-notes.md#question-hear)两次追问。
+- **复习重点**　[逐题不足与改法](../sessions/2026-12-26/session-notes.md#review-2) · [跨题复测记录](knowledge-gaps.md)。优先检查是否回答了经理关心的交期、是否保留数量和时间、`from` 后接的消息来源是否正确。
+- 原定的[主格和宾格 1/3](../sessions/2026-12-26/session-notes.md#next)已在[本次 U001](../sessions/2026-12-31/session-notes.md#u001) 作答。
 
 ## 历史续练入口（2026-12-23）
 

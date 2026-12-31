@@ -4,7 +4,25 @@
 
 先核对最近一次作答，再按[本周纠偏](review-plan.md#本周纠偏)选题，每次只练一类。例句和批注保留当时的语境，讲解时按[核验规则](../GEMINI.md#答疑与核验)复核。归档后若有复发，以较新的作答和当前分组为准。
 
-## 2026-12-26｜当前复测重点
+## 2026-12-31｜当前复测重点
+
+[本次跨日训练](../sessions/2026-12-31/session-notes.md)共 58 条英文作答、75 句。先看[反复出错的句子](../sessions/2026-12-31/session-notes.md#review)，再对照[本次已能做到什么](../sessions/2026-12-31/session-notes.md#gaps)。同题立即修正和换题独立使用分开判断。
+
+| 复习重点 | 具体证据 | 下一次怎样验证 |
+| --- | --- | --- |
+| 🔴 回答交付问题 | [U009](../sessions/2026-12-31/session-notes.md#u009) 先报工时，[U027](../sessions/2026-12-31/session-notes.md#u027) 漏下单判断与计划初稿，[U038](../sessions/2026-12-31/session-notes.md#u038) 漏费用问题。[U045](../sessions/2026-12-31/session-notes.md#u045) 已先表态并追问费用，结论重复 | 首句给交期判断，第二句给关键证据，最后提出具体请求。分别看是否保留时间和可能性 |
+| 🔴 关键限定信息 | U011 漏足够，U021 漏每个，U045 把很可能说成确定。[U056–058](../sessions/2026-12-31/session-notes.md#u056) 先漏“各自”，又漏“审议前”，再答才齐 | 同时给出数量和先后顺序，检查是否都保留 |
+| 🔴 信息与任务 | [U034–037](../sessions/2026-12-31/session-notes.md#u034) 先请对方估算，再问投入量，再问是否考虑过，最后才把整个系统换回现有数据 | 听者应能答“考虑过没有”，并清楚估算对象。接[回顾第 7 项](../sessions/2026-12-31/session-notes.md#next) |
+| 🔴 主格、宾格 | [U002](../sessions/2026-12-31/session-notes.md#u002) 的 `they` 和 `them` 用对。[U003–005](../sessions/2026-12-31/session-notes.md#u003) 宾语 `you and me` 对，改作主语时误用 `me`。[U047–048](../sessions/2026-12-31/session-notes.md#u047) 换助动词后复发并修正 | 让同一组人先收通知再发通知。检查并列主语和动词宾语的代词形式 |
+| 🔴 主干与指代 | [U027](../sessions/2026-12-31/session-notes.md#u027)、U034 和 [U040–041](../sessions/2026-12-31/session-notes.md#u040) 用 `it` 指多个对象或未明说的项目。U042–044 用 `them` 正确 | 让两个对象分别作主语和宾语。若句中有两组复数对象，至少一处说出具体名词 |
+| 🔴 审核与批准 | [U020](../sessions/2026-12-31/session-notes.md#u020) `needs approving` 与 [U053](../sessions/2026-12-31/session-notes.md#u053) `has been approved` 两次用审批代替审核。U054 提示后正确 | 分别说明“还要审核”和“审完了但还没批”。句法和业务状态分别判断 |
+| 🔴 过去假设与分词 | [U015–017](../sessions/2026-12-31/session-notes.md#u015) `had run` 正确，`catched` 改回 `caught`。U024 `has not hear` 仍待测。[U051–052](../sessions/2026-12-31/session-notes.md#u051) 补回 `might not have had to` | 分清过去已经付的钱和将来可能要付的钱，再用否定完成时报告尚未听取意见 |
+| 🟡 回复来源 | [U006](../sessions/2026-12-31/session-notes.md#u006) `hear from the supplier` 正确。[U022](../sessions/2026-12-31/session-notes.md#u022) 只说听到团队消息，未指明正式意见 | 分开考查听谁说、听取哪一份意见 |
+| 🟡 动作搭配 | [U007](../sessions/2026-12-31/session-notes.md#u007) `ended up sending`、[U014](../sessions/2026-12-31/session-notes.md#u014) `put more effort into improving` 正确。U038、040 漏 `need` 后的 `to`，U041 自改 | 换动词检查不定式和动名词。保留 U041 自改证据 |
+| 🟡 原计划、实际结果与对象 | [U006](../sessions/2026-12-31/session-notes.md#u006) 同时保留 `depends on when` 和 `on time`。U007 误用 `taken back half the questionnaire`。[U049–050](../sessions/2026-12-31/session-notes.md#u049) 动词已对，复数还需一次提醒 | 换成合同回收，不给动词和数量提示词，检查总数、回收比例及复数 |
+| 🟡 建议和分配 | U011 `each of tasks` 缺限定，U012 用了合法的 `each group`，U013 补全指定形式。[U055](../sessions/2026-12-31/session-notes.md#u055) 在新题中独立完成 | 技术评审中检验每项任务要分配多少人，并明确如何并行 |
+
+## 2026-12-26｜当时的复测重点
 
 ### 第二场 · 先复习影响决策的遗漏
 
@@ -50,6 +68,8 @@
 ### 主语与谓语
 
 - [ ] **🔴 主谓一致 (Has/Have)**: `have your child started` ❌ -> `has` ✅。在 Quick Fire 压力下出错。2026-05-16 新发现。2026-07-04 再次触发：`he need` ❌ → `he needs` ✅。距上次 5/16 已 7 周，复杂句下仍不稳。
+  - 12 月 27–31 日　[U028–029](../sessions/2026-12-31/session-notes.md#u028) 从 `both of which has` 改为 `both of which have`。另查 U031 和 U038 的否定范围。
+- [ ] **🔴 并列主语中的 I 和 me**　[U004](../sessions/2026-12-31/session-notes.md#u004) 与 [U047](../sessions/2026-12-31/session-notes.md#u047) 均在助动词后误用 `you and me`。U005、U048 提醒后改对。用只剩一人的问句自检。
 - [ ] **🔴 `this kind of + 单数名词` 的主语—助动词一致**: `Do this kind of temporary change cause...` ❌ → `Does this kind of temporary change cause...` ✅。中心词是单数 `kind`，一般疑问句用 `does`。2026-08-26 新暴露，加练 1 轮修复，需隔场抽查。
 - [ ] **🔴 `A or B` 主谓一致（二选一主语单数）**: `Do you think the sales campaign or the new design boost sales?` ❌ → `boosts` ✅。选择疑问句中 `A or B` 视为单数，动词加 `s`。2026-07-02 boost 选择疑问句中暴露，加练 1 轮后修复。隔场需验证。
 - [ ] **🔴 缺主语（情态动词直接开头）**: `Should communicate the current risk situation` ❌ → `We should communicate...` ✅。英语陈述句必须有主语，不能以情态动词直接开头。2026-06-27 新发现。
@@ -62,6 +82,7 @@
 - [ ] **🔴 完成时+过去语境不兼容（含隐式过去锚点）**: `yesterday`/`last week` 等明确过去时间 → 简单过去时。**2026-06-16 新维度暴露**：Flash Correct 3/3 ✅，但自由造句中在无显式时间标记的已结束事件场景下 5 次回退。**2026-06-27 进展**：`back in` 训练中触发 3 次（`back in + has been`），但经过 3 轮加练后时态反射初步建立——后半场零复发。**需隔场抽查确认固化，若稳定可降级至 🟡 Monitoring。**
   - 后续复测　[7 月 4 日](../sessions/2026-07-04/session-notes.md?plain=1#L528)仍列作待修复。[9 月 11 日](../sessions/2026-09-11/session-notes.md?plain=1#L544)和[12 月 17 日](../sessions/2026-12-17/session-notes.md?plain=1#L289)分别记录了已结束的过去事件和过去参照点。
 - [ ] **🔴 不规则动词过去分词复发**: `have ran` / `have took` / `have went` / `have drove`。虽然 Flash Correct 通过，但在长句自由表达时极易回退。2026-05-16 严重复发。2026-06-06 再次出现 `have drove` ❌。**2026-07-04 再次复发**：`has already went` ❌ → `has gone` ✅ (`go-went-gone`，03-26 已归档项复发)。
+  - 12 月 27–31 日　[U016–017](../sessions/2026-12-31/session-notes.md#u016) 复发 `catched` 后改成 `caught`。[U024](../sessions/2026-12-31/session-notes.md#u024) 否定完成时误用 `hear`，`heard` 待测。
 - [ ] **🔴 `drive` 过去分词 (`driven`)**: `had not drive` ❌ → `had not driven` ✅。drive-drove-**driven**。2026-05-02 复发。
 - [ ] **🔴 `run` 过去分词**: `be ran` ❌ → `be run` ✅。run-ran-**run**，被动语态中需用过去分词。2026-05-01 复发。
 - [ ] **🔴 完成时否定 + `until now`/`so far` 时态冲突**: `There's no glitch...until now` ❌ → `There haven't been any glitches...so far` ✅。`until now`/`so far` 等"持续到现在"的时间状语要求现在完成时，不能搭配一般现在时否定句。2026-06-30 `technical glitch` 否定句中 3 次加练才修复。
@@ -128,6 +149,7 @@
 
 ### 词形与词义
 
+- [ ] **🔴 review 与 approve**　[U020](../sessions/2026-12-31/session-notes.md#u020) 和 [U053](../sessions/2026-12-31/session-notes.md#u053) 两次混淆。U054 已改为 `need reviewing`，仍需换文件类型复测。
 - [ ] **🔴 名词修饰名词形态**: `communicating channel` ❌ → `communication channel` ✅。修饰语用名词原形，非动词形式。2026-05-02 新发现。
 - [ ] **🔴 `lack of`（名词性）vs `lack`（动词）混淆**: `he's lack of experience` ❌。`lack of` 是名词短语（如 `a lack of`），不能直接放系动词后当表语。动词用法 `lack sth` 不接 `of`。2026-06-14 选择疑问句造句中暴露。
 - [ ] **🔴 `familiar with` vs `used to` 词义混淆**: `Are you familiar with taking notes` ❌ 中文“习惯” → `Do you usually` / `Are you used to` ✅。`familiar with` = 了解/知道，不表“习惯”。2026-06-16 LP 5 R5 暴露；2026-11-12 又用 `We are familiar with in-person interaction.` 翻译“我们很习惯面对面交流”，句子语法正确但语义转成“熟悉／了解”；11-13 解释后 be used to 用对，仍需隔场无提示复测。
